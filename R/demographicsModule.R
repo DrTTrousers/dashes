@@ -1,20 +1,78 @@
 
-demographicsUI <- function(id) {
+demographicsUI <- function(id,data) {
   ns <- NS(id)
+
+  style <- "display: inline-block;vertical-align:top; width: 200px;"
 
   tagList(
     div(
-      style = "display: inline-block;vertical-align:top; width: 200px;",
+      style = style,
       pickerInput(
-        inputId = ns("demographics_cdm_name"),
+        inputId = ns("cdm_name"),
         label = "CDM name",
-        choices = cdm_names,
-        selected =  cdm_names,
+        choices = unique(data$cdm_name),
+        selected =  unique(data$cdm_name),
         options = list(`actions-box` = FALSE, size = 10, `selected-text-format` = "count > 0"),
         multiple = FALSE
       )
     ),
-    reactableOutput(ns("demographics_table"))
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("group_level"),
+        label = "Group",
+        choices = unique(data$group_level),
+        selected =  unique(data$group_level),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("variable_level"),
+        label = "Variable",
+        choices = unique(data$variable_level),
+        selected =  unique(data$variable_level),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("strata_name"),
+        label = "Strata",
+        choices = unique(data$strata_name),
+        selected =  unique(data$strata_name),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("estimate_name"),
+        label = "Estimate name",
+        choices = unique(data$estimate_name),
+        selected =  unique(data$estimate_name),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("estimate_type"),
+        label = "Estimate type",
+        choices = unique(data$estimate_type),
+        selected =  unique(data$estimate_type),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    reactableOutput(ns("table"))
   )
 
 
@@ -29,11 +87,17 @@ demographicsServer <- function(id,data) {
   moduleServer(id, function(input,output,session) {
 
     filtered_table <- reactive({
-      req(input$demographics_cdm_name)
-      data %>% filter(cdm_name %in% input$demographics_cdm_name)
+      req(input$cdm_name)
+      data %>% filter(cdm_name %in% input$cdm_name,
+                      group_level %in% input$group_level,
+                      variable_level %in% input$variable_level,
+                      strata_name %in% input$strata_name,
+                      estimate_name %in% input$estimate_name,
+                      estimate_type %in% input$estimate_type
+                      )
     })
 
-    output$demographics_table <- renderReactable({
+    output$table <- renderReactable({
       reactable(filtered_table(),filterable = T,striped = T,resizable = T, bordered = T)
       })
   })

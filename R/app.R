@@ -34,15 +34,11 @@ ui <- dashboardPage(
           tabName = "demographics_table",
           box(
             width = 12,
-            h2("P1-C1-000"),
-            h3("Demographics"),
+            h2("Demographics"),
             tabsetPanel(
               type="tabs",
-              tabPanel("Table",
-                       icon = icon("th"),
-                       demographicsUI("tab1")
-              )
-
+              tabPanel("Demographics", icon = icon("th"),demographicsUI("demographicsTable",demographics)),
+              tabPanel("Table2", icon = icon("th"),demographicsUI("tab2",demographics))
             )
           )
         )
@@ -56,7 +52,8 @@ ui <- dashboardPage(
 
 
 server <- function(input,output,session) {
-  demographicsServer("tab1",data=demographics) #,demographics,reactive(input$demographics_cdm_name))
+  demographicsServer("demographicsTable",data=demographics)
+  demographicsServer("tab2",data=head(demographics))
 
 }
 
