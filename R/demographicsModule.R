@@ -8,7 +8,7 @@ fluidRow(
   box(
     title = "Demographics",
     status = "primary",
-    solidHeader = FALSE,
+    solidHeader = TRUE,
     width = 12,
     #height = "1cm",
     collapsible = TRUE,
