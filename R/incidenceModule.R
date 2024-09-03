@@ -1,0 +1,100 @@
+
+incidenceUI <- function(id,data) {
+  ns <- NS(id)
+
+  style <- "display: inline-block;vertical-align:top; width: 200px;"
+
+  tagList(
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("cdm_name"),
+        label = "CDM name",
+        choices = unique(data$cdm_name),
+        selected =  unique(data$cdm_name),
+        options = list(`actions-box` = FALSE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = FALSE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("group_level"),
+        label = "Group",
+        choices = unique(data$group_level),
+        selected =  unique(data$group_level),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("variable_level"),
+        label = "Variable",
+        choices = unique(data$variable_level),
+        selected =  unique(data$variable_level),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("strata_name"),
+        label = "Strata",
+        choices = unique(data$strata_name),
+        selected =  unique(data$strata_name),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("estimate_name"),
+        label = "Estimate name",
+        choices = unique(data$estimate_name),
+        selected =  unique(data$estimate_name),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    div(
+      style = style,
+      pickerInput(
+        inputId = ns("estimate_type"),
+        label = "Estimate type",
+        choices = unique(data$estimate_type),
+        selected =  unique(data$estimate_type),
+        options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
+        multiple = TRUE
+      )
+    ),
+    reactableOutput(ns("table"))
+  )
+
+
+
+}
+
+incidenceServer <- function(id,data) {
+  #stopifnot(is.reactive(cdm_name))
+
+
+
+  moduleServer(id, function(input,output,session) {
+
+    filtered_table <- reactive({
+      req(input$cdm_name)
+      data %>% filter(cdm_name %in% input$cdm_name,
+                      outcome_cohort_name %in% input$outcome_cohort_name
+      )
+    })
+
+    output$table <- renderReactable({
+      reactable(filtered_table(),filterable = T,striped = T,resizable = T, bordered = T)
+    })
+  })
+}

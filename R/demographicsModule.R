@@ -3,7 +3,17 @@ demographicsUI <- function(id,data) {
   ns <- NS(id)
 
   style <- "display: inline-block;vertical-align:top; width: 200px;"
-
+fluidRow(
+  icon = icon("chart-line"),
+  box(
+    title = "Demographics",
+    status = "primary",
+    solidHeader = FALSE,
+    width = 12,
+    #height = "1cm",
+    collapsible = TRUE,
+      collapsed = TRUE,
+  column(12,
   tagList(
     div(
       style = style,
@@ -71,9 +81,14 @@ demographicsUI <- function(id,data) {
         options = list(`actions-box` = TRUE, size = 10, `selected-text-format` = "count > 0"),
         multiple = TRUE
       )
-    ),
-    reactableOutput(ns("table"))
   )
+  )
+  ),
+  column(12,reactableOutput(ns("table")))
+  )
+  )
+
+
 
 
 

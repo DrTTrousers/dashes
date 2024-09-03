@@ -3,7 +3,9 @@ library(shinydashboard)
 library(bslib)
 library(readr)
 library(shinyWidgets)
-
+library(reactable)
+library(dplyr)
+library(tidyr)
 
 source("demographicsModule.R")
 source("global.R")
@@ -20,9 +22,9 @@ ui <- dashboardPage(
     sidebarMenu(
       # Menu Items
       menuItem(
-        # Study Background
-        text = "Demographics",
-        tabName = "demographics",
+        icon = icon("user"),
+        text = "Characteristics",
+        tabName = "characteristics",
         menuSubItem(text = "Demographics Table",
                     tabName = "demographics_table")
       )
@@ -32,15 +34,14 @@ ui <- dashboardPage(
     tabItems(
         tabItem(
           tabName = "demographics_table",
-          box(
             width = 12,
-            h2("Demographics"),
+            h2("Characteristics"),
             tabsetPanel(
               type="tabs",
-              tabPanel("Demographics", icon = icon("th"),demographicsUI("demographicsTable",demographics)),
-              tabPanel("Table2", icon = icon("th"),demographicsUI("tab2",demographics))
+              tabPanel("Tables", icon = icon("th"),demographicsUI("demographicsTable",demographics)),
+              tabPanel("Plots", icon = icon("chart-line"),demographicsUI("tab2",demographics))
             )
-          )
+
         )
 
     )
@@ -53,7 +54,7 @@ ui <- dashboardPage(
 
 server <- function(input,output,session) {
   demographicsServer("demographicsTable",data=demographics)
-  demographicsServer("tab2",data=head(demographics))
+  demographicsServer("tab2",data=demographics)
 
 }
 

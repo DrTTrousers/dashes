@@ -1,0 +1,147 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Number records,NA,count,integer,7,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Number records,NA,count,integer,143,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Number records,NA,count,integer,23,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Number records,NA,count,integer,5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Number subjects,NA,count,integer,7,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Number subjects,NA,count,integer,132,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Number subjects,NA,count,integer,21,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Number subjects,NA,count,integer,5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort start date,NA,min,date,2018-12-07,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort start date,NA,min,date,2018-05-25,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort start date,NA,min,date,2018-08-22,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort start date,NA,min,date,2018-09-18,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort start date,NA,q25,date,2020-03-11,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort start date,NA,q25,date,2020-10-31,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort start date,NA,q25,date,2019-07-12,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort start date,NA,q25,date,2020-09-29,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort start date,NA,median,date,2021-12-21,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort start date,NA,median,date,2021-08-18,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort start date,NA,median,date,2021-04-20,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort start date,NA,median,date,2021-03-08,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort start date,NA,q75,date,2022-05-21,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort start date,NA,q75,date,2022-10-03,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort start date,NA,q75,date,2022-04-20,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort start date,NA,q75,date,2021-11-23,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort start date,NA,max,date,2023-05-30,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort start date,NA,max,date,2023-11-16,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort start date,NA,max,date,2023-05-30,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort start date,NA,max,date,2022-12-15,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort end date,NA,min,date,2019-02-22,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort end date,NA,min,date,2018-06-23,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort end date,NA,min,date,2018-09-20,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort end date,NA,min,date,2019-03-07,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort end date,NA,q25,date,2020-04-09,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort end date,NA,q25,date,2020-12-31,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort end date,NA,q25,date,2019-08-24,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort end date,NA,q25,date,2020-10-28,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort end date,NA,median,date,2022-01-19,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort end date,NA,median,date,2021-10-13,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort end date,NA,median,date,2021-08-04,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort end date,NA,median,date,2021-04-06,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort end date,NA,q75,date,2022-06-19,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort end date,NA,q75,date,2022-11-15,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort end date,NA,q75,date,2022-06-13,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort end date,NA,q75,date,2021-12-22,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cohort end date,NA,max,date,2023-06-28,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cohort end date,NA,max,date,2023-12-31,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cohort end date,NA,max,date,2023-09-20,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cohort end date,NA,max,date,2023-01-13,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,min,numeric,31,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,min,numeric,19,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,min,numeric,32,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,min,numeric,22,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,q25,numeric,39,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,q25,numeric,35.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,q25,numeric,43.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,q25,numeric,34,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,median,numeric,58,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,median,numeric,45,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,median,numeric,46,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,median,numeric,46,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,q75,numeric,64.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,q75,numeric,58.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,q75,numeric,58,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,q75,numeric,52,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,max,numeric,81,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,max,numeric,88,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,max,numeric,74,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,max,numeric,63,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,mean,numeric,53.8571428571429,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,mean,numeric,47.4405594405594,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,mean,numeric,49.2608695652174,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,mean,numeric,43.4,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Age,NA,sd,numeric,18.2886902340269,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Age,NA,sd,numeric,14.5870975101056,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Age,NA,sd,numeric,10.728964159543,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Age,NA,sd,numeric,15.8996855314814,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sex,Female,count,integer,NA,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sex,Female,count,integer,37,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sex,Female,count,integer,10,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sex,Male,count,integer,NA,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sex,Male,count,integer,106,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sex,Male,count,integer,13,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Sex,Male,count,integer,5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sex,Female,percentage,percentage,NA,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sex,Female,percentage,percentage,25.8741258741259,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sex,Female,percentage,percentage,43.4782608695652,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sex,Male,percentage,percentage,NA,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sex,Male,percentage,percentage,74.1258741258741,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sex,Male,percentage,percentage,56.5217391304348,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Sex,Male,percentage,percentage,100,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,min,numeric,669,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,min,numeric,378,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,min,numeric,502,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,min,numeric,465,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,q25,numeric,678,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,q25,numeric,1173,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,q25,numeric,1031.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,q25,numeric,763,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,median,numeric,900,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,median,numeric,2251,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,median,numeric,1981,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,median,numeric,2566,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,q75,numeric,3251.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,q75,numeric,4723,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,q75,numeric,4789,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,q75,numeric,3536,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,max,numeric,10001,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,max,numeric,9294,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,max,numeric,8348,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,max,numeric,4709,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,mean,numeric,2775.57142857143,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,mean,numeric,3052.54545454545,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,mean,numeric,3018.04347826087,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,mean,numeric,2407.8,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Prior observation,NA,sd,numeric,3417.20133331078,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Prior observation,NA,sd,numeric,2307.3136191259,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Prior observation,NA,sd,numeric,2292.81889778144,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Prior observation,NA,sd,numeric,1807.84559628305,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,min,numeric,215,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,min,numeric,29,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,min,numeric,29,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,min,numeric,109,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,q25,numeric,539.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,q25,numeric,178.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,q25,numeric,229.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,q25,numeric,637,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,median,numeric,737,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,median,numeric,493,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,median,numeric,713,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,median,numeric,1028,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,q75,numeric,1199.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,q75,numeric,960.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,q75,numeric,1135.5,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,q75,numeric,1188,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,max,numeric,1488,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,max,numeric,2028,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,max,numeric,1720,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,max,numeric,1930,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,mean,numeric,845.428571428571,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,mean,numeric,606.510489510489,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,mean,numeric,753.086956521739,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,mean,numeric,978.4,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Future observation,NA,sd,numeric,461.775146271739,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Future observation,NA,sd,numeric,469.95985544966,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Future observation,NA,sd,numeric,537.775207603552,overall,overall
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Future observation,NA,sd,numeric,675.341617257518,overall,overall
