@@ -8,13 +8,24 @@ library(shinyWidgets)
 library(reactable)
 library(dplyr)
 library(tidyr)
+library(plotly)
+library(thematic)
+library(here)
 
-source("demographicsModule.R")
-source("global.R")
+shiny_modules <- list.files(here("shiny/R/"),pattern = "*.R",full.names = TRUE)
+invisible(lapply(shiny_modules, source))
 
+
+thematic::thematic_shiny() # Change plot theme to match general "dark" or "light" theme
 
 cdm_names <- c("German Disease Analyzer 202312","IPCI")
-demographics <- read_csv("data/demographics.csv")
+
+# Load data ---------------------------------------------------------------
+
+demographics <- read_csv(here("shiny/data/demographics.csv"),show_col_types = FALSE)
+
+
+# Main UI -----------------------------------------------------------------
 
 ui <- dashboardPage(
   title = "P3-C1-000",
@@ -77,7 +88,7 @@ ui <- dashboardPage(
         h2("Database Details"),
         tabsetPanel(
           type="tabs",
-          tabPanel("Study databases", icon = icon("th"),demographicsUI("demographicsTable",demographics))
+          tabPanel("Study databases", icon = icon("th"),databaseDetailsUI("databaseDetails",databaseDetails))
         )
       ),
         tabItem(
@@ -86,7 +97,7 @@ ui <- dashboardPage(
             h2("Characteristics"),
             tabsetPanel(
               type="tabs",
-              tabPanel("Tables", icon = icon("th"),demographicsUI("demographicsTable",demographics)),
+              tabPanel("Demographics", icon = icon("chart-line"),demographicsUI("demographicsTable",demographics)),
               tabPanel("Plots", icon = icon("chart-line"),demographicsUI("tab2",demographics))
             )
         )
@@ -99,7 +110,10 @@ ui <- dashboardPage(
 
 
 
+# Server ------------------------------------------------------------------
+
 server <- function(input,output,session) {
+  demographicsServer("demographicsTable1",data=demographics)
   demographicsServer("demographicsTable",data=demographics)
   demographicsServer("tab2",data=demographics)
 
