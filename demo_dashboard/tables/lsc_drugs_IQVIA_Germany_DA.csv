@@ -1,0 +1,195 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension",-365 to 0,count,integer,31,concept_id,37003436
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension",-365 to 0,percentage,percentage,9.23,concept_id,37003436
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,gabapentin 300 MG Oral Capsule [Gabapentin 1a Pharma] Box of 200 by 1 A,-365 to 0,count,integer,NA,concept_id,40854822
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,gabapentin 300 MG Oral Capsule [Gabapentin 1a Pharma] Box of 200 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,40854822
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,sildenafil 50 MG Oral Tablet [Sildenafil Stada] Box of 24 by Stada,-365 to 0,count,integer,NA,concept_id,40945439
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,sildenafil 50 MG Oral Tablet [Sildenafil Stada] Box of 24 by Stada,-365 to 0,percentage,percentage,NA,concept_id,40945439
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,Baclofen 25 MG Oral Tablet [Baclofen-Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,41293502
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,Baclofen 25 MG Oral Tablet [Baclofen-Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,41293502
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,-365 to 0,count,integer,NA,concept_id,40885755
+1,German Disease Analyzer 202312,cohort_name,simm,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,40885755
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 150 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,count,integer,NA,concept_id,41039399
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 150 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,41039399
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Capsaicin 179 MG Transdermal System [Qutenza] Box of 2 by Gruenenthal,-365 to 0,count,integer,NA,concept_id,44167879
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Capsaicin 179 MG Transdermal System [Qutenza] Box of 2 by Gruenenthal,-365 to 0,percentage,percentage,NA,concept_id,44167879
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Trimipramine 25 MG Oral Tablet [Trimineurin] Box of 100 by Novartis,-365 to 0,count,integer,NA,concept_id,41100965
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Trimipramine 25 MG Oral Tablet [Trimineurin] Box of 100 by Novartis,-365 to 0,percentage,percentage,NA,concept_id,41100965
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,atorvastatin 40 MG Oral Tablet [Atorvastatin Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,40919053
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,atorvastatin 40 MG Oral Tablet [Atorvastatin Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,40919053
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,zolpidem 10 MG Oral Tablet Box of 20 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,41256573
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,zolpidem 10 MG Oral Tablet Box of 20 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,41256573
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Oxycodone 20 MG Extended Release Oral Tablet [Oxycodon Hcl Al] Box of 100 by Aliud,-365 to 0,count,integer,NA,concept_id,41196557
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Oxycodone 20 MG Extended Release Oral Tablet [Oxycodon Hcl Al] Box of 100 by Aliud,-365 to 0,percentage,percentage,NA,concept_id,41196557
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,-365 to 0,count,integer,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,-365 to 0,percentage,percentage,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibuflam] Box of 50 by Sanofi,-365 to 0,count,integer,NA,concept_id,41135574
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibuflam] Box of 50 by Sanofi,-365 to 0,percentage,percentage,NA,concept_id,41135574
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydromorphone 8 MG Extended Release Oral Capsule Box of 50 by Betapharm,-365 to 0,count,integer,NA,concept_id,41104249
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydromorphone 8 MG Extended Release Oral Capsule Box of 50 by Betapharm,-365 to 0,percentage,percentage,NA,concept_id,41104249
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,-365 to 0,count,integer,NA,concept_id,40885725
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,40885725
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 50 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,count,integer,NA,concept_id,41133471
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 50 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,41133471
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ramipril 10 MG Oral Tablet [Ramiclair] Box of 100 by Hennig,-365 to 0,count,integer,NA,concept_id,40883537
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ramipril 10 MG Oral Tablet [Ramiclair] Box of 100 by Hennig,-365 to 0,percentage,percentage,NA,concept_id,40883537
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole 40 MG Oral Tablet [Pantoprazol Ct] Box of 100 by AbZ-Pharma,-365 to 0,count,integer,NA,concept_id,44185809
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole 40 MG Oral Tablet [Pantoprazol Ct] Box of 100 by AbZ-Pharma,-365 to 0,percentage,percentage,NA,concept_id,44185809
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibuflam] Box of 100 by Sanofi,-365 to 0,count,integer,NA,concept_id,40885753
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 800 MG Oral Tablet [Ibuflam] Box of 100 by Sanofi,-365 to 0,percentage,percentage,NA,concept_id,40885753
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Mirtazapine 30 MG Oral Tablet [Mirtazapin Ct] Box of 100 by AbZ-Pharma,-365 to 0,count,integer,NA,concept_id,41009416
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Mirtazapine 30 MG Oral Tablet [Mirtazapin Ct] Box of 100 by AbZ-Pharma,-365 to 0,percentage,percentage,NA,concept_id,41009416
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lercanidipine 10 MG Oral Tablet [Lercanidipin Hcl Stada] Box of 100 by Stada,-365 to 0,count,integer,NA,concept_id,41072349
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lercanidipine 10 MG Oral Tablet [Lercanidipin Hcl Stada] Box of 100 by Stada,-365 to 0,percentage,percentage,NA,concept_id,41072349
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Bisoprolol 5 MG Oral Tablet [Biso Hennig] Box of 100 by Hennig,-365 to 0,count,integer,NA,concept_id,41231446
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Bisoprolol 5 MG Oral Tablet [Biso Hennig] Box of 100 by Hennig,-365 to 0,percentage,percentage,NA,concept_id,41231446
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli 100 MG Oral Capsule Box of 100 by Ardeypharm,-365 to 0,count,integer,NA,concept_id,41105031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli 100 MG Oral Capsule Box of 100 by Ardeypharm,-365 to 0,percentage,percentage,NA,concept_id,41105031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Loperamide 2 MG Oral Capsule [Lopedium] Box of 50 by Novartis,-365 to 0,count,integer,NA,concept_id,40854001
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Loperamide 2 MG Oral Capsule [Lopedium] Box of 50 by Novartis,-365 to 0,percentage,percentage,NA,concept_id,40854001
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 25 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,count,integer,NA,concept_id,41039383
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 25 MG Oral Capsule [Pregabalin 1a Pharma] Box of 100 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,41039383
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Naloxone / Oxycodone Extended Release Oral Tablet [Targin],-365 to 0,count,integer,NA,concept_id,44043907
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Naloxone / Oxycodone Extended Release Oral Tablet [Targin],-365 to 0,percentage,percentage,NA,concept_id,44043907
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydrochlorothiazide 25 MG Oral Tablet [Hct Ct] Box of 100 by AbZ-Pharma,-365 to 0,count,integer,NA,concept_id,40948272
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydrochlorothiazide 25 MG Oral Tablet [Hct Ct] Box of 100 by AbZ-Pharma,-365 to 0,percentage,percentage,NA,concept_id,40948272
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1200 MG Budesonide 0.00156 MG/MG Rectal Spray [Budenofalk] Box of 2 by Bb Farma,-365 to 0,count,integer,NA,concept_id,42876698
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1200 MG Budesonide 0.00156 MG/MG Rectal Spray [Budenofalk] Box of 2 by Bb Farma,-365 to 0,percentage,percentage,NA,concept_id,42876698
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,25 ML Opipramol 4 MG/ML Oral Solution [Insidon] Box of 1,-365 to 0,count,integer,NA,concept_id,41383869
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,25 ML Opipramol 4 MG/ML Oral Solution [Insidon] Box of 1,-365 to 0,percentage,percentage,NA,concept_id,41383869
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,quetiapine 25 MG Extended Release Oral Tablet [Quetiapin 1a Pharma] Box of 50 by 1 A,-365 to 0,count,integer,NA,concept_id,44181983
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,quetiapine 25 MG Extended Release Oral Tablet [Quetiapin 1a Pharma] Box of 50 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,44181983
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 100 MG Oral Capsule Box of 100,-365 to 0,count,integer,NA,concept_id,36891823
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin 100 MG Oral Capsule Box of 100,-365 to 0,percentage,percentage,NA,concept_id,36891823
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,50000 MG Hydrocortisone 0.01 MG/MG Topical Cream [Hydrocortison Heum] Box of 1 by Heumann,-365 to 0,count,integer,NA,concept_id,41498427
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,50000 MG Hydrocortisone 0.01 MG/MG Topical Cream [Hydrocortison Heum] Box of 1 by Heumann,-365 to 0,percentage,percentage,NA,concept_id,41498427
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metformin / sitagliptin Oral Tablet [Janumet],-365 to 0,count,integer,NA,concept_id,40146999
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metformin / sitagliptin Oral Tablet [Janumet],-365 to 0,percentage,percentage,NA,concept_id,40146999
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cholecalciferol 400 UNT Oral Tablet [Dekristol] Box of 100 by Mibe,-365 to 0,count,integer,NA,concept_id,40949428
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cholecalciferol 400 UNT Oral Tablet [Dekristol] Box of 100 by Mibe,-365 to 0,percentage,percentage,NA,concept_id,40949428
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,140 ACTUAT Mometasone 0.05 MG/ACTUAT Nasal Spray [Momegalen] by Galen,-365 to 0,count,integer,NA,concept_id,44217744
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,140 ACTUAT Mometasone 0.05 MG/ACTUAT Nasal Spray [Momegalen] by Galen,-365 to 0,percentage,percentage,NA,concept_id,44217744
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole 20 MG Oral Tablet [Pantoprazol Ratiopharm] Box of 28 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,44182093
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole 20 MG Oral Tablet [Pantoprazol Ratiopharm] Box of 28 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,44182093
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cannabis sativa seed extract Oral Tablet,-365 to 0,count,integer,NA,concept_id,36419279
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cannabis sativa seed extract Oral Tablet,-365 to 0,percentage,percentage,NA,concept_id,36419279
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Naproxen 500 MG Oral Tablet [Naproxen 1a Pharma] Box of 50 by 1 A,-365 to 0,count,integer,NA,concept_id,41290046
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Naproxen 500 MG Oral Tablet [Naproxen 1a Pharma] Box of 50 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,41290046
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,13800 MG lauromacrogols 0.949 MG/MG / Potassium 0.00338 MG/MG / Sodium 0.0383 MG/MG Oral Solution Box of 100 by Norgine,-365 to 0,count,integer,NA,concept_id,44206993
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,13800 MG lauromacrogols 0.949 MG/MG / Potassium 0.00338 MG/MG / Sodium 0.0383 MG/MG Oral Solution Box of 100 by Norgine,-365 to 0,percentage,percentage,NA,concept_id,44206993
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 50 by AbZ-Pharma,-365 to 0,count,integer,NA,concept_id,41323790
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 50 by AbZ-Pharma,-365 to 0,percentage,percentage,NA,concept_id,41323790
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1200 MG Budesonide 0.00156 MG/MG Rectal Solution [Budenofalk] Box of 2 by Dr.Falk,-365 to 0,count,integer,NA,concept_id,44201644
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1200 MG Budesonide 0.00156 MG/MG Rectal Solution [Budenofalk] Box of 2 by Dr.Falk,-365 to 0,percentage,percentage,NA,concept_id,44201644
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,300 ML metylperon 0.0833 MG/ML Oral Solution [Melneurin] Box of 1 by Novartis,-365 to 0,count,integer,NA,concept_id,41439281
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,300 ML metylperon 0.0833 MG/ML Oral Solution [Melneurin] Box of 1 by Novartis,-365 to 0,percentage,percentage,NA,concept_id,41439281
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1 ML Vitamin B 12 1 MG/ML Injectable Solution Box of 10 by Mibe,-365 to 0,count,integer,NA,concept_id,41328784
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,1 ML Vitamin B 12 1 MG/ML Injectable Solution Box of 10 by Mibe,-365 to 0,percentage,percentage,NA,concept_id,41328784
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Metoclopramide 10 MG Oral Tablet [Mcp Al] Box of 100 by Aliud,-365 to 0,count,integer,NA,concept_id,41134779
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Metoclopramide 10 MG Oral Tablet [Mcp Al] Box of 100 by Aliud,-365 to 0,percentage,percentage,NA,concept_id,41134779
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Amoxicillin 750 MG Oral Tablet Box of 20,-365 to 0,count,integer,NA,concept_id,41150708
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Amoxicillin 750 MG Oral Tablet Box of 20,-365 to 0,percentage,percentage,NA,concept_id,41150708
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 20 MG Delayed Release Oral Tablet [Pantoprazol - 1a Pharma] Box of 30 by 1 A,-365 to 0,count,integer,NA,concept_id,44174614
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 20 MG Delayed Release Oral Tablet [Pantoprazol - 1a Pharma] Box of 30 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,44174614
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,50 ML Aluminum carbonate 1.92 MG/ML Oral Solution [Gargarisma] Box of 1 by Krewel Meuselbach,-365 to 0,count,integer,NA,concept_id,41394812
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,50 ML Aluminum carbonate 1.92 MG/ML Oral Solution [Gargarisma] Box of 1 by Krewel Meuselbach,-365 to 0,percentage,percentage,NA,concept_id,41394812
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Acetylcysteine 200 MG Oral Tablet Box of 20 by Novartis,-365 to 0,count,integer,NA,concept_id,41325324
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Acetylcysteine 200 MG Oral Tablet Box of 20 by Novartis,-365 to 0,percentage,percentage,NA,concept_id,41325324
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,"Influenza, injectable, quadrivalent, preservative free",-365 to 0,count,integer,NA,concept_id,40213146
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,"Influenza, injectable, quadrivalent, preservative free",-365 to 0,percentage,percentage,NA,concept_id,40213146
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Zinc Gluconate 15 MG Oral Capsule Box of 100 by Dr.Falk,-365 to 0,count,integer,NA,concept_id,41069218
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Zinc Gluconate 15 MG Oral Capsule Box of 100 by Dr.Falk,-365 to 0,percentage,percentage,NA,concept_id,41069218
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,tianeptine 12.5 MG Oral Tablet [Tianeurax] Box of 100 by Neuraxpharm,-365 to 0,count,integer,NA,concept_id,41132463
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,tianeptine 12.5 MG Oral Tablet [Tianeurax] Box of 100 by Neuraxpharm,-365 to 0,percentage,percentage,NA,concept_id,41132463
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Escitalopram 10 MG Oral Tablet [Escitalopram Al] Box of 100 by Aliud,-365 to 0,count,integer,NA,concept_id,41042269
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Escitalopram 10 MG Oral Tablet [Escitalopram Al] Box of 100 by Aliud,-365 to 0,percentage,percentage,NA,concept_id,41042269
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Baclofen 25 MG Oral Tablet [Baclofen Al] Box of 100 by Aliud,-365 to 0,count,integer,NA,concept_id,41293503
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Baclofen 25 MG Oral Tablet [Baclofen Al] Box of 100 by Aliud,-365 to 0,percentage,percentage,NA,concept_id,41293503
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,-365 to 0,count,integer,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,-365 to 0,percentage,percentage,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Dipyrone 500 MG Oral Tablet Box of 50 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,40853783
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Dipyrone 500 MG Oral Tablet Box of 50 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,40853783
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 40 MG Oral Tablet [Pantoprazol Denk] Box of 98,-365 to 0,count,integer,NA,concept_id,36419413
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 40 MG Oral Tablet [Pantoprazol Denk] Box of 98,-365 to 0,percentage,percentage,NA,concept_id,36419413
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.4 ML adalimumab 100 MG/ML Auto-Injector [Humira] Box of 6,-365 to 0,count,integer,NA,concept_id,44196902
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.4 ML adalimumab 100 MG/ML Auto-Injector [Humira] Box of 6,-365 to 0,percentage,percentage,NA,concept_id,44196902
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Fosfomycin 3000 MG Oral Solution Box of 1,-365 to 0,count,integer,NA,concept_id,21169670
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Fosfomycin 3000 MG Oral Solution Box of 1,-365 to 0,percentage,percentage,NA,concept_id,21169670
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML xylometazoline 1 MG/ML Nasal Solution [Schnupfen Endrine] Box of 1 by Chiesi,-365 to 0,count,integer,NA,concept_id,41368614
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML xylometazoline 1 MG/ML Nasal Solution [Schnupfen Endrine] Box of 1 by Chiesi,-365 to 0,percentage,percentage,NA,concept_id,41368614
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Lisdexamfetamine 30 MG Oral Capsule [Elvanse] by Shire,-365 to 0,count,integer,NA,concept_id,21095302
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Lisdexamfetamine 30 MG Oral Capsule [Elvanse] by Shire,-365 to 0,percentage,percentage,NA,concept_id,21095302
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,zolpidem 10 MG Oral Tablet [Zolpidem 1a Pharma] Box of 20 by 1 A,-365 to 0,count,integer,NA,concept_id,41037932
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,zolpidem 10 MG Oral Tablet [Zolpidem 1a Pharma] Box of 20 by 1 A,-365 to 0,percentage,percentage,NA,concept_id,41037932
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 20 by AbZ-Pharma,-365 to 0,count,integer,NA,concept_id,41199506
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 20 by AbZ-Pharma,-365 to 0,percentage,percentage,NA,concept_id,41199506
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,101000 MG Urea 0.12 MG/MG Topical Cream Box of 1 by Acis,-365 to 0,count,integer,NA,concept_id,44212523
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,101000 MG Urea 0.12 MG/MG Topical Cream Box of 1 by Acis,-365 to 0,percentage,percentage,NA,concept_id,44212523
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 20 MG Oral Tablet [Pantoprazol Ratiopharm] Box of 98 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,44159598
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,pantoprazole 20 MG Oral Tablet [Pantoprazol Ratiopharm] Box of 98 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,44159598
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,1990 MG mesalamine 1 MG/MG Extended Release Suspension [Pentasa] Box of 120 by Ferring,-365 to 0,count,integer,NA,concept_id,41452299
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,1990 MG mesalamine 1 MG/MG Extended Release Suspension [Pentasa] Box of 120 by Ferring,-365 to 0,percentage,percentage,NA,concept_id,41452299
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,upadacitinib 15 MG Extended Release Oral Tablet [Rinvoq],-365 to 0,count,integer,NA,concept_id,1361605
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,upadacitinib 15 MG Extended Release Oral Tablet [Rinvoq],-365 to 0,percentage,percentage,NA,concept_id,1361605
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,amoxicillin / clavulanate Oral Tablet,-365 to 0,count,integer,NA,concept_id,40105046
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,amoxicillin / clavulanate Oral Tablet,-365 to 0,percentage,percentage,NA,concept_id,40105046
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML Naphazoline 0.03 MG/ML Prefilled Applicator [Proculin] Box of 1,-365 to 0,count,integer,NA,concept_id,36418604
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,10 ML Naphazoline 0.03 MG/ML Prefilled Applicator [Proculin] Box of 1,-365 to 0,percentage,percentage,NA,concept_id,36418604
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule Box of 26 by Medice,-365 to 0,count,integer,NA,concept_id,41009603
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule Box of 26 by Medice,-365 to 0,percentage,percentage,NA,concept_id,41009603
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,50 ML ciclopirox 0.2 MG/ML Injectable Solution [Batrafen] Box of 1 by Sanofi,-365 to 0,count,integer,NA,concept_id,41398794
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,50 ML ciclopirox 0.2 MG/ML Injectable Solution [Batrafen] Box of 1 by Sanofi,-365 to 0,percentage,percentage,NA,concept_id,41398794
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Trazodone 100 MG Oral Tablet Box of 50 by Neuraxpharm,-365 to 0,count,integer,NA,concept_id,41226024
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Trazodone 100 MG Oral Tablet Box of 50 by Neuraxpharm,-365 to 0,percentage,percentage,NA,concept_id,41226024
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Theophylline 250 MG Extended Release Oral Capsule [Theophyllin Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,count,integer,NA,concept_id,41257093
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Theophylline 250 MG Extended Release Oral Capsule [Theophyllin Ratiopharm] Box of 100 by Ratiopharm,-365 to 0,percentage,percentage,NA,concept_id,41257093
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Amoxicillin 1000 MG / Clavulanate 156 MG Oral Tablet Box of 20 by Heumann,-365 to 0,count,integer,NA,concept_id,44175483
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Amoxicillin 1000 MG / Clavulanate 156 MG Oral Tablet Box of 20 by Heumann,-365 to 0,percentage,percentage,NA,concept_id,44175483
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Beclomethasone / formoterol Dry Powder Inhaler [Foster],-365 to 0,count,integer,NA,concept_id,40895572
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Beclomethasone / formoterol Dry Powder Inhaler [Foster],-365 to 0,percentage,percentage,NA,concept_id,40895572
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Lisdexamfetamine 50 MG Oral Capsule [Elvanse] by Shire,-365 to 0,count,integer,NA,concept_id,21105157
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Lisdexamfetamine 50 MG Oral Capsule [Elvanse] by Shire,-365 to 0,percentage,percentage,NA,concept_id,21105157
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule [Ritalin] Box of 56 by Novartis,-365 to 0,count,integer,NA,concept_id,41228493
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule [Ritalin] Box of 56 by Novartis,-365 to 0,percentage,percentage,NA,concept_id,41228493
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.4 ML adalimumab 100 MG/ML Auto-Injector [Humira] Box of 6 by Cc,-365 to 0,count,integer,NA,concept_id,44196952
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.4 ML adalimumab 100 MG/ML Auto-Injector [Humira] Box of 6 by Cc,-365 to 0,percentage,percentage,NA,concept_id,44196952
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,dorzolamide / Timolol Prefilled Applicator [Dorzolamid Al],-365 to 0,count,integer,NA,concept_id,40832546
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,dorzolamide / Timolol Prefilled Applicator [Dorzolamid Al],-365 to 0,percentage,percentage,NA,concept_id,40832546
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,PRIMULA VERIS FLOWER EXTRACT 60 MG / Thymus vulgaris whole extract 160 MG Oral Tablet [Bronchipret] Box of 20 by Bionorica,-365 to 0,count,integer,NA,concept_id,41227190
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,PRIMULA VERIS FLOWER EXTRACT 60 MG / Thymus vulgaris whole extract 160 MG Oral Tablet [Bronchipret] Box of 20 by Bionorica,-365 to 0,percentage,percentage,NA,concept_id,41227190
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,5000 MG dexpanthenol 0.01 MG/MG Ophthalmic Ointment [BEPANTHEN] Box of 1 by Bayer,-365 to 0,count,integer,NA,concept_id,41472230
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,5000 MG dexpanthenol 0.01 MG/MG Ophthalmic Ointment [BEPANTHEN] Box of 1 by Bayer,-365 to 0,percentage,percentage,NA,concept_id,41472230
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,atomoxetine 18 MG Oral Capsule Box of 28 by Lilly,-365 to 0,count,integer,NA,concept_id,40950275
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,atomoxetine 18 MG Oral Capsule Box of 28 by Lilly,-365 to 0,percentage,percentage,NA,concept_id,40950275
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.5 ML Ciprofloxacin 2 MG/ML Otic Solution [Panotile Cipro] Box of 20 by Pierre Fabre,-365 to 0,count,integer,NA,concept_id,41408197
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,0.5 ML Ciprofloxacin 2 MG/ML Otic Solution [Panotile Cipro] Box of 20 by Pierre Fabre,-365 to 0,percentage,percentage,NA,concept_id,41408197
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule Box of 52,-365 to 0,count,integer,NA,concept_id,36420278
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Methylphenidate 10 MG Extended Release Oral Capsule Box of 52,-365 to 0,percentage,percentage,NA,concept_id,36420278
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibuflam] Box of 50 by Sanofi,-365 to 0,count,integer,NA,concept_id,41166797
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibuflam] Box of 50 by Sanofi,-365 to 0,percentage,percentage,NA,concept_id,41166797
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,duloxetine 30 MG Delayed Release Oral Capsule [Duloxetin Glenmark] Box of 98 by Glenmark,-365 to 0,count,integer,NA,concept_id,44163918
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,duloxetine 30 MG Delayed Release Oral Capsule [Duloxetin Glenmark] Box of 98 by Glenmark,-365 to 0,percentage,percentage,NA,concept_id,44163918
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Cefuroxime 500 MG Oral Tablet [Cefurox] Box of 14 by Basics,-365 to 0,count,integer,NA,concept_id,44186584
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Cefuroxime 500 MG Oral Tablet [Cefurox] Box of 14 by Basics,-365 to 0,percentage,percentage,NA,concept_id,44186584
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,etoricoxib 120 MG Oral Tablet [Arcoxia] Box of 50 by Eurim-Pharm,-365 to 0,count,integer,NA,concept_id,36036335
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,etoricoxib 120 MG Oral Tablet [Arcoxia] Box of 50 by Eurim-Pharm,-365 to 0,percentage,percentage,NA,concept_id,36036335
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Trimipramine 25 MG Oral Tablet [Trimineurin] Box of 100 by Novartis,0 to 0,count,integer,NA,concept_id,41100965
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Trimipramine 25 MG Oral Tablet [Trimineurin] Box of 100 by Novartis,0 to 0,percentage,percentage,NA,concept_id,41100965
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydromorphone 8 MG Extended Release Oral Capsule Box of 50 by Betapharm,0 to 0,count,integer,NA,concept_id,41104249
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Hydromorphone 8 MG Extended Release Oral Capsule Box of 50 by Betapharm,0 to 0,percentage,percentage,NA,concept_id,41104249
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,0 to 0,count,integer,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,10 ML Cannabinol 0.25 MG/ML / Tetrahydrocannabinol 0.27 MG/ML Oral Solution [Sativex] by Almirall,0 to 0,percentage,percentage,NA,concept_id,41364262
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,0 to 0,count,integer,NA,concept_id,40885725
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ibuprofen 600 MG Oral Tablet [Ibu 1a Pharma] Box of 50 by 1 A,0 to 0,percentage,percentage,NA,concept_id,40885725
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 50 by AbZ-Pharma,0 to 0,count,integer,NA,concept_id,41323790
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 50 by AbZ-Pharma,0 to 0,percentage,percentage,NA,concept_id,41323790
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,13800 MG lauromacrogols 0.949 MG/MG / Potassium 0.00338 MG/MG / Sodium 0.0383 MG/MG Oral Solution Box of 100 by Norgine,0 to 0,count,integer,NA,concept_id,44206993
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,13800 MG lauromacrogols 0.949 MG/MG / Potassium 0.00338 MG/MG / Sodium 0.0383 MG/MG Oral Solution Box of 100 by Norgine,0 to 0,percentage,percentage,NA,concept_id,44206993
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli 100 MG Oral Capsule Box of 100 by Ardeypharm,0 to 0,count,integer,NA,concept_id,41105031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli 100 MG Oral Capsule Box of 100 by Ardeypharm,0 to 0,percentage,percentage,NA,concept_id,41105031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,300 ML metylperon 0.0833 MG/ML Oral Solution [Melneurin] Box of 1 by Novartis,0 to 0,count,integer,NA,concept_id,41439281
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,300 ML metylperon 0.0833 MG/ML Oral Solution [Melneurin] Box of 1 by Novartis,0 to 0,percentage,percentage,NA,concept_id,41439281
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 20 by AbZ-Pharma,0 to 0,count,integer,NA,concept_id,41199506
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Diazepam 5 MG Oral Tablet [Diazepam Abz] Box of 20 by AbZ-Pharma,0 to 0,percentage,percentage,NA,concept_id,41199506
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Acetylcysteine 200 MG Oral Tablet Box of 20 by Novartis,0 to 0,count,integer,NA,concept_id,41325324
+1,German Disease Analyzer 202312,cohort_name,bedia,overall,overall,Acetylcysteine 200 MG Oral Tablet Box of 20 by Novartis,0 to 0,percentage,percentage,NA,concept_id,41325324

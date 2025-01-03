@@ -1,0 +1,22 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202309,overall,overall,overall,overall,number records,NA,count,integer,24440,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,number subjects,NA,count,integer,24440,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,mean,numeric,81.8412029459902,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,sd,numeric,6.54089330800623,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,median,numeric,82,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,q25,numeric,77,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,65 to 74,count,integer,3785,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,75 to 84,count,integer,11704,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,85 or above,count,integer,8951,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,65 to 74,percentage,percentage,15.486906710311,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,75 to 84,percentage,percentage,47.8887070376432,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,age_group,85 or above,percentage,percentage,36.6243862520458,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,Female,count,integer,15903,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,Male,count,integer,8522,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,None,count,integer,15,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,Female,percentage,percentage,65.069558101473,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,Male,percentage,percentage,34.8690671031097,overall,overall
+1,German Disease Analyzer 202309,overall,overall,overall,overall,sex,None,percentage,percentage,0.0613747954173486,overall,overall

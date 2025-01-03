@@ -1,3 +1,19 @@
+library(fresh)
+library(shiny)
+library(shinydashboard)
+library(bs4Dash)
+library(bslib)
+library(readr)
+library(shinyWidgets)
+library(reactable)
+library(dplyr)
+library(tidyr)
+library(plotly)
+library(thematic)
+library(here)
+library(tidyr)
+library(dplyr)
+
 cdm_names <- c("German Disease Analyzer 202312","IPCI")
 
 # Create the theme
@@ -30,3 +46,28 @@ mytheme <- fresh::create_theme(
     gray_900 = "#FFF", white = "#272c30"
   )
 )
+
+
+
+reactable_theme <- function(theme){
+  if (theme == "Dark") {
+  reactableTheme(
+    color = "white",
+    backgroundColor = "black",
+    borderColor = "gray",
+    stripedColor = "rgba(255, 255, 255, 0.1)",
+    highlightColor = "rgba(255, 255, 255, 0.2)",
+    inputStyle = list(color = "black", backgroundColor = "white")
+  )
+    }
+  else {
+    reactableTheme(
+    color = "black",
+    backgroundColor = "white",
+    borderColor = "gray",
+    stripedColor = "rgba(0, 0, 0, 0.1)",
+    highlightColor = "rgba(0, 0, 0, 0.2)",
+    inputStyle = list(color = "white", backgroundColor = "black")
+  )
+}
+}

@@ -1,0 +1,181 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Neck pain,-365 to -1,count,integer,156,concept_id,24134
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Neck pain,-365 to -1,percentage,percentage,0.64,concept_id,24134
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Gastro-esophageal reflux disease with esophagitis,-365 to -1,count,integer,123,concept_id,30437
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Gastro-esophageal reflux disease with esophagitis,-365 to -1,percentage,percentage,0.5,concept_id,30437
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Scoliosis deformity of spine,-365 to -1,count,integer,151,concept_id,72418
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Scoliosis deformity of spine,-365 to -1,percentage,percentage,0.62,concept_id,72418
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Arthropathy,-365 to -1,count,integer,328,concept_id,73553
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Arthropathy,-365 to -1,percentage,percentage,1.34,concept_id,73553
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Congenital deformity of foot,-365 to -1,count,integer,197,concept_id,74472
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Congenital deformity of foot,-365 to -1,percentage,percentage,0.81,concept_id,74472
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Joint pain,-365 to -1,count,integer,144,concept_id,77074
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Joint pain,-365 to -1,percentage,percentage,0.59,concept_id,77074
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spinal stenosis,-365 to -1,count,integer,253,concept_id,77079
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spinal stenosis,-365 to -1,percentage,percentage,1.04,concept_id,77079
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporosis,-365 to -1,count,integer,514,concept_id,80502
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporosis,-365 to -1,percentage,percentage,2.1,concept_id,80502
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary tract infectious disease,-365 to -1,count,integer,146,concept_id,81902
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary tract infectious disease,-365 to -1,percentage,percentage,0.6,concept_id,81902
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of muscle,-365 to -1,count,integer,139,concept_id,137275
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of muscle,-365 to -1,percentage,percentage,0.57,concept_id,137275
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Hypothyroidism,-365 to -1,count,integer,131,concept_id,140673
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Hypothyroidism,-365 to -1,percentage,percentage,0.54,concept_id,140673
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of kidney due to diabetes mellitus,-365 to -1,count,integer,164,concept_id,192279
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of kidney due to diabetes mellitus,-365 to -1,percentage,percentage,0.67,concept_id,192279
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Renal failure syndrome,-365 to -1,count,integer,133,concept_id,192359
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Renal failure syndrome,-365 to -1,percentage,percentage,0.54,concept_id,192359
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Low back pain,-365 to -1,count,integer,294,concept_id,194133
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Low back pain,-365 to -1,percentage,percentage,1.2,concept_id,194133
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary incontinence,-365 to -1,count,integer,246,concept_id,197672
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary incontinence,-365 to -1,percentage,percentage,1.01,concept_id,197672
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic obstructive lung disease,-365 to -1,count,integer,130,concept_id,255573
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic obstructive lung disease,-365 to -1,percentage,percentage,0.53,concept_id,255573
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic ischemic heart disease,-365 to -1,count,integer,264,concept_id,315286
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic ischemic heart disease,-365 to -1,percentage,percentage,1.08,concept_id,315286
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Heart failure,-365 to -1,count,integer,172,concept_id,316139
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Heart failure,-365 to -1,percentage,percentage,0.7,concept_id,316139
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Coronary arteriosclerosis,-365 to -1,count,integer,166,concept_id,317576
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Coronary arteriosclerosis,-365 to -1,percentage,percentage,0.68,concept_id,317576
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Essential hypertension,-365 to -1,count,integer,881,concept_id,320128
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Essential hypertension,-365 to -1,percentage,percentage,3.6,concept_id,320128
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Peripheral vascular disease,-365 to -1,count,integer,154,concept_id,321052
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Peripheral vascular disease,-365 to -1,percentage,percentage,0.63,concept_id,321052
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to type 2 diabetes mellitus,-365 to -1,count,integer,171,concept_id,376065
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to type 2 diabetes mellitus,-365 to -1,percentage,percentage,0.7,concept_id,376065
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Parkinson's disease,-365 to -1,count,integer,160,concept_id,381270
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Parkinson's disease,-365 to -1,percentage,percentage,0.65,concept_id,381270
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cerebrovascular disease,-365 to -1,count,integer,150,concept_id,381591
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cerebrovascular disease,-365 to -1,percentage,percentage,0.61,concept_id,381591
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dizziness and giddiness,-365 to -1,count,integer,496,concept_id,433316
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dizziness and giddiness,-365 to -1,percentage,percentage,2.03,concept_id,433316
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Obesity,-365 to -1,count,integer,210,concept_id,433736
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Obesity,-365 to -1,percentage,percentage,0.86,concept_id,433736
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Senility,-365 to -1,count,integer,262,concept_id,435088
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Senility,-365 to -1,percentage,percentage,1.07,concept_id,435088
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sleep disorder,-365 to -1,count,integer,122,concept_id,435524
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sleep disorder,-365 to -1,percentage,percentage,0.5,concept_id,435524
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Vitamin D deficiency,-365 to -1,count,integer,178,concept_id,436070
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Vitamin D deficiency,-365 to -1,percentage,percentage,0.73,concept_id,436070
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic pain,-365 to -1,count,integer,386,concept_id,436096
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic pain,-365 to -1,percentage,percentage,1.58,concept_id,436096
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Metabolic disease,-365 to -1,count,integer,128,concept_id,436670
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Metabolic disease,-365 to -1,percentage,percentage,0.52,concept_id,436670
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Pure hypercholesterolemia,-365 to -1,count,integer,301,concept_id,437827
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Pure hypercholesterolemia,-365 to -1,percentage,percentage,1.23,concept_id,437827
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Left heart failure,-365 to -1,count,integer,136,concept_id,439846
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Left heart failure,-365 to -1,percentage,percentage,0.56,concept_id,439846
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Malaise and fatigue,-365 to -1,count,integer,137,concept_id,439926
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Malaise and fatigue,-365 to -1,percentage,percentage,0.56,concept_id,439926
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Depressive disorder,-365 to -1,count,integer,263,concept_id,440383
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Depressive disorder,-365 to -1,percentage,percentage,1.08,concept_id,440383
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic kidney disease stage 3,-365 to -1,count,integer,214,concept_id,443597
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic kidney disease stage 3,-365 to -1,percentage,percentage,0.88,concept_id,443597
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to diabetes mellitus,-365 to -1,count,integer,232,concept_id,443730
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to diabetes mellitus,-365 to -1,percentage,percentage,0.95,concept_id,443730
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Renal disorder due to type 2 diabetes mellitus,-365 to -1,count,integer,148,concept_id,443731
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Renal disorder due to type 2 diabetes mellitus,-365 to -1,percentage,percentage,0.61,concept_id,443731
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder due to type 2 diabetes mellitus,-365 to -1,count,integer,179,concept_id,443732
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder due to type 2 diabetes mellitus,-365 to -1,percentage,percentage,0.73,concept_id,443732
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Lumbago with sciatica,-365 to -1,count,integer,152,concept_id,4001450
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Lumbago with sciatica,-365 to -1,percentage,percentage,0.62,concept_id,4001450
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Falls,-365 to -1,count,integer,3126,concept_id,4059015
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Falls,-365 to -1,percentage,percentage,12.79,concept_id,4059015
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Atrial arrhythmia,-365 to -1,count,integer,178,concept_id,4068155
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Atrial arrhythmia,-365 to -1,percentage,percentage,0.73,concept_id,4068155
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of hip,-365 to -1,count,integer,364,concept_id,4079749
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of hip,-365 to -1,percentage,percentage,1.49,concept_id,4079749
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of knee,-365 to -1,count,integer,504,concept_id,4079750
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of knee,-365 to -1,percentage,percentage,2.06,concept_id,4079750
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Hyperuricemia without signs of inflammatory arthritis and tophaceous disease,-365 to -1,count,integer,197,concept_id,4098611
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Hyperuricemia without signs of inflammatory arthritis and tophaceous disease,-365 to -1,percentage,percentage,0.81,concept_id,4098611
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Localized edema,-365 to -1,count,integer,130,concept_id,4171917
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Localized edema,-365 to -1,percentage,percentage,0.53,concept_id,4171917
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Polyneuropathy,-365 to -1,count,integer,231,concept_id,4174262
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Polyneuropathy,-365 to -1,percentage,percentage,0.95,concept_id,4174262
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of body system,-365 to -1,count,integer,211,concept_id,4180628
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of body system,-365 to -1,percentage,percentage,0.86,concept_id,4180628
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Varicose veins of lower extremity without ulcer AND without inflammation,-365 to -1,count,integer,125,concept_id,4181705
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Varicose veins of lower extremity without ulcer AND without inflammation,-365 to -1,percentage,percentage,0.51,concept_id,4181705
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dementia,-365 to -1,count,integer,213,concept_id,4182210
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dementia,-365 to -1,percentage,percentage,0.87,concept_id,4182210
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Illness,-365 to -1,count,integer,146,concept_id,4192174
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Illness,-365 to -1,percentage,percentage,0.6,concept_id,4192174
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Type 2 diabetes mellitus without complication,-365 to -1,count,integer,422,concept_id,4193704
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Type 2 diabetes mellitus without complication,-365 to -1,percentage,percentage,1.73,concept_id,4193704
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Nerve root disorder,-365 to -1,count,integer,522,concept_id,4216397
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Nerve root disorder,-365 to -1,percentage,percentage,2.14,concept_id,4216397
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spondylosis,-365 to -1,count,integer,500,concept_id,4227449
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spondylosis,-365 to -1,percentage,percentage,2.05,concept_id,4227449
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of musculoskeletal system,-365 to -1,count,integer,238,concept_id,4244662
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of musculoskeletal system,-365 to -1,percentage,percentage,0.97,concept_id,4244662
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Intervertebral disc prolapse,-365 to -1,count,integer,130,concept_id,4251304
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Intervertebral disc prolapse,-365 to -1,percentage,percentage,0.53,concept_id,4251304
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Difficulty walking,-365 to -1,count,integer,239,concept_id,36714126
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Difficulty walking,-365 to -1,percentage,percentage,0.98,concept_id,36714126
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporotic fracture,-365 to -1,count,integer,123,concept_id,40480160
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporotic fracture,-365 to -1,percentage,percentage,0.5,concept_id,40480160
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of vertebral column,-365 to -1,count,integer,158,concept_id,44782549
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of vertebral column,-365 to -1,percentage,percentage,0.65,concept_id,44782549
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Scoliosis deformity of spine,0 to 0,count,integer,124,concept_id,72418
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Scoliosis deformity of spine,0 to 0,percentage,percentage,0.51,concept_id,72418
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Arthropathy,0 to 0,count,integer,216,concept_id,73553
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Arthropathy,0 to 0,percentage,percentage,0.88,concept_id,73553
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Congenital deformity of foot,0 to 0,count,integer,150,concept_id,74472
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Congenital deformity of foot,0 to 0,percentage,percentage,0.61,concept_id,74472
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spinal stenosis,0 to 0,count,integer,185,concept_id,77079
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spinal stenosis,0 to 0,percentage,percentage,0.76,concept_id,77079
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporosis,0 to 0,count,integer,347,concept_id,80502
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoporosis,0 to 0,percentage,percentage,1.42,concept_id,80502
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of kidney due to diabetes mellitus,0 to 0,count,integer,132,concept_id,192279
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of kidney due to diabetes mellitus,0 to 0,percentage,percentage,0.54,concept_id,192279
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Low back pain,0 to 0,count,integer,199,concept_id,194133
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Low back pain,0 to 0,percentage,percentage,0.81,concept_id,194133
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary incontinence,0 to 0,count,integer,121,concept_id,197672
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Urinary incontinence,0 to 0,percentage,percentage,0.5,concept_id,197672
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic ischemic heart disease,0 to 0,count,integer,143,concept_id,315286
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic ischemic heart disease,0 to 0,percentage,percentage,0.59,concept_id,315286
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Essential hypertension,0 to 0,count,integer,602,concept_id,320128
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Essential hypertension,0 to 0,percentage,percentage,2.46,concept_id,320128
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Parkinson's disease,0 to 0,count,integer,129,concept_id,381270
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Parkinson's disease,0 to 0,percentage,percentage,0.53,concept_id,381270
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dizziness and giddiness,0 to 0,count,integer,350,concept_id,433316
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dizziness and giddiness,0 to 0,percentage,percentage,1.43,concept_id,433316
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Obesity,0 to 0,count,integer,154,concept_id,433736
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Obesity,0 to 0,percentage,percentage,0.63,concept_id,433736
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Senility,0 to 0,count,integer,213,concept_id,435088
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Senility,0 to 0,percentage,percentage,0.87,concept_id,435088
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic pain,0 to 0,count,integer,281,concept_id,436096
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic pain,0 to 0,percentage,percentage,1.15,concept_id,436096
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Pure hypercholesterolemia,0 to 0,count,integer,168,concept_id,437827
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Pure hypercholesterolemia,0 to 0,percentage,percentage,0.69,concept_id,437827
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Depressive disorder,0 to 0,count,integer,137,concept_id,440383
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Depressive disorder,0 to 0,percentage,percentage,0.56,concept_id,440383
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic kidney disease stage 3,0 to 0,count,integer,164,concept_id,443597
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Chronic kidney disease stage 3,0 to 0,percentage,percentage,0.67,concept_id,443597
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to diabetes mellitus,0 to 0,count,integer,168,concept_id,443730
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of nervous system due to diabetes mellitus,0 to 0,percentage,percentage,0.69,concept_id,443730
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder due to type 2 diabetes mellitus,0 to 0,count,integer,133,concept_id,443732
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder due to type 2 diabetes mellitus,0 to 0,percentage,percentage,0.54,concept_id,443732
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Falls,0 to 0,count,integer,3126,concept_id,4059015
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Falls,0 to 0,percentage,percentage,12.79,concept_id,4059015
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of hip,0 to 0,count,integer,256,concept_id,4079749
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of hip,0 to 0,percentage,percentage,1.05,concept_id,4079749
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of knee,0 to 0,count,integer,386,concept_id,4079750
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Osteoarthritis of knee,0 to 0,percentage,percentage,1.58,concept_id,4079750
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Polyneuropathy,0 to 0,count,integer,134,concept_id,4174262
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Polyneuropathy,0 to 0,percentage,percentage,0.55,concept_id,4174262
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of body system,0 to 0,count,integer,158,concept_id,4180628
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of body system,0 to 0,percentage,percentage,0.65,concept_id,4180628
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dementia,0 to 0,count,integer,125,concept_id,4182210
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dementia,0 to 0,percentage,percentage,0.51,concept_id,4182210
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Type 2 diabetes mellitus without complication,0 to 0,count,integer,221,concept_id,4193704
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Type 2 diabetes mellitus without complication,0 to 0,percentage,percentage,0.9,concept_id,4193704
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Nerve root disorder,0 to 0,count,integer,352,concept_id,4216397
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Nerve root disorder,0 to 0,percentage,percentage,1.44,concept_id,4216397
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spondylosis,0 to 0,count,integer,395,concept_id,4227449
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Spondylosis,0 to 0,percentage,percentage,1.62,concept_id,4227449
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of musculoskeletal system,0 to 0,count,integer,138,concept_id,4244662
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Disorder of musculoskeletal system,0 to 0,percentage,percentage,0.56,concept_id,4244662
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Difficulty walking,0 to 0,count,integer,207,concept_id,36714126
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Difficulty walking,0 to 0,percentage,percentage,0.85,concept_id,36714126

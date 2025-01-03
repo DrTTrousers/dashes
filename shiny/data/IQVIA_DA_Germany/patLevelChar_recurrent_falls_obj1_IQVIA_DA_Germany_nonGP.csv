@@ -1,0 +1,167 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Number records,NA,count,integer,24440,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Number subjects,NA,count,integer,24440,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort start date,NA,min,date,2013-01-02,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort start date,NA,q25,date,2017-06-19,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort start date,NA,median,date,2019-12-31,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort start date,NA,q75,date,2022-02-25,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort start date,NA,max,date,2023-09-29,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort end date,NA,min,date,2013-03-27,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort end date,NA,q25,date,2021-03-05,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort end date,NA,median,date,2023-05-17,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort end date,NA,q75,date,2023-09-30,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cohort end date,NA,max,date,2023-09-30,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,q25,numeric,77,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,median,numeric,82,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,mean,numeric,81.8412029459902,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Age,NA,sd,numeric,6.54089330800623,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,Female,count,integer,15903,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,Female,percentage,percentage,65.069558101473,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,Male,count,integer,8522,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,Male,percentage,percentage,34.8690671031097,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,None,count,integer,15,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Sex,None,percentage,percentage,0.0613747954173486,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,min,numeric,365,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,q25,numeric,1449,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,median,numeric,3179,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,q75,numeric,5298.25,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,max,numeric,11577,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,mean,numeric,3649.9017594108,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Prior observation,NA,sd,numeric,2569.84480083635,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,min,numeric,1,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,q25,numeric,288,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,median,numeric,698,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,q75,numeric,1396,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,max,numeric,3922,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,mean,numeric,939.553273322422,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Future observation,NA,sd,numeric,811.732359467561,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,min,numeric,2,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,q25,numeric,288,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,median,numeric,698,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,q75,numeric,1396,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,max,numeric,3923,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,mean,numeric,939.56035188216,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Days in cohort,NA,sd,numeric,811.788930955974,overall,overall
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antidepressants,count,integer,239,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antidepressants,percentage,percentage,0.977905073649755,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antimuscarinic drugs,count,integer,25,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antimuscarinic drugs,percentage,percentage,0.102291325695581,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Benzodiazepines,count,integer,62,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Benzodiazepines,percentage,percentage,0.253682487725041,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Opioids,count,integer,234,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Opioids,percentage,percentage,0.957446808510638,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Hypnotic z drugs,count,integer,54,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Hypnotic z drugs,percentage,percentage,0.220949263502455,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Alpha blockers,count,integer,88,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Alpha blockers,percentage,percentage,0.360065466448445,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antiepileptics,count,integer,46,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antiepileptics,percentage,percentage,0.188216039279869,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Centrally acting antihypertensives,count,integer,30,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Centrally acting antihypertensives,percentage,percentage,0.122749590834697,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antipsychotics,count,integer,143,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antipsychotics,percentage,percentage,0.585106382978723,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Vasodilating drugs,count,integer,719,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Vasodilating drugs,percentage,percentage,2.94189852700491,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,First generation antihistamines,count,integer,41,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,First generation antihistamines,percentage,percentage,0.167757774140753,table &&& window &&& value,drugs_cohort &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Diabetes mellitus,count,integer,459,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Diabetes mellitus,percentage,percentage,1.87806873977087,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Copd,count,integer,109,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Copd,percentage,percentage,0.445990180032733,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Anxiety,count,integer,90,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Anxiety,percentage,percentage,0.368248772504092,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Arthritis,count,integer,913,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Arthritis,percentage,percentage,3.73567921440262,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hypertension,count,integer,602,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hypertension,percentage,percentage,2.46317512274959,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Chronic pain,count,integer,313,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Chronic pain,percentage,percentage,1.28068739770867,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dementia,count,integer,229,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dementia,percentage,percentage,0.936988543371522,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Abnormal gait,count,integer,735,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Abnormal gait,percentage,percentage,3.00736497545008,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Depression,count,integer,238,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Depression,percentage,percentage,0.973813420621931,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Alcohol dependence,count,integer,14,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Alcohol dependence,percentage,percentage,0.0572831423895254,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Osteoporosis,count,integer,579,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Osteoporosis,percentage,percentage,2.36906710310966,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hearing impairment,count,integer,69,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hearing impairment,percentage,percentage,0.282324058919804,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Urinary incontinence,count,integer,127,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Urinary incontinence,percentage,percentage,0.519639934533552,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Visual impairment,count,integer,19,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Visual impairment,percentage,percentage,0.0777414075286416,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Parkinsons disease,count,integer,129,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Parkinsons disease,percentage,percentage,0.527823240589198,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dizziness,count,integer,354,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dizziness,percentage,percentage,1.44844517184943,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Malnutrition or weight loss,count,integer,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Malnutrition or weight loss,percentage,percentage,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Muscle weakness,count,integer,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Muscle weakness,percentage,percentage,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Stroke,count,integer,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Stroke,percentage,percentage,0,table &&& window &&& value,risk_factors &&& 0 to 0 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antimuscarinic drugs,count,integer,51,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antimuscarinic drugs,percentage,percentage,0.208674304418985,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Alpha blockers,count,integer,121,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Alpha blockers,percentage,percentage,0.495090016366612,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Opioids,count,integer,453,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Opioids,percentage,percentage,1.85351882160393,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,First generation antihistamines,count,integer,98,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,First generation antihistamines,percentage,percentage,0.400981996726678,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antiepileptics,count,integer,62,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antiepileptics,percentage,percentage,0.253682487725041,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antidepressants,count,integer,351,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antidepressants,percentage,percentage,1.43617021276596,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antipsychotics,count,integer,193,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Antipsychotics,percentage,percentage,0.789689034369885,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Centrally acting antihypertensives,count,integer,46,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Centrally acting antihypertensives,percentage,percentage,0.188216039279869,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Hypnotic z drugs,count,integer,111,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Hypnotic z drugs,percentage,percentage,0.45417348608838,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Vasodilating drugs,count,integer,908,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Vasodilating drugs,percentage,percentage,3.7152209492635,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Benzodiazepines,count,integer,142,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Comedications,Benzodiazepines,percentage,percentage,0.5810147299509,table &&& window &&& value,drugs_cohort &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Osteoporosis,count,integer,750,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Osteoporosis,percentage,percentage,3.06873977086743,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Copd,count,integer,161,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Copd,percentage,percentage,0.658756137479542,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Abnormal gait,count,integer,801,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Abnormal gait,percentage,percentage,3.27741407528642,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Muscle weakness,count,integer,<5,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Muscle weakness,percentage,percentage,<5,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hearing impairment,count,integer,95,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hearing impairment,percentage,percentage,0.388707037643208,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Urinary incontinence,count,integer,255,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Urinary incontinence,percentage,percentage,1.04337152209493,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Parkinsons disease,count,integer,160,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Parkinsons disease,percentage,percentage,0.654664484451719,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Visual impairment,count,integer,33,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Visual impairment,percentage,percentage,0.135024549918167,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Malnutrition or weight loss,count,integer,<5,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Malnutrition or weight loss,percentage,percentage,<5,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dizziness,count,integer,502,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dizziness,percentage,percentage,2.05400981996727,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dementia,count,integer,345,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Dementia,percentage,percentage,1.41162029459902,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hypertension,count,integer,881,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Hypertension,percentage,percentage,3.60474631751228,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Chronic pain,count,integer,443,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Chronic pain,percentage,percentage,1.8126022913257,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Alcohol dependence,count,integer,29,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Alcohol dependence,percentage,percentage,0.118657937806874,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Depression,count,integer,433,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Depression,percentage,percentage,1.77168576104746,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Anxiety,count,integer,171,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Anxiety,percentage,percentage,0.699672667757774,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Arthritis,count,integer,1300,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Arthritis,percentage,percentage,5.31914893617021,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Diabetes mellitus,count,integer,705,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Diabetes mellitus,percentage,percentage,2.88461538461538,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Stroke,count,integer,0,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Risk factors,Stroke,percentage,percentage,0,table &&& window &&& value,risk_factors &&& -365 to -1 &&& flag

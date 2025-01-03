@@ -1,0 +1,12 @@
+name: shiny
+title: shiny
+username: u1184216
+account: u1184216
+server: fhmsubuntu39:443
+hostUrl: http://fhmsubuntu39:443/__api__
+appId: 15
+bundleId: 93
+url: http://fhmsubuntu39:443/content/fe620b55-cf69-480d-af18-0ab723b00d98/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

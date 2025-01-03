@@ -1,0 +1,56 @@
+cohort_definition_id,number_records,number_subjects,reason_id,reason,excluded_records,excluded_subjects
+1,2179832,478763,1,Initial qualifying events,0,0
+1,1207368,478763,2,join exposures separated by 30 or less days,972464,0
+1,573385,478763,3,require prior use days of 365 days,633983,0
+1,573385,478763,4,Washout window of 365 days,0,0
+1,1045,985,5,In recurrent fall cohort,572340,477778
+2,5791311,1559295,1,Initial qualifying events,0,0
+2,3822178,1559295,2,join exposures separated by 30 or less days,1969133,0
+2,1951634,1559295,3,require prior use days of 365 days,1870544,0
+2,1951634,1559295,4,Washout window of 365 days,0,0
+2,3000,2748,5,In recurrent fall cohort,1948634,1556547
+3,1224218,254046,1,Initial qualifying events,0,0
+3,714819,254046,2,join exposures separated by 30 or less days,509399,0
+3,294738,254046,3,require prior use days of 365 days,420081,0
+3,294738,254046,4,Washout window of 365 days,0,0
+3,494,467,5,In recurrent fall cohort,294244,253579
+4,999772,311608,1,Initial qualifying events,0,0
+4,656042,311608,2,join exposures separated by 30 or less days,343730,0
+4,369925,311608,3,require prior use days of 365 days,286117,0
+4,369925,311608,4,Washout window of 365 days,0,0
+4,839,781,5,In recurrent fall cohort,369086,310827
+5,2278578,559471,1,Initial qualifying events,0,0
+5,1399558,559471,2,join exposures separated by 30 or less days,879020,0
+5,655722,559471,3,require prior use days of 365 days,743836,0
+5,655722,559471,4,Washout window of 365 days,0,0
+5,3171,2957,5,In recurrent fall cohort,652551,556514
+6,2606637,607929,1,Initial qualifying events,0,0
+6,1709789,607929,2,join exposures separated by 30 or less days,896848,0
+6,801796,607929,3,require prior use days of 365 days,907993,0
+6,801796,607929,4,Washout window of 365 days,0,0
+6,2333,2090,5,In recurrent fall cohort,799463,605839
+7,815158,128894,1,Initial qualifying events,0,0
+7,405054,128894,2,join exposures separated by 30 or less days,410104,0
+7,143943,128894,3,require prior use days of 365 days,261111,0
+7,143943,128894,4,Washout window of 365 days,0,0
+7,457,424,5,In recurrent fall cohort,143486,128470
+8,2848068,1423237,1,Initial qualifying events,0,0
+8,2446532,1423237,2,join exposures separated by 30 or less days,401536,0
+8,1811757,1423237,3,require prior use days of 365 days,634775,0
+8,1811757,1423237,4,Washout window of 365 days,0,0
+8,2450,2136,5,In recurrent fall cohort,1809307,1421101
+9,2399622,378906,1,Initial qualifying events,0,0
+9,1215739,378906,2,join exposures separated by 30 or less days,1183883,0
+9,479923,378906,3,require prior use days of 365 days,735816,0
+9,479923,378906,4,Washout window of 365 days,0,0
+9,1551,1385,5,In recurrent fall cohort,478372,377521
+10,6208650,1881996,1,Initial qualifying events,0,0
+10,4144349,1881996,2,join exposures separated by 30 or less days,2064301,0
+10,2571890,1881996,3,require prior use days of 365 days,1572459,0
+10,2571890,1881996,4,Washout window of 365 days,0,0
+10,5975,5198,5,In recurrent fall cohort,2565915,1876798
+11,14576351,2216117,1,Initial qualifying events,0,0
+11,7133273,2216117,2,join exposures separated by 30 or less days,7443078,0
+11,2653518,2216117,3,require prior use days of 365 days,4479755,0
+11,2653518,2216117,4,Washout window of 365 days,0,0
+11,2503,2314,5,In recurrent fall cohort,2651015,2213803

@@ -1,0 +1,12 @@
+cohort_definition_id,cohort_name,gap_era,prior_use_washout
+1,alpha_blockers,30,365
+2,antidepressants,30,365
+3,antiepileptics,30,365
+4,antimuscarinic_drugs,30,365
+5,antipsychotics,30,365
+6,benzodiazepines,30,365
+7,centrally_acting_antihypertensives,30,365
+8,first_generation_antihistamines,30,365
+9,hypnotic_z_drugs,30,365
+10,opioids,30,365
+11,vasodilating_drugs,30,365

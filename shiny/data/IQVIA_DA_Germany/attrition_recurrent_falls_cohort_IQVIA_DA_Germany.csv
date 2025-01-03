@@ -1,0 +1,6 @@
+cohort_definition_id,number_records,number_subjects,reason_id,reason,excluded_records,excluded_subjects
+1111,289498,154776,1,Qualifying initial records,0,0
+1111,106575,32870,2,first fall,182923,121906
+1111,32217,32217,3,Index within study period,74358,653
+1111,25464,25464,4,1 year prior observation,6753,6753
+1111,24662,24662,5,Aged >= 65,802,802

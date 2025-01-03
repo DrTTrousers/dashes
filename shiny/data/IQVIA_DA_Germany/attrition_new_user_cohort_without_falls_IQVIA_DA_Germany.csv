@@ -1,0 +1,89 @@
+cohort_definition_id,number_records,number_subjects,reason_id,reason,excluded_records,excluded_subjects
+1,2179832,478763,1,Initial qualifying events,0,0
+1,1207368,478763,2,join exposures separated by 30 or less days,972464,0
+1,573385,478763,3,require prior use days of 365 days,633983,0
+1,573385,478763,4,Washout window of 365 days,0,0
+1,573385,478763,5,require prior use days of 365 days,0,0
+1,573385,478763,6,Washout window of 365 days,0,0
+1,188776,162954,7,No recurrent fall,384609,315809
+1,166318,145439,8,Possible 1 year follow up,22458,17515
+2,5791311,1559295,1,Initial qualifying events,0,0
+2,3822178,1559295,2,join exposures separated by 30 or less days,1969133,0
+2,1951634,1559295,3,require prior use days of 365 days,1870544,0
+2,1951634,1559295,4,Washout window of 365 days,0,0
+2,1951634,1559295,5,require prior use days of 365 days,0,0
+2,1951634,1559295,6,Washout window of 365 days,0,0
+2,270834,227766,7,No recurrent fall,1680800,1331529
+2,242111,206173,8,Possible 1 year follow up,28723,21593
+3,1224218,254046,1,Initial qualifying events,0,0
+3,714819,254046,2,join exposures separated by 30 or less days,509399,0
+3,294738,254046,3,require prior use days of 365 days,420081,0
+3,294738,254046,4,Washout window of 365 days,0,0
+3,294738,254046,5,require prior use days of 365 days,0,0
+3,294738,254046,6,Washout window of 365 days,0,0
+3,43604,39485,7,No recurrent fall,251134,214561
+3,39183,35735,8,Possible 1 year follow up,4421,3750
+4,999772,311608,1,Initial qualifying events,0,0
+4,656042,311608,2,join exposures separated by 30 or less days,343730,0
+4,369925,311608,3,require prior use days of 365 days,286117,0
+4,369925,311608,4,Washout window of 365 days,0,0
+4,369925,311608,5,require prior use days of 365 days,0,0
+4,369925,311608,6,Washout window of 365 days,0,0
+4,111223,95497,7,No recurrent fall,258702,216111
+4,98792,85692,8,Possible 1 year follow up,12431,9805
+5,2278578,559471,1,Initial qualifying events,0,0
+5,1399558,559471,2,join exposures separated by 30 or less days,879020,0
+5,655722,559471,3,require prior use days of 365 days,743836,0
+5,655722,559471,4,Washout window of 365 days,0,0
+5,655722,559471,5,require prior use days of 365 days,0,0
+5,655722,559471,6,Washout window of 365 days,0,0
+5,144639,130029,7,No recurrent fall,511083,429442
+5,127619,115456,8,Possible 1 year follow up,17020,14573
+6,2606637,607929,1,Initial qualifying events,0,0
+6,1709789,607929,2,join exposures separated by 30 or less days,896848,0
+6,801796,607929,3,require prior use days of 365 days,907993,0
+6,801796,607929,4,Washout window of 365 days,0,0
+6,801796,607929,5,require prior use days of 365 days,0,0
+6,801796,607929,6,Washout window of 365 days,0,0
+6,164918,132717,7,No recurrent fall,636878,475212
+6,149025,121443,8,Possible 1 year follow up,15893,11274
+7,815158,128894,1,Initial qualifying events,0,0
+7,405054,128894,2,join exposures separated by 30 or less days,410104,0
+7,143943,128894,3,require prior use days of 365 days,261111,0
+7,143943,128894,4,Washout window of 365 days,0,0
+7,143943,128894,5,require prior use days of 365 days,0,0
+7,143943,128894,6,Washout window of 365 days,0,0
+7,40593,37316,7,No recurrent fall,103350,91578
+7,36686,33965,8,Possible 1 year follow up,3907,3351
+8,2848068,1423237,1,Initial qualifying events,0,0
+8,2446532,1423237,2,join exposures separated by 30 or less days,401536,0
+8,1811757,1423237,3,require prior use days of 365 days,634775,0
+8,1811757,1423237,4,Washout window of 365 days,0,0
+8,1811757,1423237,5,require prior use days of 365 days,0,0
+8,1811757,1423237,6,Washout window of 365 days,0,0
+8,165970,141003,7,No recurrent fall,1645787,1282234
+8,148189,127296,8,Possible 1 year follow up,17781,13707
+9,2399622,378906,1,Initial qualifying events,0,0
+9,1215739,378906,2,join exposures separated by 30 or less days,1183883,0
+9,479923,378906,3,require prior use days of 365 days,735816,0
+9,479923,378906,4,Washout window of 365 days,0,0
+9,479923,378906,5,require prior use days of 365 days,0,0
+9,479923,378906,6,Washout window of 365 days,0,0
+9,129181,105738,7,No recurrent fall,350742,273168
+9,114962,95313,8,Possible 1 year follow up,14219,10425
+10,6208650,1881996,1,Initial qualifying events,0,0
+10,4144349,1881996,2,join exposures separated by 30 or less days,2064301,0
+10,2571890,1881996,3,require prior use days of 365 days,1572459,0
+10,2571890,1881996,4,Washout window of 365 days,0,0
+10,2571890,1881996,5,require prior use days of 365 days,0,0
+10,2571890,1881996,6,Washout window of 365 days,0,0
+10,504745,398349,7,No recurrent fall,2067145,1483647
+10,447997,358650,8,Possible 1 year follow up,56748,39699
+11,14576351,2216117,1,Initial qualifying events,0,0
+11,7133273,2216117,2,join exposures separated by 30 or less days,7443078,0
+11,2653518,2216117,3,require prior use days of 365 days,4479755,0
+11,2653518,2216117,4,Washout window of 365 days,0,0
+11,2653518,2216117,5,require prior use days of 365 days,0,0
+11,2653518,2216117,6,Washout window of 365 days,0,0
+11,557249,481670,7,No recurrent fall,2096269,1734447
+11,503642,441117,8,Possible 1 year follow up,53607,40553

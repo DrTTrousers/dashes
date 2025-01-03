@@ -1,0 +1,13 @@
+name: shiny_test
+title: shiny_test
+username: u1184216
+account: u1184216
+server: fhmsubuntu39:443
+hostUrl: http://fhmsubuntu39:443/__api__
+appId: 17
+bundleId: 94
+url: http://fhmsubuntu39:443/content/4b68a680-19d9-4480-b4cc-964c6c986cfa/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: data/incidence.RData|data/period_prevalence.RData|data/point_prevalence.RData

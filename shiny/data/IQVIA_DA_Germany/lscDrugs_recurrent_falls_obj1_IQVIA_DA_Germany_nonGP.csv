@@ -1,0 +1,11 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,1 ML denosumab 60 MG/ML Prefilled Syringe [Prolia] Box of 1 by Amgen,-365 to -1,count,integer,168,concept_id,21146288
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,1 ML denosumab 60 MG/ML Prefilled Syringe [Prolia] Box of 1 by Amgen,-365 to -1,percentage,percentage,0.69,concept_id,21146288
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension",-365 to -1,count,integer,150,concept_id,37003436
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 0.1 MG/ML Injectable Suspension",-365 to -1,percentage,percentage,0.61,concept_id,37003436
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dipyrone 500 MG Oral Tablet [Novaminsulfon 1a Pharma] Box of 50 by 1 A,-365 to -1,count,integer,233,concept_id,40915923
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Dipyrone 500 MG Oral Tablet [Novaminsulfon 1a Pharma] Box of 50 by 1 A,-365 to -1,percentage,percentage,0.95,concept_id,40915923
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,torsemide 10 MG Oral Tablet [Torasemid 1a Pharma] Box of 100 by 1 A,-365 to -1,count,integer,137,concept_id,40975914
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,torsemide 10 MG Oral Tablet [Torasemid 1a Pharma] Box of 100 by 1 A,-365 to -1,percentage,percentage,0.56,concept_id,40975914
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cholecalciferol 20 UNT Oral Capsule [Dekristol] Box of 50 by Mibe,-365 to -1,count,integer,233,concept_id,41042861
+1,German Disease Analyzer 202309,cohort_name,recurrent_falls,overall,overall,Cholecalciferol 20 UNT Oral Capsule [Dekristol] Box of 50 by Mibe,-365 to -1,percentage,percentage,0.95,concept_id,41042861

@@ -1,0 +1,66 @@
+INFO  [2024-12-10 10:59:23] Saving CDM snapshot information:
+INFO  [2024-12-10 10:59:27] Starting 0_CohortGeneration.R
+INFO  [2024-12-10 10:59:27] Importing Cohort Definitions
+INFO  [2024-12-10 10:59:27] Generating Recurrent Falls Cohort (65 years or older)
+INFO  [2024-12-10 11:00:36] Restricting recurrent falls cohort to individuals with index date within study period and prior observation of at least 1 year in the database
+INFO  [2024-12-10 11:01:53] Adding demographic information: Age, Sex, date of death and healthcare setting (if available)
+INFO  [2024-12-10 11:03:09] Calculating recurrent falls cohort attrition
+INFO  [2024-12-10 11:03:29] Calculating recurrent falls Survival cohort attrition
+INFO  [2024-12-10 11:03:29] Generating Denominator Cohort for Incidence/Prevalence Analysis of Drug Use
+INFO  [2024-12-10 11:07:32] Generating Denominator Cohort -- Recurrent falls
+INFO  [2024-12-10 11:07:53] Generating Denominator Cohort -- Without recurrent falls
+INFO  [2024-12-10 11:08:19] Extracting Ingredient Concepts from concept sets JSON files
+INFO  [2024-12-10 11:08:30] Generating Drug Utilisation cohort from Drug Concepts:
+INFO  [2024-12-10 11:23:19] Applying inclusion criteria to drug exposure cohort
+INFO  [2024-12-10 11:23:19] Creating New user drug utilisation cohort with recurrent falls
+INFO  [2024-12-10 11:41:34] New user drug utilisation cohort with recurrent falls with possible 1 year follow-up
+INFO  [2024-12-10 11:48:51] New user drug utilisation cohort without recurrent falls with possible 1 year follow-up
+INFO  [2024-12-10 12:11:53] Exporting drugs cohort settings
+INFO  [2024-12-10 12:11:53] Exporting attrition - new users with recurrent falls
+INFO  [2024-12-10 12:11:53] Exporting attrition - new users without recurrent falls
+INFO  [2024-12-10 12:11:54] Cohort Generation is Complete
+INFO  [2024-12-10 12:11:54] Starting 1_Characterisation.R
+INFO  [2024-12-10 12:13:31] Running Patient-level characterisation - Recurrent falls cohort (Index Date)
+INFO  [2024-12-10 12:15:39] Running Patient-level characterisation - Recurrent falls cohort (1 Year Prior)
+INFO  [2024-12-10 12:18:00] Exporting Patient-level characterisation of cohort with recurrent falls
+INFO  [2024-12-10 12:18:01] Running large scale characterisation for condition occurence
+INFO  [2024-12-10 12:19:11] Exporting Large-scale Characterisation - Condition Occurrences (recurrent falls cohort)
+INFO  [2024-12-10 12:19:12] Running large scale characterisation for Drug exposure - Recurrent falls cohort
+INFO  [2024-12-10 12:20:30] Exporting Large-scale Characterisation - Drug Exposure (recurrent falls cohort)
+INFO  [2024-12-10 12:20:31] Cohort Characterisation is Complete
+INFO  [2024-12-10 12:20:31] Starting 2_Survival.R
+INFO  [2024-12-10 12:20:31] -- Generating death cohort 
+INFO  [2024-12-10 12:20:53] Calculating death cohort attrition
+INFO  [2024-12-10 12:20:54] -- Estimating Survival - Objective 2
+INFO  [2024-12-10 12:20:54] Estimating Survival - recurrent_falls_death_overall
+INFO  [2024-12-10 12:22:44] Estimating Survival - recurrent_falls_death_year_1
+INFO  [2024-12-10 12:24:29] Estimating Survival - recurrent_falls_death_year_3
+INFO  [2024-12-10 12:26:13] Estimating Survival - recurrent_falls_death_year_5
+INFO  [2024-12-10 12:28:06] Survival Analysis is Complete
+INFO  [2024-12-10 12:28:06] Starting 3_IncidencePrevalence.R
+INFO  [2024-12-10 12:28:07] Estimating incidence of drug use for people with recurrent falls
+INFO  [2024-12-10 12:42:26] Estimating incidence of drug use for people without recurrent falls
+INFO  [2024-12-10 13:16:00] Estimating annual period prevalence of drug use for people with recurrent falls
+INFO  [2024-12-10 13:19:09] Estimating annual period prevalence of drug use for people without recurrent falls
+INFO  [2024-12-10 13:36:46] Exporting results of incidence/prevalence of drug use
+INFO  [2024-12-10 13:36:47] Incidence/Prevalence of Drug Use is Complete
+INFO  [2024-12-10 13:36:47] Starting 4_DrugUseDuration.R
+INFO  [2024-12-10 13:36:51] Getting demographics table -- New users with recurrent falls
+INFO  [2024-12-10 13:36:58] Getting Large-scale (lscComorbidities) table -- New users with recurrent falls
+INFO  [2024-12-10 13:41:08] Getting Large-scale (lscDrugs) table -- New users with recurrent falls
+INFO  [2024-12-10 13:45:10] Retrieving ingredient concepts from drugs concept set
+INFO  [2024-12-10 13:45:11] Extracting drug substances from concept table
+INFO  [2024-12-10 13:46:29] Getting ingredient/substance information from drug concepts
+INFO  [2024-12-10 13:51:37] Summarising substances -- New users with recurrent falls
+INFO  [2024-12-10 13:57:13] Exporting substances summary table -- New users with recurrent falls
+INFO  [2024-12-10 13:57:13] Gettings drug product information -- New users without recurrent falls
+INFO  [2024-12-10 13:59:54] Subsetting drug products to STOPP section K criteria products -- New users without recurrent falls
+INFO  [2024-12-10 13:59:54] Exporting drug products table -- New users without recurrent falls
+INFO  [2024-12-10 13:59:54] Gettings drug product information -- New users with recurrent falls
+INFO  [2024-12-10 14:02:35] Subsetting drug products to STOPP section K criteria products -- New users with recurrent falls
+INFO  [2024-12-10 14:02:35] Exporting drug products table -- New users with recurrent falls
+INFO  [2024-12-10 14:02:36] Summarising Drug Utilisation -- New users without recurrent falls
+INFO  [2024-12-10 14:07:10] Exporting Drug Utilisation Summary -- New users without recurrent falls
+INFO  [2024-12-10 14:07:11] Summarising Drug Utilisation -- New users with recurrent falls
+INFO  [2024-12-10 14:11:13] Exporting Drug Utilisation Summary -- New users without recurrent falls
+INFO  [2024-12-10 14:11:13] Drug Use Duration analysis is Complete

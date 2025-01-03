@@ -1,0 +1,775 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,iodine,-365 to 0,count,integer,NA,concept_id,1780601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,iodine,-365 to 0,percentage,percentage,NA,concept_id,1780601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bupropion,-365 to 0,count,integer,NA,concept_id,750982
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bupropion,-365 to 0,percentage,percentage,NA,concept_id,750982
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisoprolol,-365 to 0,count,integer,NA,concept_id,1338005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisoprolol,-365 to 0,percentage,percentage,NA,concept_id,1338005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,potassium,-365 to 0,count,integer,6,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,potassium,-365 to 0,percentage,percentage,4.2,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluticasone,-365 to 0,count,integer,5,concept_id,1149380
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluticasone,-365 to 0,percentage,percentage,3.5,concept_id,1149380
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednicarbate,-365 to 0,count,integer,NA,concept_id,928110
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednicarbate,-365 to 0,percentage,percentage,NA,concept_id,928110
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sildenafil,-365 to 0,count,integer,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sildenafil,-365 to 0,percentage,percentage,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,buprenorphine,-365 to 0,count,integer,NA,concept_id,1133201
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,buprenorphine,-365 to 0,percentage,percentage,NA,concept_id,1133201
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,eplerenone,-365 to 0,count,integer,NA,concept_id,1309799
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,eplerenone,-365 to 0,percentage,percentage,NA,concept_id,1309799
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cannabinol,-365 to 0,count,integer,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cannabinol,-365 to 0,percentage,percentage,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-COV-2 (COVID-19) vaccine, vector non-replicating",-365 to 0,count,integer,NA,concept_id,739902
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-COV-2 (COVID-19) vaccine, vector non-replicating",-365 to 0,percentage,percentage,NA,concept_id,739902
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,baclofen,-365 to 0,count,integer,NA,concept_id,715233
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,baclofen,-365 to 0,percentage,percentage,NA,concept_id,715233
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mometasone,-365 to 0,count,integer,NA,concept_id,905233
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mometasone,-365 to 0,percentage,percentage,NA,concept_id,905233
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levothyroxine,-365 to 0,count,integer,9,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levothyroxine,-365 to 0,percentage,percentage,6.29,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,morphine,-365 to 0,count,integer,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,morphine,-365 to 0,percentage,percentage,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lamotrigine,-365 to 0,count,integer,NA,concept_id,705103
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lamotrigine,-365 to 0,percentage,percentage,NA,concept_id,705103
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,candesartan,-365 to 0,count,integer,NA,concept_id,1351557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,candesartan,-365 to 0,percentage,percentage,NA,concept_id,1351557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gabapentin,-365 to 0,count,integer,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gabapentin,-365 to 0,percentage,percentage,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fentanyl,-365 to 0,count,integer,NA,concept_id,1154029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fentanyl,-365 to 0,percentage,percentage,NA,concept_id,1154029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago seed,-365 to 0,count,integer,NA,concept_id,19132965
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago seed,-365 to 0,percentage,percentage,NA,concept_id,19132965
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,eszopiclone,-365 to 0,count,integer,NA,concept_id,757352
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,eszopiclone,-365 to 0,percentage,percentage,NA,concept_id,757352
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ampicillin,-365 to 0,count,integer,NA,concept_id,1717327
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ampicillin,-365 to 0,percentage,percentage,NA,concept_id,1717327
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tadalafil,-365 to 0,count,integer,NA,concept_id,1336926
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tadalafil,-365 to 0,percentage,percentage,NA,concept_id,1336926
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,estradiol,-365 to 0,count,integer,NA,concept_id,1548195
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,estradiol,-365 to 0,percentage,percentage,NA,concept_id,1548195
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aspirin,-365 to 0,count,integer,NA,concept_id,1112807
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aspirin,-365 to 0,percentage,percentage,NA,concept_id,1112807
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diazepam,-365 to 0,count,integer,7,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diazepam,-365 to 0,percentage,percentage,4.9,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,azithromycin,-365 to 0,count,integer,NA,concept_id,1734104
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,azithromycin,-365 to 0,percentage,percentage,NA,concept_id,1734104
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rosuvastatin,-365 to 0,count,integer,NA,concept_id,1510813
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rosuvastatin,-365 to 0,percentage,percentage,NA,concept_id,1510813
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorthalidone,-365 to 0,count,integer,NA,concept_id,1395058
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorthalidone,-365 to 0,percentage,percentage,NA,concept_id,1395058
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,valsartan,-365 to 0,count,integer,NA,concept_id,1308842
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,valsartan,-365 to 0,percentage,percentage,NA,concept_id,1308842
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clavulanate,-365 to 0,count,integer,NA,concept_id,1759842
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clavulanate,-365 to 0,percentage,percentage,NA,concept_id,1759842
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,citalopram,-365 to 0,count,integer,NA,concept_id,797617
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,citalopram,-365 to 0,percentage,percentage,NA,concept_id,797617
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dalfampridine,-365 to 0,count,integer,NA,concept_id,40170680
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dalfampridine,-365 to 0,percentage,percentage,NA,concept_id,40170680
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Melissa officinalis extract,-365 to 0,count,integer,NA,concept_id,42899425
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Melissa officinalis extract,-365 to 0,percentage,percentage,NA,concept_id,42899425
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methocarbamol,-365 to 0,count,integer,NA,concept_id,704943
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methocarbamol,-365 to 0,percentage,percentage,NA,concept_id,704943
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metoclopramide,-365 to 0,count,integer,6,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metoclopramide,-365 to 0,percentage,percentage,4.2,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,atomoxetine,-365 to 0,count,integer,NA,concept_id,742185
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,atomoxetine,-365 to 0,percentage,percentage,NA,concept_id,742185
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,risperidone,-365 to 0,count,integer,NA,concept_id,735979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,risperidone,-365 to 0,percentage,percentage,NA,concept_id,735979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metformin,-365 to 0,count,integer,5,concept_id,1503297
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metformin,-365 to 0,percentage,percentage,3.5,concept_id,1503297
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naldemedine,-365 to 0,count,integer,NA,concept_id,1593619
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naldemedine,-365 to 0,percentage,percentage,NA,concept_id,1593619
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,olanzapine,-365 to 0,count,integer,NA,concept_id,785788
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,olanzapine,-365 to 0,percentage,percentage,NA,concept_id,785788
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levomenthol,-365 to 0,count,integer,NA,concept_id,19056157
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levomenthol,-365 to 0,percentage,percentage,NA,concept_id,19056157
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimethoprim,-365 to 0,count,integer,NA,concept_id,1705674
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimethoprim,-365 to 0,percentage,percentage,NA,concept_id,1705674
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,melatonin,-365 to 0,count,integer,NA,concept_id,1301152
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,melatonin,-365 to 0,percentage,percentage,NA,concept_id,1301152
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pirinitramide,-365 to 0,count,integer,NA,concept_id,19134009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pirinitramide,-365 to 0,percentage,percentage,NA,concept_id,19134009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ezetimibe,-365 to 0,count,integer,NA,concept_id,1526475
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ezetimibe,-365 to 0,percentage,percentage,NA,concept_id,1526475
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vilanterol,-365 to 0,count,integer,NA,concept_id,43532539
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vilanterol,-365 to 0,percentage,percentage,NA,concept_id,43532539
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tilidine,-365 to 0,count,integer,10,concept_id,19002431
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tilidine,-365 to 0,percentage,percentage,6.99,concept_id,19002431
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluconazole,-365 to 0,count,integer,NA,concept_id,1754994
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluconazole,-365 to 0,percentage,percentage,NA,concept_id,1754994
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,opipramol,-365 to 0,count,integer,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,opipramol,-365 to 0,percentage,percentage,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,citric acid,-365 to 0,count,integer,NA,concept_id,950435
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,citric acid,-365 to 0,percentage,percentage,NA,concept_id,950435
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amlodipine,-365 to 0,count,integer,NA,concept_id,1332418
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amlodipine,-365 to 0,percentage,percentage,NA,concept_id,1332418
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fosfomycin,-365 to 0,count,integer,NA,concept_id,956653
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fosfomycin,-365 to 0,percentage,percentage,NA,concept_id,956653
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lepidium meyenii root extract,-365 to 0,count,integer,NA,concept_id,42899517
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lepidium meyenii root extract,-365 to 0,percentage,percentage,NA,concept_id,42899517
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nabilone,-365 to 0,count,integer,NA,concept_id,913440
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nabilone,-365 to 0,percentage,percentage,NA,concept_id,913440
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levofloxacin,-365 to 0,count,integer,NA,concept_id,1742253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levofloxacin,-365 to 0,percentage,percentage,NA,concept_id,1742253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin isophane,-365 to 0,count,integer,NA,concept_id,46221581
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin isophane,-365 to 0,percentage,percentage,NA,concept_id,46221581
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,quetiapine,-365 to 0,count,integer,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,quetiapine,-365 to 0,percentage,percentage,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dronabinol,-365 to 0,count,integer,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dronabinol,-365 to 0,percentage,percentage,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ondansetron,-365 to 0,count,integer,NA,concept_id,1000560
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ondansetron,-365 to 0,percentage,percentage,NA,concept_id,1000560
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,flunitrazepam,-365 to 0,count,integer,NA,concept_id,19055224
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,flunitrazepam,-365 to 0,percentage,percentage,NA,concept_id,19055224
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"diphtheria toxoid vaccine, inactivated",-365 to 0,count,integer,NA,concept_id,529303
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"diphtheria toxoid vaccine, inactivated",-365 to 0,percentage,percentage,NA,concept_id,529303
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aclidinium,-365 to 0,count,integer,NA,concept_id,42873639
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aclidinium,-365 to 0,percentage,percentage,NA,concept_id,42873639
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tretinoin,-365 to 0,count,integer,NA,concept_id,903643
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tretinoin,-365 to 0,percentage,percentage,NA,concept_id,903643
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ivermectin,-365 to 0,count,integer,NA,concept_id,1784444
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ivermectin,-365 to 0,percentage,percentage,NA,concept_id,1784444
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethicone,-365 to 0,count,integer,NA,concept_id,916662
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethicone,-365 to 0,percentage,percentage,NA,concept_id,916662
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acetaminophen,-365 to 0,count,integer,NA,concept_id,1125315
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acetaminophen,-365 to 0,percentage,percentage,NA,concept_id,1125315
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,imipramine,-365 to 0,count,integer,NA,concept_id,778268
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,imipramine,-365 to 0,percentage,percentage,NA,concept_id,778268
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydrocortisone,-365 to 0,count,integer,NA,concept_id,975125
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydrocortisone,-365 to 0,percentage,percentage,NA,concept_id,975125
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,loperamide,-365 to 0,count,integer,NA,concept_id,991876
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,loperamide,-365 to 0,percentage,percentage,NA,concept_id,991876
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexamethasone,-365 to 0,count,integer,NA,concept_id,1518254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexamethasone,-365 to 0,percentage,percentage,NA,concept_id,1518254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pancreatin,-365 to 0,count,integer,NA,concept_id,926487
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pancreatin,-365 to 0,percentage,percentage,NA,concept_id,926487
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,simethicone,-365 to 0,count,integer,NA,concept_id,966991
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,simethicone,-365 to 0,percentage,percentage,NA,concept_id,966991
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorhexidine,-365 to 0,count,integer,NA,concept_id,1790812
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorhexidine,-365 to 0,percentage,percentage,NA,concept_id,1790812
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,picosulfurate,-365 to 0,count,integer,NA,concept_id,45775584
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,picosulfurate,-365 to 0,percentage,percentage,NA,concept_id,45775584
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,varicella-zoster virus vaccine live (Oka-Merck) strain,-365 to 0,count,integer,NA,concept_id,42800027
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,varicella-zoster virus vaccine live (Oka-Merck) strain,-365 to 0,percentage,percentage,NA,concept_id,42800027
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,famotidine,-365 to 0,count,integer,NA,concept_id,953076
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,famotidine,-365 to 0,percentage,percentage,NA,concept_id,953076
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,terbinafine,-365 to 0,count,integer,NA,concept_id,1741309
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,terbinafine,-365 to 0,percentage,percentage,NA,concept_id,1741309
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acemetacin,-365 to 0,count,integer,NA,concept_id,19029398
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acemetacin,-365 to 0,percentage,percentage,NA,concept_id,19029398
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alginic acid,-365 to 0,count,integer,NA,concept_id,19030059
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alginic acid,-365 to 0,percentage,percentage,NA,concept_id,19030059
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mentha piperita extract,-365 to 0,count,integer,NA,concept_id,42904027
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mentha piperita extract,-365 to 0,percentage,percentage,NA,concept_id,42904027
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,saxagliptin,-365 to 0,count,integer,NA,concept_id,40166035
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,saxagliptin,-365 to 0,percentage,percentage,NA,concept_id,40166035
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zuclopenthixol,-365 to 0,count,integer,NA,concept_id,19010886
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zuclopenthixol,-365 to 0,percentage,percentage,NA,concept_id,19010886
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Valeriana officinalis whole extract,-365 to 0,count,integer,NA,concept_id,44818506
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Valeriana officinalis whole extract,-365 to 0,percentage,percentage,NA,concept_id,44818506
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,indacaterol,-365 to 0,count,integer,NA,concept_id,40240664
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,indacaterol,-365 to 0,percentage,percentage,NA,concept_id,40240664
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,carbomer,-365 to 0,count,integer,NA,concept_id,19055217
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,carbomer,-365 to 0,percentage,percentage,NA,concept_id,19055217
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,etoricoxib,-365 to 0,count,integer,NA,concept_id,19011355
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,etoricoxib,-365 to 0,percentage,percentage,NA,concept_id,19011355
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ferric cation,-365 to 0,count,integer,NA,concept_id,45775373
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ferric cation,-365 to 0,percentage,percentage,NA,concept_id,45775373
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bimatoprost,-365 to 0,count,integer,NA,concept_id,904525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bimatoprost,-365 to 0,percentage,percentage,NA,concept_id,904525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Naja naja whole extract,-365 to 0,count,integer,NA,concept_id,35603747
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Naja naja whole extract,-365 to 0,percentage,percentage,NA,concept_id,35603747
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sulbactam,-365 to 0,count,integer,NA,concept_id,1836241
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sulbactam,-365 to 0,percentage,percentage,NA,concept_id,1836241
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,codeine,-365 to 0,count,integer,NA,concept_id,1201620
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,codeine,-365 to 0,percentage,percentage,NA,concept_id,1201620
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,indomethacin,-365 to 0,count,integer,NA,concept_id,1178663
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,indomethacin,-365 to 0,percentage,percentage,NA,concept_id,1178663
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glucosamine,-365 to 0,count,integer,NA,concept_id,1360332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glucosamine,-365 to 0,percentage,percentage,NA,concept_id,1360332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dihydrocodeine,-365 to 0,count,integer,NA,concept_id,1189596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dihydrocodeine,-365 to 0,percentage,percentage,NA,concept_id,1189596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sorbitol,-365 to 0,count,integer,NA,concept_id,970011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sorbitol,-365 to 0,percentage,percentage,NA,concept_id,970011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cilostazol,-365 to 0,count,integer,NA,concept_id,1350310
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cilostazol,-365 to 0,percentage,percentage,NA,concept_id,1350310
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glycerin,-365 to 0,count,integer,NA,concept_id,961145
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glycerin,-365 to 0,percentage,percentage,NA,concept_id,961145
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tranylcypromine,-365 to 0,count,integer,NA,concept_id,703470
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tranylcypromine,-365 to 0,percentage,percentage,NA,concept_id,703470
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,promethazine,-365 to 0,count,integer,NA,concept_id,1153013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,promethazine,-365 to 0,percentage,percentage,NA,concept_id,1153013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naproxen,-365 to 0,count,integer,NA,concept_id,1115008
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naproxen,-365 to 0,percentage,percentage,NA,concept_id,1115008
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metoprolol,-365 to 0,count,integer,NA,concept_id,1307046
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metoprolol,-365 to 0,percentage,percentage,NA,concept_id,1307046
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylprednisolone,-365 to 0,count,integer,NA,concept_id,1506270
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylprednisolone,-365 to 0,percentage,percentage,NA,concept_id,1506270
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alendronate,-365 to 0,count,integer,NA,concept_id,1557272
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alendronate,-365 to 0,percentage,percentage,NA,concept_id,1557272
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,valproate,-365 to 0,count,integer,NA,concept_id,745466
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,valproate,-365 to 0,percentage,percentage,NA,concept_id,745466
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nifedipine,-365 to 0,count,integer,NA,concept_id,1318853
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nifedipine,-365 to 0,percentage,percentage,NA,concept_id,1318853
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,atorvastatin,-365 to 0,count,integer,7,concept_id,1545958
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,atorvastatin,-365 to 0,percentage,percentage,4.9,concept_id,1545958
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis sativa seed extract,-365 to 0,count,integer,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis sativa seed extract,-365 to 0,percentage,percentage,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexpanthenol,-365 to 0,count,integer,NA,concept_id,988294
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexpanthenol,-365 to 0,percentage,percentage,NA,concept_id,988294
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydromorphone,-365 to 0,count,integer,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydromorphone,-365 to 0,percentage,percentage,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amoxicillin,-365 to 0,count,integer,NA,concept_id,1713332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amoxicillin,-365 to 0,percentage,percentage,NA,concept_id,1713332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin E,-365 to 0,count,integer,NA,concept_id,19009540
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin E,-365 to 0,percentage,percentage,NA,concept_id,19009540
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluoxetine,-365 to 0,count,integer,NA,concept_id,755695
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluoxetine,-365 to 0,percentage,percentage,NA,concept_id,755695
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mepivacaine,-365 to 0,count,integer,NA,concept_id,702774
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mepivacaine,-365 to 0,percentage,percentage,NA,concept_id,702774
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Calendula officinalis extract,-365 to 0,count,integer,NA,concept_id,19071836
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Calendula officinalis extract,-365 to 0,percentage,percentage,NA,concept_id,19071836
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sodium,-365 to 0,count,integer,7,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sodium,-365 to 0,percentage,percentage,4.9,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fenoterol,-365 to 0,count,integer,NA,concept_id,19053979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fenoterol,-365 to 0,percentage,percentage,NA,concept_id,19053979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisacodyl,-365 to 0,count,integer,NA,concept_id,924939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisacodyl,-365 to 0,percentage,percentage,NA,concept_id,924939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,brivudine,-365 to 0,count,integer,NA,concept_id,19122130
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,brivudine,-365 to 0,percentage,percentage,NA,concept_id,19122130
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lactulose,-365 to 0,count,integer,NA,concept_id,987245
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lactulose,-365 to 0,percentage,percentage,NA,concept_id,987245
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,allopurinol,-365 to 0,count,integer,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,allopurinol,-365 to 0,percentage,percentage,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,caraway seed allergenic extract,-365 to 0,count,integer,NA,concept_id,40172084
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,caraway seed allergenic extract,-365 to 0,percentage,percentage,NA,concept_id,40172084
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethindene,-365 to 0,count,integer,NA,concept_id,19028947
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethindene,-365 to 0,percentage,percentage,NA,concept_id,19028947
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,biperiden,-365 to 0,count,integer,NA,concept_id,724908
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,biperiden,-365 to 0,percentage,percentage,NA,concept_id,724908
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ipratropium,-365 to 0,count,integer,NA,concept_id,1112921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ipratropium,-365 to 0,percentage,percentage,NA,concept_id,1112921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,permethrin,-365 to 0,count,integer,NA,concept_id,922868
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,permethrin,-365 to 0,percentage,percentage,NA,concept_id,922868
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glucagon,-365 to 0,count,integer,NA,concept_id,1560278
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glucagon,-365 to 0,percentage,percentage,NA,concept_id,1560278
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hyaluronate,-365 to 0,count,integer,NA,concept_id,787787
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hyaluronate,-365 to 0,percentage,percentage,NA,concept_id,787787
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,venlafaxine,-365 to 0,count,integer,NA,concept_id,743670
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,venlafaxine,-365 to 0,percentage,percentage,NA,concept_id,743670
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tramadol,-365 to 0,count,integer,9,concept_id,1103314
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tramadol,-365 to 0,percentage,percentage,6.29,concept_id,1103314
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dichlorobenzyl alcohol,-365 to 0,count,integer,NA,concept_id,19054875
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dichlorobenzyl alcohol,-365 to 0,percentage,percentage,NA,concept_id,19054875
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salmeterol,-365 to 0,count,integer,NA,concept_id,1137529
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salmeterol,-365 to 0,percentage,percentage,NA,concept_id,1137529
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metronidazole,-365 to 0,count,integer,NA,concept_id,1707164
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metronidazole,-365 to 0,percentage,percentage,NA,concept_id,1707164
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cholecalciferol,-365 to 0,count,integer,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cholecalciferol,-365 to 0,percentage,percentage,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisolone,-365 to 0,count,integer,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisolone,-365 to 0,percentage,percentage,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zinc oxide,-365 to 0,count,integer,NA,concept_id,911064
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zinc oxide,-365 to 0,percentage,percentage,NA,concept_id,911064
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,budesonide,-365 to 0,count,integer,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,budesonide,-365 to 0,percentage,percentage,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,oxycodone,-365 to 0,count,integer,8,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,oxycodone,-365 to 0,percentage,percentage,5.59,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,calcium,-365 to 0,count,integer,NA,concept_id,19018544
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,calcium,-365 to 0,percentage,percentage,NA,concept_id,19018544
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"tetanus toxoid vaccine, inactivated",-365 to 0,count,integer,NA,concept_id,529411
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"tetanus toxoid vaccine, inactivated",-365 to 0,percentage,percentage,NA,concept_id,529411
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zolpidem,-365 to 0,count,integer,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zolpidem,-365 to 0,percentage,percentage,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,albuterol,-365 to 0,count,integer,NA,concept_id,1154343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,albuterol,-365 to 0,percentage,percentage,NA,concept_id,1154343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,butylscopolamine,-365 to 0,count,integer,NA,concept_id,40234201
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,butylscopolamine,-365 to 0,percentage,percentage,NA,concept_id,40234201
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mirtazapine,-365 to 0,count,integer,6,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mirtazapine,-365 to 0,percentage,percentage,4.2,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diclofenac,-365 to 0,count,integer,NA,concept_id,1124300
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diclofenac,-365 to 0,percentage,percentage,NA,concept_id,1124300
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,phenprocoumon,-365 to 0,count,integer,NA,concept_id,19035344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,phenprocoumon,-365 to 0,percentage,percentage,NA,concept_id,19035344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin B12,-365 to 0,count,integer,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin B12,-365 to 0,percentage,percentage,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ciprofloxacin,-365 to 0,count,integer,NA,concept_id,1797513
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ciprofloxacin,-365 to 0,percentage,percentage,NA,concept_id,1797513
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salicylic acid,-365 to 0,count,integer,NA,concept_id,964407
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salicylic acid,-365 to 0,percentage,percentage,NA,concept_id,964407
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,moxifloxacin,-365 to 0,count,integer,NA,concept_id,1716903
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,moxifloxacin,-365 to 0,percentage,percentage,NA,concept_id,1716903
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alprazolam,-365 to 0,count,integer,NA,concept_id,781039
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,alprazolam,-365 to 0,percentage,percentage,NA,concept_id,781039
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,St. John's wort extract,-365 to 0,count,integer,NA,concept_id,1398039
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,St. John's wort extract,-365 to 0,percentage,percentage,NA,concept_id,1398039
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ranitidine,-365 to 0,count,integer,NA,concept_id,961047
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ranitidine,-365 to 0,percentage,percentage,NA,concept_id,961047
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dodecylbenzenesulfonic acid,-365 to 0,count,integer,NA,concept_id,40237042
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dodecylbenzenesulfonic acid,-365 to 0,percentage,percentage,NA,concept_id,40237042
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,loratadine,-365 to 0,count,integer,NA,concept_id,1107830
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,loratadine,-365 to 0,percentage,percentage,NA,concept_id,1107830
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dipyrone,-365 to 0,count,integer,21,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dipyrone,-365 to 0,percentage,percentage,14.69,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,beclomethasone,-365 to 0,count,integer,NA,concept_id,1115572
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,beclomethasone,-365 to 0,percentage,percentage,NA,concept_id,1115572
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"acellular pertussis vaccine, inactivated",-365 to 0,count,integer,NA,concept_id,529218
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"acellular pertussis vaccine, inactivated",-365 to 0,percentage,percentage,NA,concept_id,529218
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,esomeprazole,-365 to 0,count,integer,NA,concept_id,904453
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,esomeprazole,-365 to 0,percentage,percentage,NA,concept_id,904453
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cod liver oil,-365 to 0,count,integer,NA,concept_id,19101604
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cod liver oil,-365 to 0,percentage,percentage,NA,concept_id,19101604
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,letrozole,-365 to 0,count,integer,NA,concept_id,1315946
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,letrozole,-365 to 0,percentage,percentage,NA,concept_id,1315946
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trospium,-365 to 0,count,integer,NA,concept_id,991825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trospium,-365 to 0,percentage,percentage,NA,concept_id,991825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glycopyrronium,-365 to 0,count,integer,NA,concept_id,45775571
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,glycopyrronium,-365 to 0,percentage,percentage,NA,concept_id,45775571
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cefuroxime,-365 to 0,count,integer,NA,concept_id,1778162
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cefuroxime,-365 to 0,percentage,percentage,NA,concept_id,1778162
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,erythromycin,-365 to 0,count,integer,NA,concept_id,1746940
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,erythromycin,-365 to 0,percentage,percentage,NA,concept_id,1746940
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Malpighia emarginata seed extract,-365 to 0,count,integer,NA,concept_id,42899343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Malpighia emarginata seed extract,-365 to 0,percentage,percentage,NA,concept_id,42899343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tizanidine,-365 to 0,count,integer,NA,concept_id,778474
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tizanidine,-365 to 0,percentage,percentage,NA,concept_id,778474
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,milnacipran,-365 to 0,count,integer,NA,concept_id,19080226
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,milnacipran,-365 to 0,percentage,percentage,NA,concept_id,19080226
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin lispro,-365 to 0,count,integer,NA,concept_id,1550023
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin lispro,-365 to 0,percentage,percentage,NA,concept_id,1550023
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tiotropium,-365 to 0,count,integer,NA,concept_id,1106776
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tiotropium,-365 to 0,percentage,percentage,NA,concept_id,1106776
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,timolol,-365 to 0,count,integer,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,timolol,-365 to 0,percentage,percentage,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,duloxetine,-365 to 0,count,integer,NA,concept_id,715259
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,duloxetine,-365 to 0,percentage,percentage,NA,concept_id,715259
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,xylometazoline,-365 to 0,count,integer,NA,concept_id,943852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,xylometazoline,-365 to 0,percentage,percentage,NA,concept_id,943852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tapentadol,-365 to 0,count,integer,NA,concept_id,19026459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tapentadol,-365 to 0,percentage,percentage,NA,concept_id,19026459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ibuprofen,-365 to 0,count,integer,26,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ibuprofen,-365 to 0,percentage,percentage,18.18,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zopiclone,-365 to 0,count,integer,9,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zopiclone,-365 to 0,percentage,percentage,6.29,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pregabalin,-365 to 0,count,integer,14,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pregabalin,-365 to 0,percentage,percentage,9.79,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ramipril,-365 to 0,count,integer,5,concept_id,1334456
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ramipril,-365 to 0,percentage,percentage,3.5,concept_id,1334456
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lorazepam,-365 to 0,count,integer,5,concept_id,791967
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lorazepam,-365 to 0,percentage,percentage,3.5,concept_id,791967
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,betamethasone,-365 to 0,count,integer,NA,concept_id,920458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,betamethasone,-365 to 0,percentage,percentage,NA,concept_id,920458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rizatriptan,-365 to 0,count,integer,NA,concept_id,1154077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rizatriptan,-365 to 0,percentage,percentage,NA,concept_id,1154077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clindamycin,-365 to 0,count,integer,NA,concept_id,997881
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clindamycin,-365 to 0,percentage,percentage,NA,concept_id,997881
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,xanthan gum,-365 to 0,count,integer,NA,concept_id,42900551
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,xanthan gum,-365 to 0,percentage,percentage,NA,concept_id,42900551
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agomelatine,-365 to 0,count,integer,NA,concept_id,36878783
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agomelatine,-365 to 0,percentage,percentage,NA,concept_id,36878783
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,latanoprost,-365 to 0,count,integer,NA,concept_id,954688
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,latanoprost,-365 to 0,percentage,percentage,NA,concept_id,954688
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amylmetacresol,-365 to 0,count,integer,NA,concept_id,19055907
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amylmetacresol,-365 to 0,percentage,percentage,NA,concept_id,19055907
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Saccharomyces boulardii,-365 to 0,count,integer,NA,concept_id,991855
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Saccharomyces boulardii,-365 to 0,percentage,percentage,NA,concept_id,991855
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mesalamine,-365 to 0,count,integer,NA,concept_id,968426
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mesalamine,-365 to 0,percentage,percentage,NA,concept_id,968426
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clonidine,-365 to 0,count,integer,NA,concept_id,1398937
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clonidine,-365 to 0,percentage,percentage,NA,concept_id,1398937
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clarithromycin,-365 to 0,count,integer,NA,concept_id,1750500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clarithromycin,-365 to 0,percentage,percentage,NA,concept_id,1750500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,heparin,-365 to 0,count,integer,NA,concept_id,1367571
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,heparin,-365 to 0,percentage,percentage,NA,concept_id,1367571
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amitriptyline,-365 to 0,count,integer,NA,concept_id,710062
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,amitriptyline,-365 to 0,percentage,percentage,NA,concept_id,710062
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sulfamethoxazole,-365 to 0,count,integer,NA,concept_id,1836430
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sulfamethoxazole,-365 to 0,percentage,percentage,NA,concept_id,1836430
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,umeclidinium,-365 to 0,count,integer,NA,concept_id,44785907
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,umeclidinium,-365 to 0,percentage,percentage,NA,concept_id,44785907
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisone,-365 to 0,count,integer,NA,concept_id,1551099
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisone,-365 to 0,percentage,percentage,NA,concept_id,1551099
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,escitalopram,-365 to 0,count,integer,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,escitalopram,-365 to 0,percentage,percentage,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,omeprazole,-365 to 0,count,integer,6,concept_id,923645
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,omeprazole,-365 to 0,percentage,percentage,4.2,concept_id,923645
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,formoterol,-365 to 0,count,integer,NA,concept_id,1196677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,formoterol,-365 to 0,percentage,percentage,NA,concept_id,1196677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lidocaine,-365 to 0,count,integer,NA,concept_id,989878
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lidocaine,-365 to 0,percentage,percentage,NA,concept_id,989878
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acetylcysteine,-365 to 0,count,integer,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,acetylcysteine,-365 to 0,percentage,percentage,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methotrimeprazine,-365 to 0,count,integer,NA,concept_id,19005147
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methotrimeprazine,-365 to 0,percentage,percentage,NA,concept_id,19005147
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lauromacrogols,-365 to 0,count,integer,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,lauromacrogols,-365 to 0,percentage,percentage,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,olmesartan,-365 to 0,count,integer,NA,concept_id,40226742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,olmesartan,-365 to 0,percentage,percentage,NA,concept_id,40226742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clobetasol,-365 to 0,count,integer,NA,concept_id,998415
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clobetasol,-365 to 0,percentage,percentage,NA,concept_id,998415
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gentamicin,-365 to 0,count,integer,NA,concept_id,45892419
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gentamicin,-365 to 0,percentage,percentage,NA,concept_id,45892419
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ciclesonide,-365 to 0,count,integer,NA,concept_id,902938
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ciclesonide,-365 to 0,percentage,percentage,NA,concept_id,902938
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nystatin,-365 to 0,count,integer,NA,concept_id,922570
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nystatin,-365 to 0,percentage,percentage,NA,concept_id,922570
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pantoprazole,-365 to 0,count,integer,22,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pantoprazole,-365 to 0,percentage,percentage,15.38,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylphenidate,-365 to 0,count,integer,NA,concept_id,705944
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylphenidate,-365 to 0,percentage,percentage,NA,concept_id,705944
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethyl fumarate,-365 to 0,count,integer,NA,concept_id,43526424
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dimethyl fumarate,-365 to 0,percentage,percentage,NA,concept_id,43526424
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naloxone,-365 to 0,count,integer,11,concept_id,1114220
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,naloxone,-365 to 0,percentage,percentage,7.69,concept_id,1114220
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein",-365 to 0,count,integer,11,concept_id,37003432
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein",-365 to 0,percentage,percentage,7.69,concept_id,37003432
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metylperon,-365 to 0,count,integer,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,metylperon,-365 to 0,percentage,percentage,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago ovata seed extract,-365 to 0,count,integer,NA,concept_id,42899921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago ovata seed extract,-365 to 0,percentage,percentage,NA,concept_id,42899921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimipramine,-365 to 0,count,integer,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimipramine,-365 to 0,percentage,percentage,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,phosphoric acid,-365 to 0,count,integer,NA,concept_id,943030
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,phosphoric acid,-365 to 0,percentage,percentage,NA,concept_id,943030
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydrochlorothiazide,-365 to 0,count,integer,NA,concept_id,974166
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,hydrochlorothiazide,-365 to 0,percentage,percentage,NA,concept_id,974166
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pridinol,-365 to 0,count,integer,NA,concept_id,19028945
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pridinol,-365 to 0,percentage,percentage,NA,concept_id,19028945
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin glargine,-365 to 0,count,integer,NA,concept_id,1502905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,insulin glargine,-365 to 0,percentage,percentage,NA,concept_id,1502905
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sildenafil,-365 to 0,count,integer,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sildenafil,-365 to 0,percentage,percentage,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cannabinol,-365 to 0,count,integer,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cannabinol,-365 to 0,percentage,percentage,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dimenhydrinate,-365 to 0,count,integer,NA,concept_id,928744
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dimenhydrinate,-365 to 0,percentage,percentage,NA,concept_id,928744
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,potassium,-365 to 0,count,integer,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,potassium,-365 to 0,percentage,percentage,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,morphine,-365 to 0,count,integer,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,morphine,-365 to 0,percentage,percentage,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,gabapentin,-365 to 0,count,integer,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,gabapentin,-365 to 0,percentage,percentage,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,levothyroxine,-365 to 0,count,integer,NA,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,levothyroxine,-365 to 0,percentage,percentage,NA,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lithium,-365 to 0,count,integer,NA,concept_id,19124477
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lithium,-365 to 0,percentage,percentage,NA,concept_id,19124477
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,baclofen,-365 to 0,count,integer,NA,concept_id,715233
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,baclofen,-365 to 0,percentage,percentage,NA,concept_id,715233
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,diazepam,-365 to 0,count,integer,5,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,diazepam,-365 to 0,percentage,percentage,21.74,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dalfampridine,-365 to 0,count,integer,NA,concept_id,40170680
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dalfampridine,-365 to 0,percentage,percentage,NA,concept_id,40170680
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,indapamide,-365 to 0,count,integer,NA,concept_id,978555
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,indapamide,-365 to 0,percentage,percentage,NA,concept_id,978555
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,melatonin,-365 to 0,count,integer,NA,concept_id,1301152
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,melatonin,-365 to 0,percentage,percentage,NA,concept_id,1301152
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,metoclopramide,-365 to 0,count,integer,NA,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,metoclopramide,-365 to 0,percentage,percentage,NA,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,olanzapine,-365 to 0,count,integer,NA,concept_id,785788
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,olanzapine,-365 to 0,percentage,percentage,NA,concept_id,785788
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tamoxifen,-365 to 0,count,integer,NA,concept_id,1436678
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tamoxifen,-365 to 0,percentage,percentage,NA,concept_id,1436678
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,enoxaparin,-365 to 0,count,integer,NA,concept_id,1301025
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,enoxaparin,-365 to 0,percentage,percentage,NA,concept_id,1301025
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,opipramol,-365 to 0,count,integer,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,opipramol,-365 to 0,percentage,percentage,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tilidine,-365 to 0,count,integer,NA,concept_id,19002431
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tilidine,-365 to 0,percentage,percentage,NA,concept_id,19002431
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,quetiapine,-365 to 0,count,integer,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,quetiapine,-365 to 0,percentage,percentage,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,acetaminophen,-365 to 0,count,integer,NA,concept_id,1125315
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,acetaminophen,-365 to 0,percentage,percentage,NA,concept_id,1125315
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dronabinol,-365 to 0,count,integer,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dronabinol,-365 to 0,percentage,percentage,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,ondansetron,-365 to 0,count,integer,NA,concept_id,1000560
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,ondansetron,-365 to 0,percentage,percentage,NA,concept_id,1000560
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,epinephrine,-365 to 0,count,integer,NA,concept_id,1343916
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,epinephrine,-365 to 0,percentage,percentage,NA,concept_id,1343916
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dantrolene,-365 to 0,count,integer,NA,concept_id,711714
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dantrolene,-365 to 0,percentage,percentage,NA,concept_id,711714
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,goserelin,-365 to 0,count,integer,NA,concept_id,1366310
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,goserelin,-365 to 0,percentage,percentage,NA,concept_id,1366310
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,simethicone,-365 to 0,count,integer,NA,concept_id,966991
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,simethicone,-365 to 0,percentage,percentage,NA,concept_id,966991
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sertraline,-365 to 0,count,integer,NA,concept_id,739138
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sertraline,-365 to 0,percentage,percentage,NA,concept_id,739138
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,picosulfurate,-365 to 0,count,integer,NA,concept_id,45775584
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,picosulfurate,-365 to 0,percentage,percentage,NA,concept_id,45775584
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,galcanezumab,-365 to 0,count,integer,NA,concept_id,35200800
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,galcanezumab,-365 to 0,percentage,percentage,NA,concept_id,35200800
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,neomycin,-365 to 0,count,integer,NA,concept_id,915981
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,neomycin,-365 to 0,percentage,percentage,NA,concept_id,915981
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,paraffin,-365 to 0,count,integer,NA,concept_id,19129738
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,paraffin,-365 to 0,percentage,percentage,NA,concept_id,19129738
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,codeine,-365 to 0,count,integer,NA,concept_id,1201620
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,codeine,-365 to 0,percentage,percentage,NA,concept_id,1201620
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cannabis sativa seed extract,-365 to 0,count,integer,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cannabis sativa seed extract,-365 to 0,percentage,percentage,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,promethazine,-365 to 0,count,integer,NA,concept_id,1153013
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,promethazine,-365 to 0,percentage,percentage,NA,concept_id,1153013
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lenograstim,-365 to 0,count,integer,NA,concept_id,19009705
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lenograstim,-365 to 0,percentage,percentage,NA,concept_id,19009705
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,irbesartan,-365 to 0,count,integer,NA,concept_id,1347384
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,irbesartan,-365 to 0,percentage,percentage,NA,concept_id,1347384
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tianeptine,-365 to 0,count,integer,NA,concept_id,19041910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tianeptine,-365 to 0,percentage,percentage,NA,concept_id,19041910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,allopurinol,-365 to 0,count,integer,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,allopurinol,-365 to 0,percentage,percentage,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sodium,-365 to 0,count,integer,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,sodium,-365 to 0,percentage,percentage,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,levomethadone,-365 to 0,count,integer,NA,concept_id,19056706
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,levomethadone,-365 to 0,percentage,percentage,NA,concept_id,19056706
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,budesonide,-365 to 0,count,integer,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,budesonide,-365 to 0,percentage,percentage,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tramadol,-365 to 0,count,integer,NA,concept_id,1103314
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tramadol,-365 to 0,percentage,percentage,NA,concept_id,1103314
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cholecalciferol,-365 to 0,count,integer,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cholecalciferol,-365 to 0,percentage,percentage,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,prednisolone,-365 to 0,count,integer,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,prednisolone,-365 to 0,percentage,percentage,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zolpidem,-365 to 0,count,integer,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zolpidem,-365 to 0,percentage,percentage,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,mirtazapine,-365 to 0,count,integer,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,mirtazapine,-365 to 0,percentage,percentage,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,haloperidol,-365 to 0,count,integer,NA,concept_id,766529
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,haloperidol,-365 to 0,percentage,percentage,NA,concept_id,766529
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zinc gluconate,-365 to 0,count,integer,NA,concept_id,19079204
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zinc gluconate,-365 to 0,percentage,percentage,NA,concept_id,19079204
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zolmitriptan,-365 to 0,count,integer,NA,concept_id,1116031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zolmitriptan,-365 to 0,percentage,percentage,NA,concept_id,1116031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dipyrone,-365 to 0,count,integer,NA,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dipyrone,-365 to 0,percentage,percentage,NA,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tizanidine,-365 to 0,count,integer,NA,concept_id,778474
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,tizanidine,-365 to 0,percentage,percentage,NA,concept_id,778474
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lorazepam,-365 to 0,count,integer,NA,concept_id,791967
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lorazepam,-365 to 0,percentage,percentage,NA,concept_id,791967
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,ibuprofen,-365 to 0,count,integer,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,ibuprofen,-365 to 0,percentage,percentage,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,pregabalin,-365 to 0,count,integer,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,pregabalin,-365 to 0,percentage,percentage,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,perazine,-365 to 0,count,integer,NA,concept_id,19131663
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,perazine,-365 to 0,percentage,percentage,NA,concept_id,19131663
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zopiclone,-365 to 0,count,integer,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zopiclone,-365 to 0,percentage,percentage,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lauromacrogols,-365 to 0,count,integer,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,lauromacrogols,-365 to 0,percentage,percentage,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,escitalopram,-365 to 0,count,integer,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,escitalopram,-365 to 0,percentage,percentage,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,acetylcysteine,-365 to 0,count,integer,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,acetylcysteine,-365 to 0,percentage,percentage,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,omeprazole,-365 to 0,count,integer,NA,concept_id,923645
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,omeprazole,-365 to 0,percentage,percentage,NA,concept_id,923645
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein",-365 to 0,count,integer,NA,concept_id,37003432
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein",-365 to 0,percentage,percentage,NA,concept_id,37003432
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,naloxone,-365 to 0,count,integer,NA,concept_id,1114220
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,naloxone,-365 to 0,percentage,percentage,NA,concept_id,1114220
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,metylperon,-365 to 0,count,integer,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,metylperon,-365 to 0,percentage,percentage,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dimethyl fumarate,-365 to 0,count,integer,NA,concept_id,43526424
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dimethyl fumarate,-365 to 0,percentage,percentage,NA,concept_id,43526424
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,trimipramine,-365 to 0,count,integer,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,trimipramine,-365 to 0,percentage,percentage,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,pantoprazole,-365 to 0,count,integer,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,pantoprazole,-365 to 0,percentage,percentage,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,naproxen,-365 to 0,count,integer,NA,concept_id,1115008
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,naproxen,-365 to 0,percentage,percentage,NA,concept_id,1115008
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,potassium,-365 to 0,count,integer,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,potassium,-365 to 0,percentage,percentage,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydromorphone,-365 to 0,count,integer,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydromorphone,-365 to 0,percentage,percentage,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cannabis sativa seed extract,-365 to 0,count,integer,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Cannabis sativa seed extract,-365 to 0,percentage,percentage,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli,-365 to 0,count,integer,NA,concept_id,19030957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli,-365 to 0,percentage,percentage,NA,concept_id,19030957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,atorvastatin,-365 to 0,count,integer,NA,concept_id,1545958
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,atorvastatin,-365 to 0,percentage,percentage,NA,concept_id,1545958
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,mometasone,-365 to 0,count,integer,NA,concept_id,905233
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,mometasone,-365 to 0,percentage,percentage,NA,concept_id,905233
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,sodium,-365 to 0,count,integer,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,sodium,-365 to 0,percentage,percentage,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,budesonide,-365 to 0,count,integer,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,budesonide,-365 to 0,percentage,percentage,NA,concept_id,939259
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,diazepam,-365 to 0,count,integer,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,diazepam,-365 to 0,percentage,percentage,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,cholecalciferol,-365 to 0,count,integer,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,cholecalciferol,-365 to 0,percentage,percentage,NA,concept_id,19095164
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,vitamin B12,-365 to 0,count,integer,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,vitamin B12,-365 to 0,percentage,percentage,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,oxycodone,-365 to 0,count,integer,NA,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,oxycodone,-365 to 0,percentage,percentage,NA,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,mirtazapine,-365 to 0,count,integer,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,mirtazapine,-365 to 0,percentage,percentage,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metoclopramide,-365 to 0,count,integer,NA,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metoclopramide,-365 to 0,percentage,percentage,NA,concept_id,906780
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,zolpidem,-365 to 0,count,integer,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,zolpidem,-365 to 0,percentage,percentage,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,opipramol,-365 to 0,count,integer,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,opipramol,-365 to 0,percentage,percentage,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lercanidipine,-365 to 0,count,integer,NA,concept_id,19015802
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lercanidipine,-365 to 0,percentage,percentage,NA,concept_id,19015802
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,quetiapine,-365 to 0,count,integer,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,quetiapine,-365 to 0,percentage,percentage,NA,concept_id,766814
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin,-365 to 0,count,integer,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pregabalin,-365 to 0,percentage,percentage,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ibuprofen,-365 to 0,count,integer,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ibuprofen,-365 to 0,percentage,percentage,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydrocortisone,-365 to 0,count,integer,NA,concept_id,975125
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydrocortisone,-365 to 0,percentage,percentage,NA,concept_id,975125
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ramipril,-365 to 0,count,integer,NA,concept_id,1334456
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ramipril,-365 to 0,percentage,percentage,NA,concept_id,1334456
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,capsaicin,-365 to 0,count,integer,NA,concept_id,939881
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,capsaicin,-365 to 0,percentage,percentage,NA,concept_id,939881
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,loperamide,-365 to 0,count,integer,NA,concept_id,991876
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,loperamide,-365 to 0,percentage,percentage,NA,concept_id,991876
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lauromacrogols,-365 to 0,count,integer,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lauromacrogols,-365 to 0,percentage,percentage,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,trimipramine,-365 to 0,count,integer,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,trimipramine,-365 to 0,percentage,percentage,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole,-365 to 0,count,integer,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,pantoprazole,-365 to 0,percentage,percentage,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metylperon,-365 to 0,count,integer,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,metylperon,-365 to 0,percentage,percentage,NA,concept_id,19072088
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,duloxetine,-365 to 0,count,integer,NA,concept_id,715259
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,duloxetine,-365 to 0,percentage,percentage,NA,concept_id,715259
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,dexpanthenol,-365 to 0,count,integer,NA,concept_id,988294
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,dexpanthenol,-365 to 0,percentage,percentage,NA,concept_id,988294
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,naphazoline,-365 to 0,count,integer,NA,concept_id,914533
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,naphazoline,-365 to 0,percentage,percentage,NA,concept_id,914533
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,zinc gluconate,-365 to 0,count,integer,NA,concept_id,19079204
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,zinc gluconate,-365 to 0,percentage,percentage,NA,concept_id,19079204
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,timolol,-365 to 0,count,integer,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,timolol,-365 to 0,percentage,percentage,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,amoxicillin,-365 to 0,count,integer,NA,concept_id,1713332
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,amoxicillin,-365 to 0,percentage,percentage,NA,concept_id,1713332
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,tianeptine,-365 to 0,count,integer,NA,concept_id,19041910
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,tianeptine,-365 to 0,percentage,percentage,NA,concept_id,19041910
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,ibuprofen,-365 to 0,count,integer,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,ibuprofen,-365 to 0,percentage,percentage,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,clavulanate,-365 to 0,count,integer,NA,concept_id,1759842
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,clavulanate,-365 to 0,percentage,percentage,NA,concept_id,1759842
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,diazepam,-365 to 0,count,integer,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,diazepam,-365 to 0,percentage,percentage,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,acetylcysteine,-365 to 0,count,integer,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,acetylcysteine,-365 to 0,percentage,percentage,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,escitalopram,-365 to 0,count,integer,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,escitalopram,-365 to 0,percentage,percentage,NA,concept_id,715939
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,etoricoxib,-365 to 0,count,integer,NA,concept_id,19011355
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,etoricoxib,-365 to 0,percentage,percentage,NA,concept_id,19011355
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,zolpidem,-365 to 0,count,integer,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,zolpidem,-365 to 0,percentage,percentage,NA,concept_id,744740
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,trazodone,-365 to 0,count,integer,NA,concept_id,703547
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,trazodone,-365 to 0,percentage,percentage,NA,concept_id,703547
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,pantoprazole,-365 to 0,count,integer,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,pantoprazole,-365 to 0,percentage,percentage,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,dorzolamide,-365 to 0,count,integer,NA,concept_id,981709
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,dorzolamide,-365 to 0,percentage,percentage,NA,concept_id,981709
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cannabinol,0 to 0,count,integer,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cannabinol,0 to 0,percentage,percentage,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sildenafil,0 to 0,count,integer,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,sildenafil,0 to 0,percentage,percentage,NA,concept_id,1316262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,iodine,0 to 0,count,integer,NA,concept_id,1780601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,iodine,0 to 0,percentage,percentage,NA,concept_id,1780601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisoprolol,0 to 0,count,integer,NA,concept_id,1338005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bisoprolol,0 to 0,percentage,percentage,NA,concept_id,1338005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluticasone,0 to 0,count,integer,NA,concept_id,1149380
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fluticasone,0 to 0,percentage,percentage,NA,concept_id,1149380
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gabapentin,0 to 0,count,integer,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,gabapentin,0 to 0,percentage,percentage,NA,concept_id,797399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levothyroxine,0 to 0,count,integer,NA,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,levothyroxine,0 to 0,percentage,percentage,NA,concept_id,1501700
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,morphine,0 to 0,count,integer,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,morphine,0 to 0,percentage,percentage,NA,concept_id,1110410
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diazepam,0 to 0,count,integer,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,diazepam,0 to 0,percentage,percentage,NA,concept_id,723013
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methocarbamol,0 to 0,count,integer,NA,concept_id,704943
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methocarbamol,0 to 0,percentage,percentage,NA,concept_id,704943
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dronabinol,0 to 0,count,integer,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dronabinol,0 to 0,percentage,percentage,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aclidinium,0 to 0,count,integer,NA,concept_id,42873639
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,aclidinium,0 to 0,percentage,percentage,NA,concept_id,42873639
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tretinoin,0 to 0,count,integer,NA,concept_id,903643
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tretinoin,0 to 0,percentage,percentage,NA,concept_id,903643
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexamethasone,0 to 0,count,integer,NA,concept_id,1518254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dexamethasone,0 to 0,percentage,percentage,NA,concept_id,1518254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorhexidine,0 to 0,count,integer,NA,concept_id,1790812
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,chlorhexidine,0 to 0,percentage,percentage,NA,concept_id,1790812
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bimatoprost,0 to 0,count,integer,NA,concept_id,904525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,bimatoprost,0 to 0,percentage,percentage,NA,concept_id,904525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fenoterol,0 to 0,count,integer,NA,concept_id,19053979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,fenoterol,0 to 0,percentage,percentage,NA,concept_id,19053979
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ipratropium,0 to 0,count,integer,NA,concept_id,1112921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ipratropium,0 to 0,percentage,percentage,NA,concept_id,1112921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisolone,0 to 0,count,integer,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,prednisolone,0 to 0,percentage,percentage,NA,concept_id,1550557
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salmeterol,0 to 0,count,integer,NA,concept_id,1137529
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salmeterol,0 to 0,percentage,percentage,NA,concept_id,1137529
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salicylic acid,0 to 0,count,integer,NA,concept_id,964407
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,salicylic acid,0 to 0,percentage,percentage,NA,concept_id,964407
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,oxycodone,0 to 0,count,integer,NA,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,oxycodone,0 to 0,percentage,percentage,NA,concept_id,1124957
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin B12,0 to 0,count,integer,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,vitamin B12,0 to 0,percentage,percentage,NA,concept_id,1308738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mirtazapine,0 to 0,count,integer,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,mirtazapine,0 to 0,percentage,percentage,NA,concept_id,725131
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,letrozole,0 to 0,count,integer,NA,concept_id,1315946
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,letrozole,0 to 0,percentage,percentage,NA,concept_id,1315946
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dipyrone,0 to 0,count,integer,5,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,dipyrone,0 to 0,percentage,percentage,3.5,concept_id,19031397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,timolol,0 to 0,count,integer,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,timolol,0 to 0,percentage,percentage,NA,concept_id,902427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tiotropium,0 to 0,count,integer,NA,concept_id,1106776
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,tiotropium,0 to 0,percentage,percentage,NA,concept_id,1106776
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cefuroxime,0 to 0,count,integer,NA,concept_id,1778162
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,cefuroxime,0 to 0,percentage,percentage,NA,concept_id,1778162
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ibuprofen,0 to 0,count,integer,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,ibuprofen,0 to 0,percentage,percentage,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clindamycin,0 to 0,count,integer,NA,concept_id,997881
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,clindamycin,0 to 0,percentage,percentage,NA,concept_id,997881
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rizatriptan,0 to 0,count,integer,NA,concept_id,1154077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,rizatriptan,0 to 0,percentage,percentage,NA,concept_id,1154077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pregabalin,0 to 0,count,integer,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pregabalin,0 to 0,percentage,percentage,NA,concept_id,734354
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zopiclone,0 to 0,count,integer,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,zopiclone,0 to 0,percentage,percentage,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,betamethasone,0 to 0,count,integer,NA,concept_id,920458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,betamethasone,0 to 0,percentage,percentage,NA,concept_id,920458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,formoterol,0 to 0,count,integer,NA,concept_id,1196677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,formoterol,0 to 0,percentage,percentage,NA,concept_id,1196677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago ovata seed extract,0 to 0,count,integer,NA,concept_id,42899921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Plantago ovata seed extract,0 to 0,percentage,percentage,NA,concept_id,42899921
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nystatin,0 to 0,count,integer,NA,concept_id,922570
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,nystatin,0 to 0,percentage,percentage,NA,concept_id,922570
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pantoprazole,0 to 0,count,integer,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,pantoprazole,0 to 0,percentage,percentage,NA,concept_id,948078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimipramine,0 to 0,count,integer,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,trimipramine,0 to 0,percentage,percentage,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylphenidate,0 to 0,count,integer,NA,concept_id,705944
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,methylphenidate,0 to 0,percentage,percentage,NA,concept_id,705944
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,opipramol,0 to 0,count,integer,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,opipramol,0 to 0,percentage,percentage,NA,concept_id,19129635
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cannabinol,0 to 0,count,integer,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,cannabinol,0 to 0,percentage,percentage,NA,concept_id,19018910
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cannabis sativa seed extract,0 to 0,count,integer,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cannabis sativa seed extract,0 to 0,percentage,percentage,NA,concept_id,43533064
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dronabinol,0 to 0,count,integer,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,dronabinol,0 to 0,percentage,percentage,NA,concept_id,1037005
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zopiclone,0 to 0,count,integer,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,zopiclone,0 to 0,percentage,percentage,NA,concept_id,19044883
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,allopurinol,0 to 0,count,integer,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,allopurinol,0 to 0,percentage,percentage,NA,concept_id,1167322
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli,0 to 0,count,integer,NA,concept_id,19030957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Escherichia coli,0 to 0,percentage,percentage,NA,concept_id,19030957
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,trimipramine,0 to 0,count,integer,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,trimipramine,0 to 0,percentage,percentage,NA,concept_id,705755
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydromorphone,0 to 0,count,integer,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,hydromorphone,0 to 0,percentage,percentage,NA,concept_id,1126658
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,potassium,0 to 0,count,integer,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,potassium,0 to 0,percentage,percentage,NA,concept_id,19049024
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ibuprofen,0 to 0,count,integer,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,ibuprofen,0 to 0,percentage,percentage,NA,concept_id,1177480
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lauromacrogols,0 to 0,count,integer,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,lauromacrogols,0 to 0,percentage,percentage,NA,concept_id,19101454
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,sodium,0 to 0,count,integer,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,sodium,0 to 0,percentage,percentage,NA,concept_id,19136048
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,acetylcysteine,0 to 0,count,integer,NA,concept_id,1139042
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,acetylcysteine,0 to 0,percentage,percentage,NA,concept_id,1139042

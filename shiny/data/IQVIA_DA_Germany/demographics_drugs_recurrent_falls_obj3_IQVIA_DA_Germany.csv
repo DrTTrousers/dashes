@@ -1,0 +1,466 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,number records,NA,count,integer,3171,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,number records,NA,count,integer,1045,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,number records,NA,count,integer,2333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,number records,NA,count,integer,2450,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,number records,NA,count,integer,3000,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,number records,NA,count,integer,5975,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,number records,NA,count,integer,457,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,number records,NA,count,integer,2503,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,number records,NA,count,integer,1551,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,number records,NA,count,integer,494,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,number records,NA,count,integer,839,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,number subjects,NA,count,integer,2957,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,number subjects,NA,count,integer,985,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,number subjects,NA,count,integer,2090,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,number subjects,NA,count,integer,2136,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,number subjects,NA,count,integer,2748,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,number subjects,NA,count,integer,5198,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,number subjects,NA,count,integer,424,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,number subjects,NA,count,integer,2314,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,number subjects,NA,count,integer,1385,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,number subjects,NA,count,integer,467,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,number subjects,NA,count,integer,781,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,mean,numeric,84.9492273730684,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,mean,numeric,82.7062200956938,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,mean,numeric,84.3017573939134,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,mean,numeric,83.7783673469388,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,mean,numeric,82.7753333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,mean,numeric,83.7966527196653,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,mean,numeric,82.5842450765864,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,mean,numeric,82.7738713543747,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,mean,numeric,83.6563507414571,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,mean,numeric,81.919028340081,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,mean,numeric,82.911799761621,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,sd,numeric,6.2867048539127,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,sd,numeric,6.08518784276867,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,sd,numeric,6.57251289285223,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,sd,numeric,6.32147665959257,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,sd,numeric,6.30577347742568,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,sd,numeric,6.28464862543867,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,sd,numeric,6.19971111461801,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,sd,numeric,6.28499829051854,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,sd,numeric,6.37403173900196,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,sd,numeric,6.47585014955092,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,sd,numeric,6.26021582111361,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,median,numeric,85,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,median,numeric,83,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,median,numeric,85,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,median,numeric,84,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,median,numeric,83,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,median,numeric,84,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,median,numeric,83,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,median,numeric,83,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,median,numeric,84,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,median,numeric,82,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,median,numeric,83,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,q75,numeric,90,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,q75,numeric,89,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,q75,numeric,88,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,q75,numeric,88,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,q75,numeric,88,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,q75,numeric,87,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,q75,numeric,88,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,q25,numeric,81,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,q25,numeric,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,q25,numeric,80,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,q25,numeric,80,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,q25,numeric,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,q25,numeric,80,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,q25,numeric,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,q25,numeric,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,q25,numeric,80,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,q25,numeric,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,q25,numeric,79,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,min,numeric,66,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,min,numeric,65,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age,NA,max,numeric,97,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age,NA,max,numeric,96,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age,NA,max,numeric,99,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age,NA,max,numeric,98,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age,NA,max,numeric,98,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age,NA,max,numeric,98,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,65 to 74,count,integer,205,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,65 to 74,count,integer,102,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,65 to 74,count,integer,194,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,65 to 74,count,integer,215,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,65 to 74,count,integer,329,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,65 to 74,count,integer,505,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,65 to 74,count,integer,41,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,65 to 74,count,integer,278,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,65 to 74,count,integer,145,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,65 to 74,count,integer,71,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,65 to 74,count,integer,92,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,75 to 84,count,integer,1209,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,75 to 84,count,integer,518,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,75 to 84,count,integer,949,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,75 to 84,count,integer,1039,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,75 to 84,count,integer,1450,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,75 to 84,count,integer,2644,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,75 to 84,count,integer,235,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,75 to 84,count,integer,1194,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,75 to 84,count,integer,686,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,75 to 84,count,integer,248,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,75 to 84,count,integer,383,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,85 or above,count,integer,1757,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,85 or above,count,integer,425,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,85 or above,count,integer,1190,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,85 or above,count,integer,1196,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,85 or above,count,integer,1221,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,85 or above,count,integer,2826,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,85 or above,count,integer,181,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,85 or above,count,integer,1031,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,85 or above,count,integer,720,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,85 or above,count,integer,175,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,85 or above,count,integer,364,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,65 to 74,percentage,percentage,6.46483759066541,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,65 to 74,percentage,percentage,9.76076555023923,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,65 to 74,percentage,percentage,8.3154736390913,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,65 to 74,percentage,percentage,8.77551020408163,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,65 to 74,percentage,percentage,10.9666666666667,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,65 to 74,percentage,percentage,8.45188284518829,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,65 to 74,percentage,percentage,8.97155361050328,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,65 to 74,percentage,percentage,11.1066719936077,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,65 to 74,percentage,percentage,9.34880722114765,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,65 to 74,percentage,percentage,14.3724696356275,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,65 to 74,percentage,percentage,10.9654350417163,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,75 to 84,percentage,percentage,38.1267738883633,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,75 to 84,percentage,percentage,49.5693779904306,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,75 to 84,percentage,percentage,40.677239605658,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,75 to 84,percentage,percentage,42.4081632653061,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,75 to 84,percentage,percentage,48.3333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,75 to 84,percentage,percentage,44.2510460251046,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,75 to 84,percentage,percentage,51.4223194748359,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,75 to 84,percentage,percentage,47.7027566919696,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,75 to 84,percentage,percentage,44.2295293359123,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,75 to 84,percentage,percentage,50.2024291497976,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,75 to 84,percentage,percentage,45.6495828367104,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,age_group,85 or above,percentage,percentage,55.4083885209713,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,age_group,85 or above,percentage,percentage,40.6698564593301,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,age_group,85 or above,percentage,percentage,51.0072867552508,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,age_group,85 or above,percentage,percentage,48.8163265306122,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,age_group,85 or above,percentage,percentage,40.7,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,age_group,85 or above,percentage,percentage,47.2970711297071,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,age_group,85 or above,percentage,percentage,39.6061269146608,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,age_group,85 or above,percentage,percentage,41.1905713144227,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,age_group,85 or above,percentage,percentage,46.42166344294,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,age_group,85 or above,percentage,percentage,35.4251012145749,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,age_group,85 or above,percentage,percentage,43.3849821215733,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,Female,count,integer,2033,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,Female,count,integer,241,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,Female,count,integer,1642,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,Female,count,integer,1823,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,Female,count,integer,2199,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,Female,count,integer,4178,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,sex,Female,count,integer,337,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,Female,count,integer,1672,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,sex,Female,count,integer,1044,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,Female,count,integer,303,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,sex,Female,count,integer,571,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,Male,count,integer,1134,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,Male,count,integer,803,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,Male,count,integer,686,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,Male,count,integer,621,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,Male,count,integer,800,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,Male,count,integer,1793,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,sex,Male,count,integer,120,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,Male,count,integer,830,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,sex,Male,count,integer,507,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,Male,count,integer,190,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,sex,Male,count,integer,268,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,None,count,integer,5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,None,count,integer,6,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,None,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,Female,percentage,percentage,64.1122674235257,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,Female,percentage,percentage,23.0622009569378,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,Female,percentage,percentage,70.3814830690099,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,Female,percentage,percentage,74.4081632653061,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,Female,percentage,percentage,73.3,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,Female,percentage,percentage,69.9246861924686,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,sex,Female,percentage,percentage,73.7417943107221,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,Female,percentage,percentage,66.7998401917699,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,sex,Female,percentage,percentage,67.3114119922631,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,Female,percentage,percentage,61.336032388664,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,sex,Female,percentage,percentage,68.057210965435,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,Male,percentage,percentage,35.7615894039735,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,Male,percentage,percentage,76.8421052631579,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,Male,percentage,percentage,29.4042006000857,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,Male,percentage,percentage,25.3469387755102,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,Male,percentage,percentage,26.6666666666667,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,Male,percentage,percentage,30.0083682008368,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,sex,Male,percentage,percentage,26.2582056892779,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,Male,percentage,percentage,33.1602077506992,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,sex,Male,percentage,percentage,32.6885880077369,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,Male,percentage,percentage,38.4615384615385,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,sex,Male,percentage,percentage,31.942789034565,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,sex,None,percentage,percentage,0.214316330904415,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,sex,None,percentage,percentage,0.244897959183673,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,sex,None,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2013,count,integer,21,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2013,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2013,count,integer,8,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2013,count,integer,7,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2013,count,integer,12,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2013,count,integer,18,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2013,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2013,count,integer,8,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2013,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2013,count,integer,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2014,count,integer,92,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2014,count,integer,23,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2014,count,integer,67,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2014,count,integer,78,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2014,count,integer,96,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2014,count,integer,147,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2014,count,integer,16,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2014,count,integer,58,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2014,count,integer,48,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2014,count,integer,21,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2014,count,integer,24,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2015,count,integer,121,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2015,count,integer,56,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2015,count,integer,123,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2015,count,integer,124,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2015,count,integer,142,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2015,count,integer,314,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2015,count,integer,23,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2015,count,integer,141,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2015,count,integer,74,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2015,count,integer,29,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2015,count,integer,50,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2016,count,integer,194,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2016,count,integer,55,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2016,count,integer,142,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2016,count,integer,196,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2016,count,integer,231,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2016,count,integer,371,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2016,count,integer,25,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2016,count,integer,216,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2016,count,integer,101,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2016,count,integer,35,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2016,count,integer,59,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2017,count,integer,284,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2017,count,integer,74,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2017,count,integer,184,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2017,count,integer,170,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2017,count,integer,236,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2017,count,integer,491,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2017,count,integer,38,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2017,count,integer,185,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2017,count,integer,124,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2017,count,integer,38,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2017,count,integer,64,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2018,count,integer,290,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2018,count,integer,104,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2018,count,integer,231,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2018,count,integer,235,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2018,count,integer,280,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2018,count,integer,591,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2018,count,integer,48,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2018,count,integer,203,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2018,count,integer,129,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2018,count,integer,62,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2018,count,integer,77,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2019,count,integer,391,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2019,count,integer,134,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2019,count,integer,254,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2019,count,integer,283,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2019,count,integer,363,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2019,count,integer,687,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2019,count,integer,59,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2019,count,integer,317,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2019,count,integer,187,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2019,count,integer,60,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2019,count,integer,122,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2020,count,integer,475,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2020,count,integer,142,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2020,count,integer,339,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2020,count,integer,344,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2020,count,integer,424,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2020,count,integer,777,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2020,count,integer,67,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2020,count,integer,361,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2020,count,integer,203,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2020,count,integer,64,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2020,count,integer,100,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2021,count,integer,433,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2021,count,integer,154,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2021,count,integer,337,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2021,count,integer,328,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2021,count,integer,406,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2021,count,integer,858,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2021,count,integer,72,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2021,count,integer,344,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2021,count,integer,237,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2021,count,integer,66,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2021,count,integer,120,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2022,count,integer,477,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2022,count,integer,169,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2022,count,integer,379,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2022,count,integer,385,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2022,count,integer,422,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2022,count,integer,961,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2022,count,integer,51,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2022,count,integer,369,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2022,count,integer,234,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2022,count,integer,67,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2022,count,integer,125,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2023,count,integer,393,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2023,count,integer,130,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2023,count,integer,269,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2023,count,integer,300,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2023,count,integer,388,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2023,count,integer,760,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2023,count,integer,56,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2023,count,integer,301,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2023,count,integer,210,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2023,count,integer,51,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2023,count,integer,98,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2013,percentage,percentage,0.662251655629139,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2013,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2013,percentage,percentage,0.342906129447064,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2013,percentage,percentage,0.285714285714286,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2013,percentage,percentage,0.4,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2013,percentage,percentage,0.301255230125523,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2013,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2013,percentage,percentage,0.319616460247703,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2013,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2013,percentage,percentage,<5,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2014,percentage,percentage,2.90129296751813,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2014,percentage,percentage,2.20095693779904,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2014,percentage,percentage,2.87183883411916,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2014,percentage,percentage,3.18367346938776,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2014,percentage,percentage,3.2,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2014,percentage,percentage,2.4602510460251,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2014,percentage,percentage,3.50109409190372,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2014,percentage,percentage,2.31721933679585,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2014,percentage,percentage,3.09477756286267,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2014,percentage,percentage,4.25101214574899,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2014,percentage,percentage,2.86054827175209,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2015,percentage,percentage,3.81583096814885,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2015,percentage,percentage,5.35885167464115,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2015,percentage,percentage,5.27218174024861,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2015,percentage,percentage,5.06122448979592,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2015,percentage,percentage,4.73333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2015,percentage,percentage,5.25523012552301,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2015,percentage,percentage,5.0328227571116,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2015,percentage,percentage,5.63324011186576,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2015,percentage,percentage,4.77111540941328,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2015,percentage,percentage,5.87044534412955,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2015,percentage,percentage,5.95947556615018,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2016,percentage,percentage,6.11794386628824,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2016,percentage,percentage,5.26315789473684,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2016,percentage,percentage,6.08658379768538,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2016,percentage,percentage,8,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2016,percentage,percentage,7.7,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2016,percentage,percentage,6.2092050209205,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2016,percentage,percentage,5.47045951859956,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2016,percentage,percentage,8.62964442668797,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2016,percentage,percentage,6.51192778852353,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2016,percentage,percentage,7.08502024291498,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2016,percentage,percentage,7.03218116805721,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2017,percentage,percentage,8.95616524755598,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2017,percentage,percentage,7.08133971291866,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2017,percentage,percentage,7.88684097728247,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2017,percentage,percentage,6.93877551020408,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2017,percentage,percentage,7.86666666666667,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2017,percentage,percentage,8.21757322175732,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2017,percentage,percentage,8.31509846827134,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2017,percentage,percentage,7.39113064322813,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2017,percentage,percentage,7.99484203739523,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2017,percentage,percentage,7.69230769230769,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2017,percentage,percentage,7.62812872467223,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2018,percentage,percentage,9.14538000630716,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2018,percentage,percentage,9.95215311004785,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2018,percentage,percentage,9.90141448778397,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2018,percentage,percentage,9.59183673469388,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2018,percentage,percentage,9.33333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2018,percentage,percentage,9.89121338912134,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2018,percentage,percentage,10.5032822757112,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2018,percentage,percentage,8.11026767878546,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2018,percentage,percentage,8.31721470019342,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2018,percentage,percentage,12.5506072874494,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2018,percentage,percentage,9.17759237187128,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2019,percentage,percentage,12.3304951119521,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2019,percentage,percentage,12.822966507177,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2019,percentage,percentage,10.8872696099443,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2019,percentage,percentage,11.5510204081633,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2019,percentage,percentage,12.1,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2019,percentage,percentage,11.4979079497908,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2019,percentage,percentage,12.910284463895,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2019,percentage,percentage,12.6648022373152,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2019,percentage,percentage,12.0567375886525,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2019,percentage,percentage,12.1457489878543,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2019,percentage,percentage,14.5411203814064,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2020,percentage,percentage,14.9795017344686,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2020,percentage,percentage,13.5885167464115,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2020,percentage,percentage,14.5306472353193,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2020,percentage,percentage,14.0408163265306,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2020,percentage,percentage,14.1333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2020,percentage,percentage,13.0041841004184,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2020,percentage,percentage,14.6608315098468,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2020,percentage,percentage,14.4226927686776,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2020,percentage,percentage,13.0883301096067,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2020,percentage,percentage,12.9554655870445,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2020,percentage,percentage,11.9189511323004,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2021,percentage,percentage,13.6549984232103,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2021,percentage,percentage,14.7368421052632,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2021,percentage,percentage,14.4449207029576,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2021,percentage,percentage,13.3877551020408,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2021,percentage,percentage,13.5333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2021,percentage,percentage,14.3598326359833,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2021,percentage,percentage,15.7549234135667,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2021,percentage,percentage,13.7435077906512,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2021,percentage,percentage,15.2804642166344,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2021,percentage,percentage,13.3603238866397,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2021,percentage,percentage,14.3027413587604,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2022,percentage,percentage,15.042573320719,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2022,percentage,percentage,16.1722488038278,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2022,percentage,percentage,16.2451778825546,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2022,percentage,percentage,15.7142857142857,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2022,percentage,percentage,14.0666666666667,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2022,percentage,percentage,16.0836820083682,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2022,percentage,percentage,11.1597374179431,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2022,percentage,percentage,14.7423092289253,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2022,percentage,percentage,15.0870406189555,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2022,percentage,percentage,13.5627530364372,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2022,percentage,percentage,14.8986889153754,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antipsychotics,overall,overall,index_year,2023,percentage,percentage,12.3935666982025,overall,overall
+1,German Disease Analyzer 202309,cohort_name,alpha_blockers,overall,overall,index_year,2023,percentage,percentage,12.4401913875598,overall,overall
+1,German Disease Analyzer 202309,cohort_name,benzodiazepines,overall,overall,index_year,2023,percentage,percentage,11.5302186026575,overall,overall
+1,German Disease Analyzer 202309,cohort_name,first_generation_antihistamines,overall,overall,index_year,2023,percentage,percentage,12.2448979591837,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antidepressants,overall,overall,index_year,2023,percentage,percentage,12.9333333333333,overall,overall
+1,German Disease Analyzer 202309,cohort_name,opioids,overall,overall,index_year,2023,percentage,percentage,12.7196652719665,overall,overall
+1,German Disease Analyzer 202309,cohort_name,centrally_acting_antihypertensives,overall,overall,index_year,2023,percentage,percentage,12.253829321663,overall,overall
+1,German Disease Analyzer 202309,cohort_name,vasodilating_drugs,overall,overall,index_year,2023,percentage,percentage,12.0255693168198,overall,overall
+1,German Disease Analyzer 202309,cohort_name,hypnotic_z_drugs,overall,overall,index_year,2023,percentage,percentage,13.5396518375242,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antiepileptics,overall,overall,index_year,2023,percentage,percentage,10.3238866396761,overall,overall
+1,German Disease Analyzer 202309,cohort_name,antimuscarinic_drugs,overall,overall,index_year,2023,percentage,percentage,11.6805721096544,overall,overall

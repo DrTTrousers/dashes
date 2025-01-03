@@ -1,0 +1,2 @@
+cdm_name,cdm_source_name,cdm_description,cdm_documentation_reference,cdm_version,cdm_holder,cdm_release_date,vocabulary_version,person_count,observation_period_count,earliest_observation_period_start_date,latest_observation_period_end_date,snapshot_date
+German Disease Analyzer 202309,German Disease Analyzer 202309,"German DA dataset contains office visits, prescribed medications and vaccinations, test results, procedures and diagnosis (ICD10).",NA,v5.3.1,IQVIA,2024-01-23,v5.0 31-AUG-23,43058712,43058712,1992-01-01,2023-09-30,2024-12-10

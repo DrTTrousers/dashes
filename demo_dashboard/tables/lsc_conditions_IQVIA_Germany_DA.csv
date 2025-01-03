@@ -1,0 +1,1043 @@
+result_id,cdm_name,group_name,group_level,strata_name,strata_level,variable_name,variable_level,estimate_name,estimate_type,estimate_value,additional_name,additional_level
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain disorder with psychological factor,-365 to 0,count,integer,8,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain disorder with psychological factor,-365 to 0,percentage,percentage,5.59,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Enduring personality change after catastrophic experience,-365 to 0,count,integer,NA,concept_id,4150800
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Enduring personality change after catastrophic experience,-365 to 0,percentage,percentage,NA,concept_id,4150800
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint pain,-365 to 0,count,integer,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint pain,-365 to 0,percentage,percentage,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis,-365 to 0,count,integer,NA,concept_id,257007
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis,-365 to 0,percentage,percentage,NA,concept_id,257007
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anxiety disorder,-365 to 0,count,integer,NA,concept_id,442077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anxiety disorder,-365 to 0,percentage,percentage,NA,concept_id,442077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hydrocele of tunica vaginalis,-365 to 0,count,integer,NA,concept_id,4320332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hydrocele of tunica vaginalis,-365 to 0,percentage,percentage,NA,concept_id,4320332
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute pharyngitis,-365 to 0,count,integer,NA,concept_id,25297
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute pharyngitis,-365 to 0,percentage,percentage,NA,concept_id,25297
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Renal failure syndrome,-365 to 0,count,integer,NA,concept_id,192359
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Renal failure syndrome,-365 to 0,percentage,percentage,NA,concept_id,192359
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dislocations/sprains/strains,-365 to 0,count,integer,NA,concept_id,4094343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dislocations/sprains/strains,-365 to 0,percentage,percentage,NA,concept_id,4094343
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Post-acute COVID-19,-365 to 0,count,integer,NA,concept_id,705076
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Post-acute COVID-19,-365 to 0,percentage,percentage,NA,concept_id,705076
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adjustment disorder,-365 to 0,count,integer,5,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adjustment disorder,-365 to 0,percentage,percentage,3.5,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lateral epicondylitis,-365 to 0,count,integer,NA,concept_id,81379
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lateral epicondylitis,-365 to 0,percentage,percentage,NA,concept_id,81379
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pain,-365 to 0,count,integer,25,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pain,-365 to 0,percentage,percentage,17.48,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Severe major depression without psychotic features,-365 to 0,count,integer,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Severe major depression without psychotic features,-365 to 0,percentage,percentage,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Low back pain,-365 to 0,count,integer,7,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Low back pain,-365 to 0,percentage,percentage,4.9,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neck pain,-365 to 0,count,integer,5,concept_id,24134
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neck pain,-365 to 0,percentage,percentage,3.5,concept_id,24134
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Depressive disorder,-365 to 0,count,integer,8,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Depressive disorder,-365 to 0,percentage,percentage,5.59,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-organic sleep disorder,-365 to 0,count,integer,NA,concept_id,374905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-organic sleep disorder,-365 to 0,percentage,percentage,NA,concept_id,374905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory dermatosis,-365 to 0,count,integer,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory dermatosis,-365 to 0,percentage,percentage,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis dependence,-365 to 0,count,integer,NA,concept_id,440387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis dependence,-365 to 0,percentage,percentage,NA,concept_id,440387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lumbar spine,-365 to 0,count,integer,NA,concept_id,4129394
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lumbar spine,-365 to 0,percentage,percentage,NA,concept_id,4129394
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tension-type headache,-365 to 0,count,integer,NA,concept_id,376382
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tension-type headache,-365 to 0,percentage,percentage,NA,concept_id,376382
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatoid arthritis,-365 to 0,count,integer,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatoid arthritis,-365 to 0,percentage,percentage,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of shaft of tibia,-365 to 0,count,integer,NA,concept_id,4320628
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of shaft of tibia,-365 to 0,percentage,percentage,NA,concept_id,4320628
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital single renal cyst,-365 to 0,count,integer,NA,concept_id,45763578
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital single renal cyst,-365 to 0,percentage,percentage,NA,concept_id,45763578
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of stomach,-365 to 0,count,integer,NA,concept_id,196044
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of stomach,-365 to 0,percentage,percentage,NA,concept_id,196044
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Candidiasis of mouth,-365 to 0,count,integer,NA,concept_id,29735
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Candidiasis of mouth,-365 to 0,percentage,percentage,NA,concept_id,29735
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anal fistula,-365 to 0,count,integer,NA,concept_id,37203984
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anal fistula,-365 to 0,percentage,percentage,NA,concept_id,37203984
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Urinary tract infectious disease,-365 to 0,count,integer,NA,concept_id,81902
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Urinary tract infectious disease,-365 to 0,percentage,percentage,NA,concept_id,81902
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of nerve root and/or plexus,-365 to 0,count,integer,NA,concept_id,43531046
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of nerve root and/or plexus,-365 to 0,percentage,percentage,NA,concept_id,43531046
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Benign neoplasm of pituitary gland,-365 to 0,count,integer,NA,concept_id,4242816
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Benign neoplasm of pituitary gland,-365 to 0,percentage,percentage,NA,concept_id,4242816
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mental disorder,-365 to 0,count,integer,NA,concept_id,432586
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mental disorder,-365 to 0,percentage,percentage,NA,concept_id,432586
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychoactive substance abuse,-365 to 0,count,integer,NA,concept_id,4239381
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychoactive substance abuse,-365 to 0,percentage,percentage,NA,concept_id,4239381
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Essential hypertension,-365 to 0,count,integer,10,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Essential hypertension,-365 to 0,percentage,percentage,6.99,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc disorder,-365 to 0,count,integer,NA,concept_id,75344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc disorder,-365 to 0,percentage,percentage,NA,concept_id,75344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of male genital organ,-365 to 0,count,integer,NA,concept_id,196738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of male genital organ,-365 to 0,percentage,percentage,NA,concept_id,196738
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sudden idiopathic hearing loss,-365 to 0,count,integer,NA,concept_id,37110393
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sudden idiopathic hearing loss,-365 to 0,percentage,percentage,NA,concept_id,37110393
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Backache,-365 to 0,count,integer,NA,concept_id,134736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Backache,-365 to 0,percentage,percentage,NA,concept_id,134736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Opioid dependence,-365 to 0,count,integer,NA,concept_id,438120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Opioid dependence,-365 to 0,percentage,percentage,NA,concept_id,438120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of adductor muscle and tendon of thigh,-365 to 0,count,integer,NA,concept_id,4056718
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of adductor muscle and tendon of thigh,-365 to 0,percentage,percentage,NA,concept_id,4056718
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nonorganic insomnia,-365 to 0,count,integer,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nonorganic insomnia,-365 to 0,percentage,percentage,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital deformity of foot,-365 to 0,count,integer,NA,concept_id,74472
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital deformity of foot,-365 to 0,percentage,percentage,NA,concept_id,74472
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of spinal region,-365 to 0,count,integer,NA,concept_id,4260918
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of spinal region,-365 to 0,percentage,percentage,NA,concept_id,4260918
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Superficial injury,-365 to 0,count,integer,NA,concept_id,4053584
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Superficial injury,-365 to 0,percentage,percentage,NA,concept_id,4053584
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hemorrhoids,-365 to 0,count,integer,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hemorrhoids,-365 to 0,percentage,percentage,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute laryngopharyngitis,-365 to 0,count,integer,NA,concept_id,23798
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute laryngopharyngitis,-365 to 0,percentage,percentage,NA,concept_id,23798
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral vascular disease,-365 to 0,count,integer,NA,concept_id,321052
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral vascular disease,-365 to 0,percentage,percentage,NA,concept_id,321052
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of iron metabolism,-365 to 0,count,integer,NA,concept_id,434614
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of iron metabolism,-365 to 0,percentage,percentage,NA,concept_id,434614
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of liver,-365 to 0,count,integer,NA,concept_id,201519
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of liver,-365 to 0,percentage,percentage,NA,concept_id,201519
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spasmodic torticollis,-365 to 0,count,integer,NA,concept_id,376387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spasmodic torticollis,-365 to 0,percentage,percentage,NA,concept_id,376387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cocaine dependence,-365 to 0,count,integer,NA,concept_id,436389
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cocaine dependence,-365 to 0,percentage,percentage,NA,concept_id,436389
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastric ulcer without hemorrhage AND without perforation,-365 to 0,count,integer,NA,concept_id,4248429
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastric ulcer without hemorrhage AND without perforation,-365 to 0,percentage,percentage,NA,concept_id,4248429
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury stage III,-365 to 0,count,integer,NA,concept_id,37160749
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury stage III,-365 to 0,percentage,percentage,NA,concept_id,37160749
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of colon,-365 to 0,count,integer,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of colon,-365 to 0,percentage,percentage,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Simple goiter,-365 to 0,count,integer,NA,concept_id,141825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Simple goiter,-365 to 0,percentage,percentage,NA,concept_id,141825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Panic disorder,-365 to 0,count,integer,NA,concept_id,436074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Panic disorder,-365 to 0,percentage,percentage,NA,concept_id,436074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Guillain-Barré syndrome,-365 to 0,count,integer,NA,concept_id,4164770
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Guillain-Barré syndrome,-365 to 0,percentage,percentage,NA,concept_id,4164770
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Asthma,-365 to 0,count,integer,NA,concept_id,317009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Asthma,-365 to 0,percentage,percentage,NA,concept_id,317009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cardiac arrhythmia,-365 to 0,count,integer,NA,concept_id,44784217
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cardiac arrhythmia,-365 to 0,percentage,percentage,NA,concept_id,44784217
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pulmonary emphysema,-365 to 0,count,integer,NA,concept_id,261325
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pulmonary emphysema,-365 to 0,percentage,percentage,NA,concept_id,261325
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Recurrent major depression in remission,-365 to 0,count,integer,NA,concept_id,433991
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Recurrent major depression in remission,-365 to 0,percentage,percentage,NA,concept_id,433991
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritant contact dermatitis,-365 to 0,count,integer,NA,concept_id,4004352
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritant contact dermatitis,-365 to 0,percentage,percentage,NA,concept_id,4004352
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Post-traumatic wound infection,-365 to 0,count,integer,NA,concept_id,4153877
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Post-traumatic wound infection,-365 to 0,percentage,percentage,NA,concept_id,4153877
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Bipolar affective disorder, current episode depression",-365 to 0,count,integer,NA,concept_id,439254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Bipolar affective disorder, current episode depression",-365 to 0,percentage,percentage,NA,concept_id,439254
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tachycardia,-365 to 0,count,integer,NA,concept_id,444070
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tachycardia,-365 to 0,percentage,percentage,NA,concept_id,444070
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive pulmonary disease with acute lower respiratory infection,-365 to 0,count,integer,NA,concept_id,4110056
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive pulmonary disease with acute lower respiratory infection,-365 to 0,percentage,percentage,NA,concept_id,4110056
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dupuytren's disease of palm,-365 to 0,count,integer,NA,concept_id,4308093
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dupuytren's disease of palm,-365 to 0,percentage,percentage,NA,concept_id,4308093
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessional thoughts,-365 to 0,count,integer,NA,concept_id,4195865
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessional thoughts,-365 to 0,percentage,percentage,NA,concept_id,4195865
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastritis,-365 to 0,count,integer,7,concept_id,201340
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastritis,-365 to 0,percentage,percentage,4.9,concept_id,201340
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Generalized anxiety disorder,-365 to 0,count,integer,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Generalized anxiety disorder,-365 to 0,percentage,percentage,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Varicose veins of lower limb without ulcer and without inflammation,-365 to 0,count,integer,NA,concept_id,4181705
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Varicose veins of lower limb without ulcer and without inflammation,-365 to 0,percentage,percentage,NA,concept_id,4181705
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neurosis,-365 to 0,count,integer,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neurosis,-365 to 0,percentage,percentage,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of cardiovascular system,-365 to 0,count,integer,NA,concept_id,134057
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of cardiovascular system,-365 to 0,percentage,percentage,NA,concept_id,134057
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Left heart failure,-365 to 0,count,integer,NA,concept_id,439846
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Left heart failure,-365 to 0,percentage,percentage,NA,concept_id,439846
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of artery,-365 to 0,count,integer,NA,concept_id,321887
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of artery,-365 to 0,percentage,percentage,NA,concept_id,321887
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dislocation of joint,-365 to 0,count,integer,NA,concept_id,74726
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dislocation of joint,-365 to 0,percentage,percentage,NA,concept_id,74726
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Physical AND emotional exhaustion state,-365 to 0,count,integer,NA,concept_id,4238682
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Physical AND emotional exhaustion state,-365 to 0,percentage,percentage,NA,concept_id,4238682
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Organic mood disorder,-365 to 0,count,integer,NA,concept_id,373176
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Organic mood disorder,-365 to 0,percentage,percentage,NA,concept_id,373176
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-toxic uninodular goiter,-365 to 0,count,integer,NA,concept_id,134898
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-toxic uninodular goiter,-365 to 0,percentage,percentage,NA,concept_id,134898
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired deformity of ankle AND/OR foot,-365 to 0,count,integer,NA,concept_id,199913
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired deformity of ankle AND/OR foot,-365 to 0,percentage,percentage,NA,concept_id,199913
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of bone,-365 to 0,count,integer,NA,concept_id,75053
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of bone,-365 to 0,percentage,percentage,NA,concept_id,75053
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Steatosis of liver,-365 to 0,count,integer,NA,concept_id,4059290
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Steatosis of liver,-365 to 0,percentage,percentage,NA,concept_id,4059290
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abnormal pupillary function,-365 to 0,count,integer,NA,concept_id,437295
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abnormal pupillary function,-365 to 0,percentage,percentage,NA,concept_id,437295
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Phantom limb syndrome with pain,-365 to 0,count,integer,NA,concept_id,45773181
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Phantom limb syndrome with pain,-365 to 0,percentage,percentage,NA,concept_id,45773181
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Malignant melanoma of skin,-365 to 0,count,integer,NA,concept_id,141232
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Malignant melanoma of skin,-365 to 0,percentage,percentage,NA,concept_id,141232
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of pituitary gland,-365 to 0,count,integer,NA,concept_id,23986
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of pituitary gland,-365 to 0,percentage,percentage,NA,concept_id,23986
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic kidney disease stage 2,-365 to 0,count,integer,NA,concept_id,443601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic kidney disease stage 2,-365 to 0,percentage,percentage,NA,concept_id,443601
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychotic disorder caused by cannabis,-365 to 0,count,integer,NA,concept_id,37109954
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychotic disorder caused by cannabis,-365 to 0,percentage,percentage,NA,concept_id,37109954
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscle contracture,-365 to 0,count,integer,NA,concept_id,4208264
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscle contracture,-365 to 0,percentage,percentage,NA,concept_id,4208264
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cluster headache,-365 to 0,count,integer,NA,concept_id,381278
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cluster headache,-365 to 0,percentage,percentage,NA,concept_id,381278
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic frontal sinusitis,-365 to 0,count,integer,NA,concept_id,139841
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic frontal sinusitis,-365 to 0,percentage,percentage,NA,concept_id,139841
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Incontinence of feces,-365 to 0,count,integer,NA,concept_id,197675
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Incontinence of feces,-365 to 0,percentage,percentage,NA,concept_id,197675
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritable bowel syndrome,-365 to 0,count,integer,NA,concept_id,75576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritable bowel syndrome,-365 to 0,percentage,percentage,NA,concept_id,75576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psoriasis,-365 to 0,count,integer,NA,concept_id,140168
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psoriasis,-365 to 0,percentage,percentage,NA,concept_id,140168
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Upper abdominal pain,-365 to 0,count,integer,NA,concept_id,4306292
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Upper abdominal pain,-365 to 0,percentage,percentage,NA,concept_id,4306292
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatism,-365 to 0,count,integer,NA,concept_id,138845
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatism,-365 to 0,percentage,percentage,NA,concept_id,138845
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pneumonia,-365 to 0,count,integer,NA,concept_id,255848
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pneumonia,-365 to 0,percentage,percentage,NA,concept_id,255848
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute bronchitis,-365 to 0,count,integer,NA,concept_id,260139
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute bronchitis,-365 to 0,percentage,percentage,NA,concept_id,260139
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylosis,-365 to 0,count,integer,NA,concept_id,4227449
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylosis,-365 to 0,percentage,percentage,NA,concept_id,4227449
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate major depression,-365 to 0,count,integer,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate major depression,-365 to 0,percentage,percentage,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Primary arthrosis of first carpometacarpal joints, bilateral",-365 to 0,count,integer,NA,concept_id,4114586
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Primary arthrosis of first carpometacarpal joints, bilateral",-365 to 0,percentage,percentage,NA,concept_id,4114586
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of lower gastrointestinal tract,-365 to 0,count,integer,NA,concept_id,4197094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of lower gastrointestinal tract,-365 to 0,percentage,percentage,NA,concept_id,4197094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coronavirus infection,-365 to 0,count,integer,NA,concept_id,439676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coronavirus infection,-365 to 0,percentage,percentage,NA,concept_id,439676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of cervical spine,-365 to 0,count,integer,NA,concept_id,4096315
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of cervical spine,-365 to 0,percentage,percentage,NA,concept_id,4096315
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Localized Salmonella infection,-365 to 0,count,integer,NA,concept_id,141209
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Localized Salmonella infection,-365 to 0,percentage,percentage,NA,concept_id,141209
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cystitis,-365 to 0,count,integer,NA,concept_id,195588
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cystitis,-365 to 0,percentage,percentage,NA,concept_id,195588
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of vocal cord,-365 to 0,count,integer,NA,concept_id,254669
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of vocal cord,-365 to 0,percentage,percentage,NA,concept_id,254669
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lower leg,-365 to 0,count,integer,NA,concept_id,4185758
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lower leg,-365 to 0,percentage,percentage,NA,concept_id,4185758
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of shoulder,-365 to 0,count,integer,NA,concept_id,77630
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of shoulder,-365 to 0,percentage,percentage,NA,concept_id,77630
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Paraplegia,-365 to 0,count,integer,NA,concept_id,192606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Paraplegia,-365 to 0,percentage,percentage,NA,concept_id,192606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Longitudinal deficiency of limb,-365 to 0,count,integer,NA,concept_id,138538
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Longitudinal deficiency of limb,-365 to 0,percentage,percentage,NA,concept_id,138538
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Open wound of head,-365 to 0,count,integer,NA,concept_id,4243161
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Open wound of head,-365 to 0,percentage,percentage,NA,concept_id,4243161
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lymphedema,-365 to 0,count,integer,NA,concept_id,435839
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lymphedema,-365 to 0,percentage,percentage,NA,concept_id,435839
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate recurrent major depression,-365 to 0,count,integer,5,concept_id,4077577
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate recurrent major depression,-365 to 0,percentage,percentage,3.5,concept_id,4077577
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthritis of knee,-365 to 0,count,integer,NA,concept_id,4079750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthritis of knee,-365 to 0,percentage,percentage,NA,concept_id,4079750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Diverticulosis of large intestine without diverticulitis,-365 to 0,count,integer,NA,concept_id,4164898
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Diverticulosis of large intestine without diverticulitis,-365 to 0,percentage,percentage,NA,concept_id,4164898
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infectious disease,-365 to 0,count,integer,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infectious disease,-365 to 0,percentage,percentage,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscular dystrophy,-365 to 0,count,integer,NA,concept_id,4247802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscular dystrophy,-365 to 0,percentage,percentage,NA,concept_id,4247802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Collapse of vertebra,-365 to 0,count,integer,NA,concept_id,4222001
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Collapse of vertebra,-365 to 0,percentage,percentage,NA,concept_id,4222001
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abscess of skin and/or subcutaneous tissue,-365 to 0,count,integer,NA,concept_id,4137468
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abscess of skin and/or subcutaneous tissue,-365 to 0,percentage,percentage,NA,concept_id,4137468
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute exacerbation of chronic obstructive airways disease,-365 to 0,count,integer,NA,concept_id,257004
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute exacerbation of chronic obstructive airways disease,-365 to 0,percentage,percentage,NA,concept_id,257004
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Recurrent major depression,-365 to 0,count,integer,NA,concept_id,4282316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Recurrent major depression,-365 to 0,percentage,percentage,NA,concept_id,4282316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Internal hemorrhoids grade III,-365 to 0,count,integer,NA,concept_id,36715918
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Internal hemorrhoids grade III,-365 to 0,percentage,percentage,NA,concept_id,36715918
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Vesicoureteric reflux,-365 to 0,count,integer,NA,concept_id,197036
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Vesicoureteric reflux,-365 to 0,percentage,percentage,NA,concept_id,197036
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute gastric ulcer without hemorrhage AND without perforation,-365 to 0,count,integer,NA,concept_id,4195231
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute gastric ulcer without hemorrhage AND without perforation,-365 to 0,percentage,percentage,NA,concept_id,4195231
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic asthma,-365 to 0,count,integer,NA,concept_id,4191479
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic asthma,-365 to 0,percentage,percentage,NA,concept_id,4191479
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spastic paraplegia,-365 to 0,count,integer,NA,concept_id,4101739
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spastic paraplegia,-365 to 0,percentage,percentage,NA,concept_id,4101739
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic ischemic heart disease,-365 to 0,count,integer,NA,concept_id,315286
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic ischemic heart disease,-365 to 0,percentage,percentage,NA,concept_id,315286
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bronchitis,-365 to 0,count,integer,NA,concept_id,256451
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bronchitis,-365 to 0,percentage,percentage,NA,concept_id,256451
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastroesophageal reflux disease without esophagitis,-365 to 0,count,integer,NA,concept_id,4144111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gastroesophageal reflux disease without esophagitis,-365 to 0,percentage,percentage,NA,concept_id,4144111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Benign neoplastic disease,-365 to 0,count,integer,NA,concept_id,435506
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Benign neoplastic disease,-365 to 0,percentage,percentage,NA,concept_id,435506
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dizziness and giddiness,-365 to 0,count,integer,NA,concept_id,433316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dizziness and giddiness,-365 to 0,percentage,percentage,NA,concept_id,433316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infective dermatitis,-365 to 0,count,integer,NA,concept_id,40547222
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infective dermatitis,-365 to 0,percentage,percentage,NA,concept_id,40547222
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bradycardia,-365 to 0,count,integer,NA,concept_id,4169095
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bradycardia,-365 to 0,percentage,percentage,NA,concept_id,4169095
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Systemic onset juvenile chronic arthritis,-365 to 0,count,integer,NA,concept_id,4116447
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Systemic onset juvenile chronic arthritis,-365 to 0,percentage,percentage,NA,concept_id,4116447
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Paralytic syndrome,-365 to 0,count,integer,NA,concept_id,374377
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Paralytic syndrome,-365 to 0,percentage,percentage,NA,concept_id,374377
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Vitamin D deficiency,-365 to 0,count,integer,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Vitamin D deficiency,-365 to 0,percentage,percentage,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pruritic rash,-365 to 0,count,integer,NA,concept_id,135618
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pruritic rash,-365 to 0,percentage,percentage,NA,concept_id,135618
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multisystem inflammatory syndrome (MIS),-365 to 0,count,integer,NA,concept_id,703578
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multisystem inflammatory syndrome (MIS),-365 to 0,percentage,percentage,NA,concept_id,703578
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthrosis of the carpometacarpal joint of the thumb,-365 to 0,count,integer,NA,concept_id,4242103
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthrosis of the carpometacarpal joint of the thumb,-365 to 0,percentage,percentage,NA,concept_id,4242103
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gilles de la Tourette's syndrome,-365 to 0,count,integer,NA,concept_id,379782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gilles de la Tourette's syndrome,-365 to 0,percentage,percentage,NA,concept_id,379782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthritis of hip,-365 to 0,count,integer,NA,concept_id,4079749
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteoarthritis of hip,-365 to 0,percentage,percentage,NA,concept_id,4079749
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital valgus deformity of foot,-365 to 0,count,integer,NA,concept_id,75652
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital valgus deformity of foot,-365 to 0,percentage,percentage,NA,concept_id,75652
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of foot,-365 to 0,count,integer,NA,concept_id,444130
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of foot,-365 to 0,percentage,percentage,NA,concept_id,444130
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Arthropathy,-365 to 0,count,integer,6,concept_id,73553
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Arthropathy,-365 to 0,percentage,percentage,4.2,concept_id,73553
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,count,integer,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,percentage,percentage,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic sinusitis,-365 to 0,count,integer,NA,concept_id,257012
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic sinusitis,-365 to 0,percentage,percentage,NA,concept_id,257012
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hypothyroidism,-365 to 0,count,integer,NA,concept_id,140673
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hypothyroidism,-365 to 0,percentage,percentage,NA,concept_id,140673
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Barrett's esophagus,-365 to 0,count,integer,NA,concept_id,443344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Barrett's esophagus,-365 to 0,percentage,percentage,NA,concept_id,443344
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis due to pollen,-365 to 0,count,integer,NA,concept_id,256439
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis due to pollen,-365 to 0,percentage,percentage,NA,concept_id,256439
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Aortic aneurysm,-365 to 0,count,integer,NA,concept_id,317585
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Aortic aneurysm,-365 to 0,percentage,percentage,NA,concept_id,317585
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of vein,-365 to 0,count,integer,NA,concept_id,4234997
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of vein,-365 to 0,percentage,percentage,NA,concept_id,4234997
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dyspnea,-365 to 0,count,integer,NA,concept_id,312437
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dyspnea,-365 to 0,percentage,percentage,NA,concept_id,312437
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pancreatitis,-365 to 0,count,integer,NA,concept_id,195596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pancreatitis,-365 to 0,percentage,percentage,NA,concept_id,195596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Herpes zoster without complication,-365 to 0,count,integer,NA,concept_id,440329
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Herpes zoster without complication,-365 to 0,percentage,percentage,NA,concept_id,440329
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Heart failure,-365 to 0,count,integer,NA,concept_id,316139
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Heart failure,-365 to 0,percentage,percentage,NA,concept_id,316139
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dissociative convulsions,-365 to 0,count,integer,NA,concept_id,4098316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dissociative convulsions,-365 to 0,percentage,percentage,NA,concept_id,4098316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired hallux rigidus,-365 to 0,count,integer,NA,concept_id,79916
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired hallux rigidus,-365 to 0,percentage,percentage,NA,concept_id,79916
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Overlapping malignant neoplasm of bronchus and lung,-365 to 0,count,integer,NA,concept_id,258375
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Overlapping malignant neoplasm of bronchus and lung,-365 to 0,percentage,percentage,NA,concept_id,258375
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired hallux valgus,-365 to 0,count,integer,NA,concept_id,75911
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired hallux valgus,-365 to 0,percentage,percentage,NA,concept_id,75911
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychoactive substance dependence,-365 to 0,count,integer,NA,concept_id,4080762
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychoactive substance dependence,-365 to 0,percentage,percentage,NA,concept_id,4080762
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cocaine abuse,-365 to 0,count,integer,NA,concept_id,432303
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cocaine abuse,-365 to 0,percentage,percentage,NA,concept_id,432303
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Conduct disorder, childhood-onset type",-365 to 0,count,integer,NA,concept_id,437843
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,"Conduct disorder, childhood-onset type",-365 to 0,percentage,percentage,NA,concept_id,437843
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Palindromic rheumatism,-365 to 0,count,integer,NA,concept_id,76196
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Palindromic rheumatism,-365 to 0,percentage,percentage,NA,concept_id,76196
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Stricture of artery,-365 to 0,count,integer,NA,concept_id,317305
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Stricture of artery,-365 to 0,percentage,percentage,NA,concept_id,317305
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic bronchitis,-365 to 0,count,integer,NA,concept_id,255841
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic bronchitis,-365 to 0,percentage,percentage,NA,concept_id,255841
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of prostate,-365 to 0,count,integer,NA,concept_id,200962
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of prostate,-365 to 0,percentage,percentage,NA,concept_id,200962
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chest pain on breathing,-365 to 0,count,integer,NA,concept_id,4168213
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chest pain on breathing,-365 to 0,percentage,percentage,NA,concept_id,4168213
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bacterial infectious disease,-365 to 0,count,integer,NA,concept_id,432545
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bacterial infectious disease,-365 to 0,percentage,percentage,NA,concept_id,432545
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of skin of trunk,-365 to 0,count,integer,NA,concept_id,4271016
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of skin of trunk,-365 to 0,percentage,percentage,NA,concept_id,4271016
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Emotionally unstable personality disorder,-365 to 0,count,integer,NA,concept_id,4103399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Emotionally unstable personality disorder,-365 to 0,percentage,percentage,NA,concept_id,4103399
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of upper gastrointestinal tract,-365 to 0,count,integer,NA,concept_id,4000609
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of upper gastrointestinal tract,-365 to 0,percentage,percentage,NA,concept_id,4000609
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Constipation,-365 to 0,count,integer,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Constipation,-365 to 0,percentage,percentage,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of skull and facial bones,-365 to 0,count,integer,NA,concept_id,4011508
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of skull and facial bones,-365 to 0,percentage,percentage,NA,concept_id,4011508
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of lumbar spinal cord,-365 to 0,count,integer,NA,concept_id,36717576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of lumbar spinal cord,-365 to 0,percentage,percentage,NA,concept_id,36717576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Effusion of joint,-365 to 0,count,integer,NA,concept_id,79903
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Effusion of joint,-365 to 0,percentage,percentage,NA,concept_id,79903
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nausea and vomiting,-365 to 0,count,integer,NA,concept_id,27674
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nausea and vomiting,-365 to 0,percentage,percentage,NA,concept_id,27674
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neuralgia,-365 to 0,count,integer,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neuralgia,-365 to 0,percentage,percentage,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Thromboangiitis obliterans,-365 to 0,count,integer,NA,concept_id,312939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Thromboangiitis obliterans,-365 to 0,percentage,percentage,NA,concept_id,312939
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute upper respiratory infection,-365 to 0,count,integer,9,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute upper respiratory infection,-365 to 0,percentage,percentage,6.29,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Illness,-365 to 0,count,integer,38,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Illness,-365 to 0,percentage,percentage,26.57,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychosis caused by ethanol,-365 to 0,count,integer,NA,concept_id,37164773
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychosis caused by ethanol,-365 to 0,percentage,percentage,NA,concept_id,37164773
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coronary arteriosclerosis,-365 to 0,count,integer,NA,concept_id,317576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coronary arteriosclerosis,-365 to 0,percentage,percentage,NA,concept_id,317576
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sensory disorder of smell and/or taste,-365 to 0,count,integer,NA,concept_id,43530714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sensory disorder of smell and/or taste,-365 to 0,percentage,percentage,NA,concept_id,43530714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritable bowel syndrome with diarrhea,-365 to 0,count,integer,NA,concept_id,4057826
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Irritable bowel syndrome with diarrhea,-365 to 0,percentage,percentage,NA,concept_id,4057826
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of endocrine system,-365 to 0,count,integer,NA,concept_id,31821
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of endocrine system,-365 to 0,percentage,percentage,NA,concept_id,31821
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fibromyalgia,-365 to 0,count,integer,NA,concept_id,40405599
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fibromyalgia,-365 to 0,percentage,percentage,NA,concept_id,40405599
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of skin,-365 to 0,count,integer,NA,concept_id,139750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of skin,-365 to 0,percentage,percentage,NA,concept_id,139750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coarctation of aorta,-365 to 0,count,integer,NA,concept_id,321119
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coarctation of aorta,-365 to 0,percentage,percentage,NA,concept_id,321119
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury,-365 to 0,count,integer,NA,concept_id,37159532
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury,-365 to 0,percentage,percentage,NA,concept_id,37159532
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lipomatosis,-365 to 0,count,integer,NA,concept_id,4292547
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lipomatosis,-365 to 0,percentage,percentage,NA,concept_id,4292547
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Traumatic or non-traumatic injury,-365 to 0,count,integer,NA,concept_id,432795
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Traumatic or non-traumatic injury,-365 to 0,percentage,percentage,NA,concept_id,432795
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obesity,-365 to 0,count,integer,NA,concept_id,433736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obesity,-365 to 0,percentage,percentage,NA,concept_id,433736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic contact dermatitis due to adhesive,-365 to 0,count,integer,NA,concept_id,4066471
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic contact dermatitis due to adhesive,-365 to 0,percentage,percentage,NA,concept_id,4066471
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hyperhidrosis,-365 to 0,count,integer,NA,concept_id,138565
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hyperhidrosis,-365 to 0,percentage,percentage,NA,concept_id,138565
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fructose metabolism disorder,-365 to 0,count,integer,NA,concept_id,4215117
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fructose metabolism disorder,-365 to 0,percentage,percentage,NA,concept_id,4215117
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of respiratory tract,-365 to 0,count,integer,NA,concept_id,4311499
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of respiratory tract,-365 to 0,percentage,percentage,NA,concept_id,4311499
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cervical disc disorder with radiculopathy,-365 to 0,count,integer,NA,concept_id,4067313
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cervical disc disorder with radiculopathy,-365 to 0,percentage,percentage,NA,concept_id,4067313
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteomyelitis,-365 to 0,count,integer,NA,concept_id,141663
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Osteomyelitis,-365 to 0,percentage,percentage,NA,concept_id,141663
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infestation by Sarcoptes scabiei var hominis,-365 to 0,count,integer,NA,concept_id,140949
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infestation by Sarcoptes scabiei var hominis,-365 to 0,percentage,percentage,NA,concept_id,140949
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylolisthesis,-365 to 0,count,integer,NA,concept_id,4167097
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylolisthesis,-365 to 0,percentage,percentage,NA,concept_id,4167097
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute stress disorder,-365 to 0,count,integer,NA,concept_id,440083
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute stress disorder,-365 to 0,percentage,percentage,NA,concept_id,440083
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic intractable pain,-365 to 0,count,integer,NA,concept_id,4168685
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic intractable pain,-365 to 0,percentage,percentage,NA,concept_id,4168685
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 1 diabetes mellitus without complication,-365 to 0,count,integer,NA,concept_id,443412
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 1 diabetes mellitus without complication,-365 to 0,percentage,percentage,NA,concept_id,443412
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 2 diabetes mellitus without complication,-365 to 0,count,integer,5,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 2 diabetes mellitus without complication,-365 to 0,percentage,percentage,3.5,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder caused by alcohol,-365 to 0,count,integer,NA,concept_id,36714559
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder caused by alcohol,-365 to 0,percentage,percentage,NA,concept_id,36714559
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of rectum,-365 to 0,count,integer,NA,concept_id,74582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of rectum,-365 to 0,percentage,percentage,NA,concept_id,74582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of knee,-365 to 0,count,integer,NA,concept_id,444132
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Injury of knee,-365 to 0,percentage,percentage,NA,concept_id,444132
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory disorder of male genital organ,-365 to 0,count,integer,NA,concept_id,197605
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory disorder of male genital organ,-365 to 0,percentage,percentage,NA,concept_id,197605
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute tonsillitis,-365 to 0,count,integer,NA,concept_id,24660
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute tonsillitis,-365 to 0,percentage,percentage,NA,concept_id,24660
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disease due to Coronaviridae,-365 to 0,count,integer,NA,concept_id,4100065
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disease due to Coronaviridae,-365 to 0,percentage,percentage,NA,concept_id,4100065
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Severe recurrent major depression without psychotic features,-365 to 0,count,integer,NA,concept_id,435220
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Severe recurrent major depression without psychotic features,-365 to 0,percentage,percentage,NA,concept_id,435220
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of oropharynx,-365 to 0,count,integer,NA,concept_id,432833
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of oropharynx,-365 to 0,percentage,percentage,NA,concept_id,432833
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postoperative hypothyroidism,-365 to 0,count,integer,NA,concept_id,137820
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postoperative hypothyroidism,-365 to 0,percentage,percentage,NA,concept_id,137820
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscle atrophy,-365 to 0,count,integer,NA,concept_id,78236
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Muscle atrophy,-365 to 0,percentage,percentage,NA,concept_id,78236
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Complication due to immunization,-365 to 0,count,integer,NA,concept_id,4173078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Complication due to immunization,-365 to 0,percentage,percentage,NA,concept_id,4173078
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Calcaneal spur,-365 to 0,count,integer,NA,concept_id,73560
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Calcaneal spur,-365 to 0,percentage,percentage,NA,concept_id,73560
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Superficial injury of trunk,-365 to 0,count,integer,NA,concept_id,4055709
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Superficial injury of trunk,-365 to 0,percentage,percentage,NA,concept_id,4055709
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of clavicle,-365 to 0,count,integer,NA,concept_id,4237458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of clavicle,-365 to 0,percentage,percentage,NA,concept_id,4237458
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Closed fracture of vertebral column,-365 to 0,count,integer,NA,concept_id,4170742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Closed fracture of vertebral column,-365 to 0,percentage,percentage,NA,concept_id,4170742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory disorder of digestive tract,-365 to 0,count,integer,12,concept_id,4043371
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory disorder of digestive tract,-365 to 0,percentage,percentage,8.39,concept_id,4043371
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mechanical complication of musculoskeletal implant,-365 to 0,count,integer,NA,concept_id,43021253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mechanical complication of musculoskeletal implant,-365 to 0,percentage,percentage,NA,concept_id,43021253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Alcohol abuse,-365 to 0,count,integer,NA,concept_id,433753
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Alcohol abuse,-365 to 0,percentage,percentage,NA,concept_id,433753
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dysphagia,-365 to 0,count,integer,NA,concept_id,31317
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dysphagia,-365 to 0,percentage,percentage,NA,concept_id,31317
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Candidiasis,-365 to 0,count,integer,NA,concept_id,433968
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Candidiasis,-365 to 0,percentage,percentage,NA,concept_id,433968
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Migraine,-365 to 0,count,integer,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Migraine,-365 to 0,percentage,percentage,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cyst of ovary,-365 to 0,count,integer,NA,concept_id,197610
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cyst of ovary,-365 to 0,percentage,percentage,NA,concept_id,197610
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Carpal tunnel syndrome,-365 to 0,count,integer,NA,concept_id,380094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Carpal tunnel syndrome,-365 to 0,percentage,percentage,NA,concept_id,380094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cauda equina syndrome,-365 to 0,count,integer,NA,concept_id,4102342
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cauda equina syndrome,-365 to 0,percentage,percentage,NA,concept_id,4102342
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of rib,-365 to 0,count,integer,NA,concept_id,4142905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of rib,-365 to 0,percentage,percentage,NA,concept_id,4142905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Metatarsalgia,-365 to 0,count,integer,NA,concept_id,4002956
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Metatarsalgia,-365 to 0,percentage,percentage,NA,concept_id,4002956
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tremor,-365 to 0,count,integer,NA,concept_id,443782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tremor,-365 to 0,percentage,percentage,NA,concept_id,443782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Posttraumatic stress disorder,-365 to 0,count,integer,NA,concept_id,436676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Posttraumatic stress disorder,-365 to 0,percentage,percentage,NA,concept_id,436676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of initiating and maintaining sleep,-365 to 0,count,integer,NA,concept_id,439708
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of initiating and maintaining sleep,-365 to 0,percentage,percentage,NA,concept_id,439708
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Impulse control disorder,-365 to 0,count,integer,NA,concept_id,433752
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Impulse control disorder,-365 to 0,percentage,percentage,NA,concept_id,433752
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spinal stenosis,-365 to 0,count,integer,NA,concept_id,77079
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spinal stenosis,-365 to 0,percentage,percentage,NA,concept_id,77079
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mania,-365 to 0,count,integer,NA,concept_id,4333677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mania,-365 to 0,percentage,percentage,NA,concept_id,4333677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of vault of skull,-365 to 0,count,integer,NA,concept_id,4168152
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of vault of skull,-365 to 0,percentage,percentage,NA,concept_id,4168152
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired valgus deformity of limb,-365 to 0,count,integer,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired valgus deformity of limb,-365 to 0,percentage,percentage,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Displacement of cervical intervertebral disc,-365 to 0,count,integer,NA,concept_id,40483292
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Displacement of cervical intervertebral disc,-365 to 0,percentage,percentage,NA,concept_id,40483292
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Crohn's disease,-365 to 0,count,integer,NA,concept_id,201606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Crohn's disease,-365 to 0,percentage,percentage,NA,concept_id,201606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of muscle,-365 to 0,count,integer,NA,concept_id,137275
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of muscle,-365 to 0,percentage,percentage,NA,concept_id,137275
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lumbago with sciatica,-365 to 0,count,integer,NA,concept_id,4001450
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lumbago with sciatica,-365 to 0,percentage,percentage,NA,concept_id,4001450
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Synovitis and tenosynovitis,-365 to 0,count,integer,NA,concept_id,74728
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Synovitis and tenosynovitis,-365 to 0,percentage,percentage,NA,concept_id,74728
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agoraphobia,-365 to 0,count,integer,NA,concept_id,4321835
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agoraphobia,-365 to 0,percentage,percentage,NA,concept_id,4321835
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chest pain,-365 to 0,count,integer,NA,concept_id,77670
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chest pain,-365 to 0,percentage,percentage,NA,concept_id,77670
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peritoneal adhesion,-365 to 0,count,integer,NA,concept_id,195581
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peritoneal adhesion,-365 to 0,percentage,percentage,NA,concept_id,195581
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Panniculitis affecting back,-365 to 0,count,integer,NA,concept_id,4247136
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Panniculitis affecting back,-365 to 0,percentage,percentage,NA,concept_id,4247136
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Scoliosis deformity of spine,-365 to 0,count,integer,NA,concept_id,72418
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Scoliosis deformity of spine,-365 to 0,percentage,percentage,NA,concept_id,72418
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Iron deficiency anemia,-365 to 0,count,integer,NA,concept_id,436659
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Iron deficiency anemia,-365 to 0,percentage,percentage,NA,concept_id,436659
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neoplasm of uncertain behavior of peritoneum,-365 to 0,count,integer,NA,concept_id,4099495
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neoplasm of uncertain behavior of peritoneum,-365 to 0,percentage,percentage,NA,concept_id,4099495
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pilonidal cyst,-365 to 0,count,integer,NA,concept_id,4165681
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pilonidal cyst,-365 to 0,percentage,percentage,NA,concept_id,4165681
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychosexual dysfunction,-365 to 0,count,integer,NA,concept_id,440068
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Psychosexual dysfunction,-365 to 0,percentage,percentage,NA,concept_id,440068
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute laryngitis,-365 to 0,count,integer,NA,concept_id,30133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute laryngitis,-365 to 0,percentage,percentage,NA,concept_id,30133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic gastritis,-365 to 0,count,integer,NA,concept_id,4225273
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic gastritis,-365 to 0,percentage,percentage,NA,concept_id,4225273
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pure hypercholesterolemia,-365 to 0,count,integer,NA,concept_id,437827
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pure hypercholesterolemia,-365 to 0,percentage,percentage,NA,concept_id,437827
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hypovolemia,-365 to 0,count,integer,NA,concept_id,37311319
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hypovolemia,-365 to 0,percentage,percentage,NA,concept_id,37311319
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Scar conditions and fibrosis of skin,-365 to 0,count,integer,NA,concept_id,136497
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Scar conditions and fibrosis of skin,-365 to 0,percentage,percentage,NA,concept_id,136497
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tinea pedis,-365 to 0,count,integer,NA,concept_id,133141
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Tinea pedis,-365 to 0,percentage,percentage,NA,concept_id,133141
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abdominal pain,-365 to 0,count,integer,NA,concept_id,200219
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Abdominal pain,-365 to 0,percentage,percentage,NA,concept_id,200219
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Somatoform disorder,-365 to 0,count,integer,6,concept_id,435784
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Somatoform disorder,-365 to 0,percentage,percentage,4.2,concept_id,435784
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of breast upper outer quadrant,-365 to 0,count,integer,NA,concept_id,4187850
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of breast upper outer quadrant,-365 to 0,percentage,percentage,NA,concept_id,4187850
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,COVID-19,-365 to 0,count,integer,NA,concept_id,37311061
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,COVID-19,-365 to 0,percentage,percentage,NA,concept_id,37311061
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dysthymia,-365 to 0,count,integer,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dysthymia,-365 to 0,percentage,percentage,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multiple sclerosis,-365 to 0,count,integer,7,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multiple sclerosis,-365 to 0,percentage,percentage,4.9,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Trichilemmal cyst,-365 to 0,count,integer,NA,concept_id,4115282
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Trichilemmal cyst,-365 to 0,percentage,percentage,NA,concept_id,4115282
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Polyarthropathy,-365 to 0,count,integer,NA,concept_id,75897
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Polyarthropathy,-365 to 0,percentage,percentage,NA,concept_id,75897
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury stage IV,-365 to 0,count,integer,NA,concept_id,37160750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pressure injury stage IV,-365 to 0,percentage,percentage,NA,concept_id,37160750
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lyme disease,-365 to 0,count,integer,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lyme disease,-365 to 0,percentage,percentage,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mild recurrent major depression,-365 to 0,count,integer,NA,concept_id,4228802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mild recurrent major depression,-365 to 0,percentage,percentage,NA,concept_id,4228802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Polyneuropathy,-365 to 0,count,integer,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Polyneuropathy,-365 to 0,percentage,percentage,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-toxic multinodular goiter,-365 to 0,count,integer,NA,concept_id,136368
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Non-toxic multinodular goiter,-365 to 0,percentage,percentage,NA,concept_id,136368
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Ulcerative colitis,-365 to 0,count,integer,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Ulcerative colitis,-365 to 0,percentage,percentage,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neurogenic bowel,-365 to 0,count,integer,NA,concept_id,201900
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neurogenic bowel,-365 to 0,percentage,percentage,NA,concept_id,201900
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cough,-365 to 0,count,integer,NA,concept_id,254761
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cough,-365 to 0,percentage,percentage,NA,concept_id,254761
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute alcohol intoxication,-365 to 0,count,integer,NA,concept_id,607208
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute alcohol intoxication,-365 to 0,percentage,percentage,NA,concept_id,607208
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adhesive capsulitis of shoulder,-365 to 0,count,integer,NA,concept_id,77644
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adhesive capsulitis of shoulder,-365 to 0,percentage,percentage,NA,concept_id,77644
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain in limb,-365 to 0,count,integer,NA,concept_id,138525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain in limb,-365 to 0,percentage,percentage,NA,concept_id,138525
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis abuse,-365 to 0,count,integer,NA,concept_id,434327
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis abuse,-365 to 0,percentage,percentage,NA,concept_id,434327
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of testis,-365 to 0,count,integer,NA,concept_id,433716
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of testis,-365 to 0,percentage,percentage,NA,concept_id,433716
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep apnea,-365 to 0,count,integer,NA,concept_id,313459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep apnea,-365 to 0,percentage,percentage,NA,concept_id,313459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessive-compulsive disorder,-365 to 0,count,integer,NA,concept_id,440374
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessive-compulsive disorder,-365 to 0,percentage,percentage,NA,concept_id,440374
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of thyroid gland,-365 to 0,count,integer,NA,concept_id,141253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of thyroid gland,-365 to 0,percentage,percentage,NA,concept_id,141253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of phalanx of finger,-365 to 0,count,integer,NA,concept_id,4057580
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of phalanx of finger,-365 to 0,percentage,percentage,NA,concept_id,4057580
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc prolapse,-365 to 0,count,integer,5,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc prolapse,-365 to 0,percentage,percentage,3.5,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep disorder,-365 to 0,count,integer,9,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep disorder,-365 to 0,percentage,percentage,6.29,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nerve root disorder,-365 to 0,count,integer,15,concept_id,4216397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nerve root disorder,-365 to 0,percentage,percentage,10.49,concept_id,4216397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Headache,-365 to 0,count,integer,6,concept_id,378253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Headache,-365 to 0,percentage,percentage,4.2,concept_id,378253
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pulmonary embolism,-365 to 0,count,integer,NA,concept_id,440417
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pulmonary embolism,-365 to 0,percentage,percentage,NA,concept_id,440417
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of attention and motor control,-365 to 0,count,integer,5,concept_id,4047120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of attention and motor control,-365 to 0,percentage,percentage,3.5,concept_id,4047120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Diverticular disease,-365 to 0,count,integer,NA,concept_id,4266809
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Diverticular disease,-365 to 0,percentage,percentage,NA,concept_id,4266809
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive lung disease,-365 to 0,count,integer,NA,concept_id,255573
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive lung disease,-365 to 0,percentage,percentage,NA,concept_id,255573
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bursitis of hip,-365 to 0,count,integer,NA,concept_id,4216972
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Bursitis of hip,-365 to 0,percentage,percentage,NA,concept_id,4216972
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intestinal infectious disease,-365 to 0,count,integer,NA,concept_id,198678
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intestinal infectious disease,-365 to 0,percentage,percentage,NA,concept_id,198678
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Upper respiratory tract infection due to Influenza,-365 to 0,count,integer,NA,concept_id,46273463
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Upper respiratory tract infection due to Influenza,-365 to 0,percentage,percentage,NA,concept_id,46273463
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Respiratory tract infection,-365 to 0,count,integer,NA,concept_id,4170143
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Respiratory tract infection,-365 to 0,percentage,percentage,NA,concept_id,4170143
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of musculoskeletal system,-365 to 0,count,integer,8,concept_id,4244662
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of musculoskeletal system,-365 to 0,percentage,percentage,5.59,concept_id,4244662
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Viral disease,-365 to 0,count,integer,NA,concept_id,440029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Viral disease,-365 to 0,percentage,percentage,NA,concept_id,440029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of soft tissue,-365 to 0,count,integer,NA,concept_id,376208
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of soft tissue,-365 to 0,percentage,percentage,NA,concept_id,376208
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Common cold,-365 to 0,count,integer,NA,concept_id,260427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Common cold,-365 to 0,percentage,percentage,NA,concept_id,260427
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Staphylococcal infectious disease,-365 to 0,count,integer,NA,concept_id,435459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Staphylococcal infectious disease,-365 to 0,percentage,percentage,NA,concept_id,435459
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Juvenile osteochondrosis of spine,-365 to 0,count,integer,NA,concept_id,433565
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Juvenile osteochondrosis of spine,-365 to 0,percentage,percentage,NA,concept_id,433565
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of multiple ribs,-365 to 0,count,integer,NA,concept_id,4128914
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of multiple ribs,-365 to 0,percentage,percentage,NA,concept_id,4128914
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intestinal obstruction co-occurrent and due to decreased peristalsis,-365 to 0,count,integer,NA,concept_id,46272242
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intestinal obstruction co-occurrent and due to decreased peristalsis,-365 to 0,percentage,percentage,NA,concept_id,46272242
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute atopic conjunctivitis,-365 to 0,count,integer,NA,concept_id,380111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute atopic conjunctivitis,-365 to 0,percentage,percentage,NA,concept_id,380111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain,-365 to 0,count,integer,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain,-365 to 0,percentage,percentage,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of intestine,-365 to 0,count,integer,NA,concept_id,201618
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of intestine,-365 to 0,percentage,percentage,NA,concept_id,201618
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of base of skull,-365 to 0,count,integer,NA,concept_id,4082029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of base of skull,-365 to 0,percentage,percentage,NA,concept_id,4082029
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of respiratory system,-365 to 0,count,integer,NA,concept_id,320136
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of respiratory system,-365 to 0,percentage,percentage,NA,concept_id,320136
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postconcussion syndrome,-365 to 0,count,integer,NA,concept_id,372610
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postconcussion syndrome,-365 to 0,percentage,percentage,NA,concept_id,372610
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of diaphragm,-365 to 0,count,integer,NA,concept_id,196724
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of diaphragm,-365 to 0,percentage,percentage,NA,concept_id,196724
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital anomaly of intestinal tract,-365 to 0,count,integer,NA,concept_id,4130372
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Congenital anomaly of intestinal tract,-365 to 0,percentage,percentage,NA,concept_id,4130372
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Contusion of chest,-365 to 0,count,integer,NA,concept_id,81175
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Contusion of chest,-365 to 0,percentage,percentage,NA,concept_id,81175
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Harmful pattern of use of nicotine,-365 to 0,count,integer,NA,concept_id,37110444
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Harmful pattern of use of nicotine,-365 to 0,percentage,percentage,NA,concept_id,37110444
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Impingement syndrome of shoulder region,-365 to 0,count,integer,NA,concept_id,4344500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Impingement syndrome of shoulder region,-365 to 0,percentage,percentage,NA,concept_id,4344500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Conjunctivitis,-365 to 0,count,integer,NA,concept_id,379019
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Conjunctivitis,-365 to 0,percentage,percentage,NA,concept_id,379019
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Autoimmune thyroiditis,-365 to 0,count,integer,NA,concept_id,4281109
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Autoimmune thyroiditis,-365 to 0,percentage,percentage,NA,concept_id,4281109
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired absence of genital organ,-365 to 0,count,integer,NA,concept_id,42539582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired absence of genital organ,-365 to 0,percentage,percentage,NA,concept_id,42539582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint stiffness,-365 to 0,count,integer,NA,concept_id,72404
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint stiffness,-365 to 0,percentage,percentage,NA,concept_id,72404
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral venous insufficiency,-365 to 0,count,integer,NA,concept_id,321596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral venous insufficiency,-365 to 0,percentage,percentage,NA,concept_id,321596
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coagulation factor deficiency syndrome,-365 to 0,count,integer,NA,concept_id,432296
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Coagulation factor deficiency syndrome,-365 to 0,percentage,percentage,NA,concept_id,432296
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Derangement of meniscus,-365 to 0,count,integer,NA,concept_id,75346
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Derangement of meniscus,-365 to 0,percentage,percentage,NA,concept_id,75346
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Skin finding,-365 to 0,count,integer,NA,concept_id,141960
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Skin finding,-365 to 0,percentage,percentage,NA,concept_id,141960
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Verruca vulgaris,-365 to 0,count,integer,NA,concept_id,140641
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Verruca vulgaris,-365 to 0,percentage,percentage,NA,concept_id,140641
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of foot,-365 to 0,count,integer,NA,concept_id,4048393
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of foot,-365 to 0,percentage,percentage,NA,concept_id,4048393
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Menopausal syndrome,-365 to 0,count,integer,NA,concept_id,439082
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Menopausal syndrome,-365 to 0,percentage,percentage,NA,concept_id,439082
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neoplasm of uncertain behavior of skin,-365 to 0,count,integer,NA,concept_id,135777
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neoplasm of uncertain behavior of skin,-365 to 0,percentage,percentage,NA,concept_id,135777
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Adjustment disorder,-365 to 0,count,integer,NA,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Adjustment disorder,-365 to 0,percentage,percentage,NA,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Atrial arrhythmia,-365 to 0,count,integer,NA,concept_id,4068155
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Atrial arrhythmia,-365 to 0,percentage,percentage,NA,concept_id,4068155
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain disorder with psychological factor,-365 to 0,count,integer,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain disorder with psychological factor,-365 to 0,percentage,percentage,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic pain,-365 to 0,count,integer,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic pain,-365 to 0,percentage,percentage,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Severe major depression without psychotic features,-365 to 0,count,integer,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Severe major depression without psychotic features,-365 to 0,percentage,percentage,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Depressive disorder,-365 to 0,count,integer,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Depressive disorder,-365 to 0,percentage,percentage,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nonorganic insomnia,-365 to 0,count,integer,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nonorganic insomnia,-365 to 0,percentage,percentage,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hemorrhoids,-365 to 0,count,integer,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hemorrhoids,-365 to 0,percentage,percentage,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Essential hypertension,-365 to 0,count,integer,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Essential hypertension,-365 to 0,percentage,percentage,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Intervertebral disc disorder,-365 to 0,count,integer,NA,concept_id,75344
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Intervertebral disc disorder,-365 to 0,percentage,percentage,NA,concept_id,75344
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neurosis,-365 to 0,count,integer,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neurosis,-365 to 0,percentage,percentage,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Gastritis,-365 to 0,count,integer,NA,concept_id,201340
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Gastritis,-365 to 0,percentage,percentage,NA,concept_id,201340
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Substance dependence,-365 to 0,count,integer,NA,concept_id,37165431
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Substance dependence,-365 to 0,percentage,percentage,NA,concept_id,37165431
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Generalized anxiety disorder,-365 to 0,count,integer,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Generalized anxiety disorder,-365 to 0,percentage,percentage,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Moderate major depression,-365 to 0,count,integer,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Moderate major depression,-365 to 0,percentage,percentage,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Diverticulosis of large intestine without diverticulitis,-365 to 0,count,integer,NA,concept_id,4164898
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Diverticulosis of large intestine without diverticulitis,-365 to 0,percentage,percentage,NA,concept_id,4164898
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Muscular dystrophy,-365 to 0,count,integer,NA,concept_id,4247802
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Muscular dystrophy,-365 to 0,percentage,percentage,NA,concept_id,4247802
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Vitamin D deficiency,-365 to 0,count,integer,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Vitamin D deficiency,-365 to 0,percentage,percentage,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Recurrent major depression,-365 to 0,count,integer,NA,concept_id,4282316
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Recurrent major depression,-365 to 0,percentage,percentage,NA,concept_id,4282316
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hypochondriasis,-365 to 0,count,integer,NA,concept_id,434920
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hypochondriasis,-365 to 0,percentage,percentage,NA,concept_id,434920
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"Sedative, hypnotic AND/OR anxiolytic-related disorder",-365 to 0,count,integer,NA,concept_id,4193868
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"Sedative, hypnotic AND/OR anxiolytic-related disorder",-365 to 0,percentage,percentage,NA,concept_id,4193868
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hypothyroidism,-365 to 0,count,integer,NA,concept_id,140673
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Hypothyroidism,-365 to 0,percentage,percentage,NA,concept_id,140673
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Flaccid paraplegia,-365 to 0,count,integer,NA,concept_id,4101738
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Flaccid paraplegia,-365 to 0,percentage,percentage,NA,concept_id,4101738
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,count,integer,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,percentage,percentage,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Constipation,-365 to 0,count,integer,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Constipation,-365 to 0,percentage,percentage,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Primary malignant neoplasm of breast,-365 to 0,count,integer,NA,concept_id,4162253
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Primary malignant neoplasm of breast,-365 to 0,percentage,percentage,NA,concept_id,4162253
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neuralgia,-365 to 0,count,integer,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neuralgia,-365 to 0,percentage,percentage,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nausea and vomiting,-365 to 0,count,integer,NA,concept_id,27674
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nausea and vomiting,-365 to 0,percentage,percentage,NA,concept_id,27674
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"Encephalitis, myelitis and encephalomyelitis",-365 to 0,count,integer,NA,concept_id,4147498
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,"Encephalitis, myelitis and encephalomyelitis",-365 to 0,percentage,percentage,NA,concept_id,4147498
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Illness,-365 to 0,count,integer,NA,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Illness,-365 to 0,percentage,percentage,NA,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Gastro-esophageal reflux disease with esophagitis,-365 to 0,count,integer,NA,concept_id,30437
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Gastro-esophageal reflux disease with esophagitis,-365 to 0,percentage,percentage,NA,concept_id,30437
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Myotonic disorder,-365 to 0,count,integer,NA,concept_id,73183
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Myotonic disorder,-365 to 0,percentage,percentage,NA,concept_id,73183
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Migraine,-365 to 0,count,integer,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Migraine,-365 to 0,percentage,percentage,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Poisoning due to arthropod venom,-365 to 0,count,integer,NA,concept_id,441191
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Poisoning due to arthropod venom,-365 to 0,percentage,percentage,NA,concept_id,441191
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Non-Hodgkin's lymphoma (clinical),-365 to 0,count,integer,NA,concept_id,4038838
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Non-Hodgkin's lymphoma (clinical),-365 to 0,percentage,percentage,NA,concept_id,4038838
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Peritoneal adhesion,-365 to 0,count,integer,NA,concept_id,195581
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Peritoneal adhesion,-365 to 0,percentage,percentage,NA,concept_id,195581
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pleural effusion,-365 to 0,count,integer,NA,concept_id,254061
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pleural effusion,-365 to 0,percentage,percentage,NA,concept_id,254061
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Disorder of muscle,-365 to 0,count,integer,NA,concept_id,137275
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Disorder of muscle,-365 to 0,percentage,percentage,NA,concept_id,137275
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Multiple sclerosis,-365 to 0,count,integer,NA,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Multiple sclerosis,-365 to 0,percentage,percentage,NA,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cough,-365 to 0,count,integer,NA,concept_id,254761
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Cough,-365 to 0,percentage,percentage,NA,concept_id,254761
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Movement disorder,-365 to 0,count,integer,NA,concept_id,372604
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Movement disorder,-365 to 0,percentage,percentage,NA,concept_id,372604
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Polyneuropathy,-365 to 0,count,integer,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Polyneuropathy,-365 to 0,percentage,percentage,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Dysthymia,-365 to 0,count,integer,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Dysthymia,-365 to 0,percentage,percentage,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Somatoform disorder,-365 to 0,count,integer,NA,concept_id,435784
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Somatoform disorder,-365 to 0,percentage,percentage,NA,concept_id,435784
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sleep disorder,-365 to 0,count,integer,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Sleep disorder,-365 to 0,percentage,percentage,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic obstructive lung disease,-365 to 0,count,integer,NA,concept_id,255573
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic obstructive lung disease,-365 to 0,percentage,percentage,NA,concept_id,255573
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Tetraplegia,-365 to 0,count,integer,NA,concept_id,374914
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Tetraplegia,-365 to 0,percentage,percentage,NA,concept_id,374914
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain,-365 to 0,count,integer,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain,-365 to 0,percentage,percentage,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pericardial effusion - noninflammatory,-365 to 0,count,integer,NA,concept_id,4108814
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pericardial effusion - noninflammatory,-365 to 0,percentage,percentage,NA,concept_id,4108814
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Pain disorder with psychological factor,-365 to 0,count,integer,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Pain disorder with psychological factor,-365 to 0,percentage,percentage,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Inflammatory dermatosis,-365 to 0,count,integer,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Inflammatory dermatosis,-365 to 0,percentage,percentage,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic ulcer of skin,-365 to 0,count,integer,NA,concept_id,134441
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic ulcer of skin,-365 to 0,percentage,percentage,NA,concept_id,134441
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Depressive disorder,-365 to 0,count,integer,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Depressive disorder,-365 to 0,percentage,percentage,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic pain,-365 to 0,count,integer,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic pain,-365 to 0,percentage,percentage,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Essential hypertension,-365 to 0,count,integer,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Essential hypertension,-365 to 0,percentage,percentage,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Primary malignant neoplasm of colon,-365 to 0,count,integer,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Primary malignant neoplasm of colon,-365 to 0,percentage,percentage,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Substance dependence,-365 to 0,count,integer,NA,concept_id,37165431
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Substance dependence,-365 to 0,percentage,percentage,NA,concept_id,37165431
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic kidney disease stage 2,-365 to 0,count,integer,NA,concept_id,443601
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Chronic kidney disease stage 2,-365 to 0,percentage,percentage,NA,concept_id,443601
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Steatosis of liver,-365 to 0,count,integer,NA,concept_id,4059290
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Steatosis of liver,-365 to 0,percentage,percentage,NA,concept_id,4059290
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Left heart failure,-365 to 0,count,integer,NA,concept_id,439846
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Left heart failure,-365 to 0,percentage,percentage,NA,concept_id,439846
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Vitamin D deficiency,-365 to 0,count,integer,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Vitamin D deficiency,-365 to 0,percentage,percentage,NA,concept_id,436070
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,"Sedative, hypnotic AND/OR anxiolytic-related disorder",-365 to 0,count,integer,NA,concept_id,4193868
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,"Sedative, hypnotic AND/OR anxiolytic-related disorder",-365 to 0,percentage,percentage,NA,concept_id,4193868
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,count,integer,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Mixed anxiety and depressive disorder,-365 to 0,percentage,percentage,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Psychoactive substance dependence,-365 to 0,count,integer,NA,concept_id,4080762
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Psychoactive substance dependence,-365 to 0,percentage,percentage,NA,concept_id,4080762
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Constipation,-365 to 0,count,integer,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Constipation,-365 to 0,percentage,percentage,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Type 2 diabetes mellitus without complication,-365 to 0,count,integer,NA,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Type 2 diabetes mellitus without complication,-365 to 0,percentage,percentage,NA,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Severe recurrent major depression without psychotic features,-365 to 0,count,integer,NA,concept_id,435220
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Severe recurrent major depression without psychotic features,-365 to 0,percentage,percentage,NA,concept_id,435220
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acquired valgus deformity of limb,-365 to 0,count,integer,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acquired valgus deformity of limb,-365 to 0,percentage,percentage,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Peripheral vascular disorder due to diabetes mellitus,-365 to 0,count,integer,NA,concept_id,321822
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Peripheral vascular disorder due to diabetes mellitus,-365 to 0,percentage,percentage,NA,concept_id,321822
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ulcerative colitis,-365 to 0,count,integer,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ulcerative colitis,-365 to 0,percentage,percentage,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Lyme disease,-365 to 0,count,integer,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Lyme disease,-365 to 0,percentage,percentage,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Disorder of intestine,-365 to 0,count,integer,NA,concept_id,201618
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Disorder of intestine,-365 to 0,percentage,percentage,NA,concept_id,201618
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sleep disorder,-365 to 0,count,integer,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sleep disorder,-365 to 0,percentage,percentage,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acute gastritis,-365 to 0,count,integer,NA,concept_id,199866
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acute gastritis,-365 to 0,percentage,percentage,NA,concept_id,199866
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Vitamin B deficiency,-365 to 0,count,integer,NA,concept_id,437246
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Vitamin B deficiency,-365 to 0,percentage,percentage,NA,concept_id,437246
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Intervertebral disc prolapse,-365 to 0,count,integer,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Intervertebral disc prolapse,-365 to 0,percentage,percentage,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Disorder of upper gastrointestinal tract,-365 to 0,count,integer,NA,concept_id,4000609
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Disorder of upper gastrointestinal tract,-365 to 0,percentage,percentage,NA,concept_id,4000609
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,"Complete tear, ankle and/or foot ligament",-365 to 0,count,integer,NA,concept_id,4019070
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,"Complete tear, ankle and/or foot ligament",-365 to 0,percentage,percentage,NA,concept_id,4019070
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Enthesopathy of lower limb,-365 to 0,count,integer,NA,concept_id,4194889
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Enthesopathy of lower limb,-365 to 0,percentage,percentage,NA,concept_id,4194889
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute pharyngitis,-365 to 0,count,integer,NA,concept_id,25297
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute pharyngitis,-365 to 0,percentage,percentage,NA,concept_id,25297
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Dislocations/sprains/strains,-365 to 0,count,integer,NA,concept_id,4094343
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Dislocations/sprains/strains,-365 to 0,percentage,percentage,NA,concept_id,4094343
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Joint pain,-365 to 0,count,integer,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Joint pain,-365 to 0,percentage,percentage,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Rheumatoid arthritis,-365 to 0,count,integer,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Rheumatoid arthritis,-365 to 0,percentage,percentage,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Urinary tract infectious disease,-365 to 0,count,integer,NA,concept_id,81902
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Urinary tract infectious disease,-365 to 0,percentage,percentage,NA,concept_id,81902
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute upper respiratory infection,-365 to 0,count,integer,NA,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute upper respiratory infection,-365 to 0,percentage,percentage,NA,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Low back pain,-365 to 0,count,integer,NA,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Low back pain,-365 to 0,percentage,percentage,NA,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of ankle,-365 to 0,count,integer,NA,concept_id,77162
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of ankle,-365 to 0,percentage,percentage,NA,concept_id,77162
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Chronic maxillary sinusitis,-365 to 0,count,integer,NA,concept_id,134668
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Chronic maxillary sinusitis,-365 to 0,percentage,percentage,NA,concept_id,134668
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute tonsillitis,-365 to 0,count,integer,NA,concept_id,24660
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Acute tonsillitis,-365 to 0,percentage,percentage,NA,concept_id,24660
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Hemorrhoids,-365 to 0,count,integer,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Hemorrhoids,-365 to 0,percentage,percentage,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Immunodeficiency disorder,-365 to 0,count,integer,NA,concept_id,433740
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Immunodeficiency disorder,-365 to 0,percentage,percentage,NA,concept_id,433740
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Nonorganic insomnia,-365 to 0,count,integer,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Nonorganic insomnia,-365 to 0,percentage,percentage,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cardiac arrhythmia,-365 to 0,count,integer,NA,concept_id,44784217
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Cardiac arrhythmia,-365 to 0,percentage,percentage,NA,concept_id,44784217
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Migraine,-365 to 0,count,integer,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Migraine,-365 to 0,percentage,percentage,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Fracture of bone,-365 to 0,count,integer,NA,concept_id,75053
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Fracture of bone,-365 to 0,percentage,percentage,NA,concept_id,75053
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Contusion of finger,-365 to 0,count,integer,NA,concept_id,73649
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Contusion of finger,-365 to 0,percentage,percentage,NA,concept_id,73649
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of cervical spine,-365 to 0,count,integer,NA,concept_id,4096315
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of cervical spine,-365 to 0,percentage,percentage,NA,concept_id,4096315
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Polyneuropathy,-365 to 0,count,integer,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Polyneuropathy,-365 to 0,percentage,percentage,NA,concept_id,4174262
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Muscle pain,-365 to 0,count,integer,NA,concept_id,442752
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Muscle pain,-365 to 0,percentage,percentage,NA,concept_id,442752
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Polyneuritis,-365 to 0,count,integer,NA,concept_id,4296728
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Polyneuritis,-365 to 0,percentage,percentage,NA,concept_id,4296728
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Infectious disease,-365 to 0,count,integer,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Infectious disease,-365 to 0,percentage,percentage,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Pain,-365 to 0,count,integer,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Pain,-365 to 0,percentage,percentage,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Viral disease,-365 to 0,count,integer,NA,concept_id,440029
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Viral disease,-365 to 0,percentage,percentage,NA,concept_id,440029
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Conjunctivitis,-365 to 0,count,integer,NA,concept_id,379019
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Conjunctivitis,-365 to 0,percentage,percentage,NA,concept_id,379019
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anxiety disorder,0 to 0,count,integer,NA,concept_id,442077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Anxiety disorder,0 to 0,percentage,percentage,NA,concept_id,442077
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain disorder with psychological factor,0 to 0,count,integer,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain disorder with psychological factor,0 to 0,percentage,percentage,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Enduring personality change after catastrophic experience,0 to 0,count,integer,NA,concept_id,4150800
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Enduring personality change after catastrophic experience,0 to 0,percentage,percentage,NA,concept_id,4150800
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint pain,0 to 0,count,integer,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Joint pain,0 to 0,percentage,percentage,NA,concept_id,77074
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis,0 to 0,count,integer,NA,concept_id,257007
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic rhinitis,0 to 0,percentage,percentage,NA,concept_id,257007
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adjustment disorder,0 to 0,count,integer,NA,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adjustment disorder,0 to 0,percentage,percentage,NA,concept_id,436677
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pain,0 to 0,count,integer,10,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic pain,0 to 0,percentage,percentage,6.99,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis dependence,0 to 0,count,integer,NA,concept_id,440387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Cannabis dependence,0 to 0,percentage,percentage,NA,concept_id,440387
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Depressive disorder,0 to 0,count,integer,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Depressive disorder,0 to 0,percentage,percentage,NA,concept_id,440383
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Low back pain,0 to 0,count,integer,NA,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Low back pain,0 to 0,percentage,percentage,NA,concept_id,194133
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory dermatosis,0 to 0,count,integer,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Inflammatory dermatosis,0 to 0,percentage,percentage,NA,concept_id,45766714
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lumbar spine,0 to 0,count,integer,NA,concept_id,4129394
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of lumbar spine,0 to 0,percentage,percentage,NA,concept_id,4129394
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral vascular disease,0 to 0,count,integer,NA,concept_id,321052
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Peripheral vascular disease,0 to 0,percentage,percentage,NA,concept_id,321052
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Essential hypertension,0 to 0,count,integer,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Essential hypertension,0 to 0,percentage,percentage,NA,concept_id,320128
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hemorrhoids,0 to 0,count,integer,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Hemorrhoids,0 to 0,percentage,percentage,NA,concept_id,195562
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dupuytren's disease of palm,0 to 0,count,integer,NA,concept_id,4308093
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dupuytren's disease of palm,0 to 0,percentage,percentage,NA,concept_id,4308093
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Simple goiter,0 to 0,count,integer,NA,concept_id,141825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Simple goiter,0 to 0,percentage,percentage,NA,concept_id,141825
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive pulmonary disease with acute lower respiratory infection,0 to 0,count,integer,NA,concept_id,4110056
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic obstructive pulmonary disease with acute lower respiratory infection,0 to 0,percentage,percentage,NA,concept_id,4110056
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of colon,0 to 0,count,integer,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of colon,0 to 0,percentage,percentage,NA,concept_id,197500
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Asthma,0 to 0,count,integer,NA,concept_id,317009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Asthma,0 to 0,percentage,percentage,NA,concept_id,317009
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of shoulder,0 to 0,count,integer,NA,concept_id,77630
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of shoulder,0 to 0,percentage,percentage,NA,concept_id,77630
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatism,0 to 0,count,integer,NA,concept_id,138845
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Rheumatism,0 to 0,percentage,percentage,NA,concept_id,138845
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate major depression,0 to 0,count,integer,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate major depression,0 to 0,percentage,percentage,NA,concept_id,4307111
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylosis,0 to 0,count,integer,NA,concept_id,4227449
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spondylosis,0 to 0,percentage,percentage,NA,concept_id,4227449
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infectious disease,0 to 0,count,integer,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infectious disease,0 to 0,percentage,percentage,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate recurrent major depression,0 to 0,count,integer,NA,concept_id,4077577
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Moderate recurrent major depression,0 to 0,percentage,percentage,NA,concept_id,4077577
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gilles de la Tourette's syndrome,0 to 0,count,integer,NA,concept_id,379782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Gilles de la Tourette's syndrome,0 to 0,percentage,percentage,NA,concept_id,379782
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic asthma,0 to 0,count,integer,NA,concept_id,4191479
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Allergic asthma,0 to 0,percentage,percentage,NA,concept_id,4191479
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Collapse of vertebra,0 to 0,count,integer,NA,concept_id,4222001
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Collapse of vertebra,0 to 0,percentage,percentage,NA,concept_id,4222001
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infective dermatitis,0 to 0,count,integer,NA,concept_id,40547222
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Infective dermatitis,0 to 0,percentage,percentage,NA,concept_id,40547222
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spastic paraplegia,0 to 0,count,integer,NA,concept_id,4101739
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Spastic paraplegia,0 to 0,percentage,percentage,NA,concept_id,4101739
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mixed anxiety and depressive disorder,0 to 0,count,integer,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mixed anxiety and depressive disorder,0 to 0,percentage,percentage,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Arthropathy,0 to 0,count,integer,NA,concept_id,73553
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Arthropathy,0 to 0,percentage,percentage,NA,concept_id,73553
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dissociative convulsions,0 to 0,count,integer,NA,concept_id,4098316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Dissociative convulsions,0 to 0,percentage,percentage,NA,concept_id,4098316
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Palindromic rheumatism,0 to 0,count,integer,NA,concept_id,76196
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Palindromic rheumatism,0 to 0,percentage,percentage,NA,concept_id,76196
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neuralgia,0 to 0,count,integer,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Neuralgia,0 to 0,percentage,percentage,NA,concept_id,373852
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Illness,0 to 0,count,integer,14,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Illness,0 to 0,percentage,percentage,9.79,concept_id,4192174
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fibromyalgia,0 to 0,count,integer,NA,concept_id,40405599
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fibromyalgia,0 to 0,percentage,percentage,NA,concept_id,40405599
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of endocrine system,0 to 0,count,integer,NA,concept_id,31821
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorder of endocrine system,0 to 0,percentage,percentage,NA,concept_id,31821
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute upper respiratory infection,0 to 0,count,integer,NA,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute upper respiratory infection,0 to 0,percentage,percentage,NA,concept_id,257011
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 2 diabetes mellitus without complication,0 to 0,count,integer,NA,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Type 2 diabetes mellitus without complication,0 to 0,percentage,percentage,NA,concept_id,4193704
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic intractable pain,0 to 0,count,integer,NA,concept_id,4168685
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Chronic intractable pain,0 to 0,percentage,percentage,NA,concept_id,4168685
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postoperative hypothyroidism,0 to 0,count,integer,NA,concept_id,137820
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Postoperative hypothyroidism,0 to 0,percentage,percentage,NA,concept_id,137820
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute stress disorder,0 to 0,count,integer,NA,concept_id,440083
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acute stress disorder,0 to 0,percentage,percentage,NA,concept_id,440083
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Posttraumatic stress disorder,0 to 0,count,integer,NA,concept_id,436676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Posttraumatic stress disorder,0 to 0,percentage,percentage,NA,concept_id,436676
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Migraine,0 to 0,count,integer,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Migraine,0 to 0,percentage,percentage,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of rib,0 to 0,count,integer,NA,concept_id,4142905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Fracture of rib,0 to 0,percentage,percentage,NA,concept_id,4142905
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Carpal tunnel syndrome,0 to 0,count,integer,NA,concept_id,380094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Carpal tunnel syndrome,0 to 0,percentage,percentage,NA,concept_id,380094
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Closed fracture of vertebral column,0 to 0,count,integer,NA,concept_id,4170742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Closed fracture of vertebral column,0 to 0,percentage,percentage,NA,concept_id,4170742
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of initiating and maintaining sleep,0 to 0,count,integer,NA,concept_id,439708
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of initiating and maintaining sleep,0 to 0,percentage,percentage,NA,concept_id,439708
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lumbago with sciatica,0 to 0,count,integer,NA,concept_id,4001450
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lumbago with sciatica,0 to 0,percentage,percentage,NA,concept_id,4001450
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Crohn's disease,0 to 0,count,integer,NA,concept_id,201606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Crohn's disease,0 to 0,percentage,percentage,NA,concept_id,201606
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agoraphobia,0 to 0,count,integer,NA,concept_id,4321835
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Agoraphobia,0 to 0,percentage,percentage,NA,concept_id,4321835
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pure hypercholesterolemia,0 to 0,count,integer,NA,concept_id,437827
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pure hypercholesterolemia,0 to 0,percentage,percentage,NA,concept_id,437827
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lyme disease,0 to 0,count,integer,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Lyme disease,0 to 0,percentage,percentage,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessive-compulsive disorder,0 to 0,count,integer,NA,concept_id,440374
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Obsessive-compulsive disorder,0 to 0,percentage,percentage,NA,concept_id,440374
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mild recurrent major depression,0 to 0,count,integer,NA,concept_id,4228802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Mild recurrent major depression,0 to 0,percentage,percentage,NA,concept_id,4228802
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multiple sclerosis,0 to 0,count,integer,NA,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Multiple sclerosis,0 to 0,percentage,percentage,NA,concept_id,374919
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of breast upper outer quadrant,0 to 0,count,integer,NA,concept_id,4187850
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Primary malignant neoplasm of breast upper outer quadrant,0 to 0,percentage,percentage,NA,concept_id,4187850
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adhesive capsulitis of shoulder,0 to 0,count,integer,NA,concept_id,77644
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Adhesive capsulitis of shoulder,0 to 0,percentage,percentage,NA,concept_id,77644
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nerve root disorder,0 to 0,count,integer,NA,concept_id,4216397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Nerve root disorder,0 to 0,percentage,percentage,NA,concept_id,4216397
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep disorder,0 to 0,count,integer,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Sleep disorder,0 to 0,percentage,percentage,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of attention and motor control,0 to 0,count,integer,NA,concept_id,4047120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Disorders of attention and motor control,0 to 0,percentage,percentage,NA,concept_id,4047120
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain,0 to 0,count,integer,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Pain,0 to 0,percentage,percentage,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc prolapse,0 to 0,count,integer,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Intervertebral disc prolapse,0 to 0,percentage,percentage,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired absence of genital organ,0 to 0,count,integer,NA,concept_id,42539582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Acquired absence of genital organ,0 to 0,percentage,percentage,NA,concept_id,42539582
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Verruca vulgaris,0 to 0,count,integer,NA,concept_id,140641
+1,German Disease Analyzer 202312,cohort_name,bedrocan,overall,overall,Verruca vulgaris,0 to 0,percentage,percentage,NA,concept_id,140641
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Non-Hodgkin's lymphoma (clinical),0 to 0,count,integer,NA,concept_id,4038838
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Non-Hodgkin's lymphoma (clinical),0 to 0,percentage,percentage,NA,concept_id,4038838
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Generalized anxiety disorder,0 to 0,count,integer,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Generalized anxiety disorder,0 to 0,percentage,percentage,NA,concept_id,434613
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain disorder with psychological factor,0 to 0,count,integer,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Pain disorder with psychological factor,0 to 0,percentage,percentage,NA,concept_id,44782778
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neurosis,0 to 0,count,integer,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Neurosis,0 to 0,percentage,percentage,NA,concept_id,444243
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Primary malignant neoplasm of breast,0 to 0,count,integer,NA,concept_id,4162253
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Primary malignant neoplasm of breast,0 to 0,percentage,percentage,NA,concept_id,4162253
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Dysthymia,0 to 0,count,integer,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Dysthymia,0 to 0,percentage,percentage,NA,concept_id,433440
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic pain,0 to 0,count,integer,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Chronic pain,0 to 0,percentage,percentage,NA,concept_id,436096
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Severe major depression without psychotic features,0 to 0,count,integer,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Severe major depression without psychotic features,0 to 0,percentage,percentage,NA,concept_id,4327337
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nonorganic insomnia,0 to 0,count,integer,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Nonorganic insomnia,0 to 0,percentage,percentage,NA,concept_id,4102985
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Mixed anxiety and depressive disorder,0 to 0,count,integer,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Mixed anxiety and depressive disorder,0 to 0,percentage,percentage,NA,concept_id,4338031
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Migraine,0 to 0,count,integer,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bediol,overall,overall,Migraine,0 to 0,percentage,percentage,NA,concept_id,318736
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Constipation,0 to 0,count,integer,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Constipation,0 to 0,percentage,percentage,NA,concept_id,75860
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Intervertebral disc prolapse,0 to 0,count,integer,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Intervertebral disc prolapse,0 to 0,percentage,percentage,NA,concept_id,4251304
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ulcerative colitis,0 to 0,count,integer,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Ulcerative colitis,0 to 0,percentage,percentage,NA,concept_id,81893
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sleep disorder,0 to 0,count,integer,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Sleep disorder,0 to 0,percentage,percentage,NA,concept_id,435524
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Lyme disease,0 to 0,count,integer,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Lyme disease,0 to 0,percentage,percentage,NA,concept_id,440638
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acquired valgus deformity of limb,0 to 0,count,integer,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrobinol,overall,overall,Acquired valgus deformity of limb,0 to 0,percentage,percentage,NA,concept_id,37110366
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,"Complete tear, ankle and/or foot ligament",0 to 0,count,integer,NA,concept_id,4019070
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,"Complete tear, ankle and/or foot ligament",0 to 0,percentage,percentage,NA,concept_id,4019070
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of ankle,0 to 0,count,integer,NA,concept_id,77162
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Injury of ankle,0 to 0,percentage,percentage,NA,concept_id,77162
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Infectious disease,0 to 0,count,integer,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Infectious disease,0 to 0,percentage,percentage,NA,concept_id,432250
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Rheumatoid arthritis,0 to 0,count,integer,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Rheumatoid arthritis,0 to 0,percentage,percentage,NA,concept_id,80809
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Pain,0 to 0,count,integer,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Pain,0 to 0,percentage,percentage,NA,concept_id,4329041
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Dislocations/sprains/strains,0 to 0,count,integer,NA,concept_id,4094343
+1,German Disease Analyzer 202312,cohort_name,bedrolite,overall,overall,Dislocations/sprains/strains,0 to 0,percentage,percentage,NA,concept_id,4094343
