@@ -194,8 +194,8 @@ ui <- dashboardPage(
     border = FALSE
 
   ),
-  fullscreen = TRUE,
-  controlbar = dashboardControlbar(collapsed = TRUE, div(class ="p-3", skinSelector())),
+  #fullscreen = TRUE,
+  #controlbar = dashboardControlbar(collapsed = TRUE, div(class ="p-3", skinSelector())),
   dashboardSidebar(
     collapsed = FALSE,
     width = 600,
@@ -254,32 +254,32 @@ ui <- dashboardPage(
           p("This project focuses on understanding ...")
         )
         ),
-      tabItem(
-        tabName = "database_details",
-        width = 6,
-        h2("Database Details"),
-        tabsetPanel(
-          type="tabs",
-          tabPanel("Study databases", icon = icon("th"),databaseDetailsUI("databaseDetails"))
-        )
-      ),
-        tabItem(
-          tabName = "demographics",
-            width = 6,
-            h2("Demographics"),
-            bs4Dash::tabsetPanel(
-              type="tabs",
-              tabPanel("Demographics", icon = icon("chart-line"),demographicsUI("demographics_table"))#,
-              # tabPanel("Demographics 2", icon = icon("chart-line"),demographicsUI("tab2"))
-            )
-        ),
+      # tabItem(
+      #   tabName = "database_details",
+      #   width = 6,
+      #   h2("Database Details"),
+      #   tabsetPanel(
+      #     type="tabs",
+      #     tabPanel("Study databases", icon = icon("th"),databaseDetailsModuleUI("databaseDetails",databaseDetails))
+      #   )
+      # ),
+        # tabItem(
+        #   tabName = "demographics",
+        #     width = 6,
+        #     h2("Demographics"),
+        #     bs4Dash::tabsetPanel(
+        #       type="tabs",
+        #       tabPanel("Demographics", icon = icon("chart-line"),demographicsUI("demographics_table"))#,
+        #       # tabPanel("Demographics 2", icon = icon("chart-line"),demographicsUI("tab2"))
+        #     )
+        # ),
       tabItem(
         tabName = "incidence_results",
         width =6,
         h2("Indicence"),
         bs4Dash::tabsetPanel(
           type = "tabs",
-          tabPanel("Incidence",icon = icon("th"), incidenceUI("incidence_1"))
+          tabPanel("Incidence",icon = icon("th"), incidenceUI("incidence_1",incidence))
         )
       )
 
@@ -299,9 +299,9 @@ server <- function(input,output,session) {
   #   if (isTRUE(input$dark_mode)) dark else light
   # ))
 
-  databaseDetailsServer("databaseDetails",data=mtcars)
-  demographicsServer("demographics_table",data=demographics)
-  demographicsServer("tab2",data=demographics)
+  #databaseDetailsServer("databaseDetails",data=mtcars)
+  #demographicsServer("demographics_table",data=demographics)
+  #demographicsServer("tab2",data=demographics)
   incidenceServer("incidence_1",data = incidence)
 
 }
