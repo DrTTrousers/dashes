@@ -27,7 +27,10 @@ library(visOmopResults)
 library(zoo)
 library(bsicons)
 library(ggiraph)
+library(UpSetR)
 
+# Load data for Upset diagram:
+movies <- read.csv( system.file("extdata", "movies.csv", package = "UpSetR"), header=TRUE, sep=";")
 
 # layout
 # logo
@@ -168,7 +171,8 @@ ui <- page_sidebar(
                      nav_tab(
 
                        span(bs_icon("database"), span("Database Details")),
-                       span(bs_icon("graph-up"), span("Incidence"))
+                       span(bs_icon("graph-up"), span("Incidence")),
+                       span(bs_icon("graph-up"), span("UpsetR"))
                      )
 
                    ),
@@ -176,7 +180,8 @@ ui <- page_sidebar(
   nav_content(
 
     databaseDetailsModuleUI(id = "databaseDetailsTable",data = databaseDetails),
-    incidenceModuleUI(id = "incidencePanels", data = incidence) # Render Incidence UI module
+    incidenceModuleUI(id = "incidencePanels", data = incidence),
+    upsetModuleUI(id = "upsetPanel", data = movies)# Render Incidence UI module
 
 
   )
@@ -201,6 +206,10 @@ server <- function(input,output,session) {
 
   # Call Incidence module back-end with id = "incidencePanels", and 'incidence' table loaded from data/incidence.csv
   incidenceServerModule("incidencePanels",data = incidence)
+
+  # UsetR diagram server
+
+  upsetServerModule("upsetPanel",data = movies)
 
 }
 
